@@ -10677,5 +10677,140 @@
     "logoSourceUrl": null,
     "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
     "sha256": null
+  },
+  "game-reviewer-skill-datto": {
+    "organization": "Datto (Datto27)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "game-feel-jalapenoseed": {
+    "organization": "Jalapeño Seed Productions",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "xogot-ios-3d-skills-rookiegamez": {
+    "organization": "rookiegamezstudio (Xogot iOS 3D Skills Contributors)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "godot-asset-ledger-sik8h": {
+    "organization": "sik8h",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "godot-gemini-antigravity-sanjsanj": {
+    "organization": "Sanjay Purswani (sanjsanj)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "purrnet-cheetah": {
+    "organization": "Romer Intelligence / PurrNet",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "opengamekit-selimagirel": {
+    "organization": "Selim.py (selimagirel)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "bonekit-mangerik": {
+    "organization": "mangerik",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-MIT",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "balancekit-jigballeta": {
+    "organization": "BalanceKit contributors (jigballeta)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "neko-animator": {
+    "organization": "Neko Legends",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "niagara-as-code-sheeepa": {
+    "organization": "NiagaraAsCode contributors (sheeepa)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "agentrender-loreglow": {
+    "organization": "AgentRender contributors (LoreGlow)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "gamedev-craft-ndragun": {
+    "organization": "Nemanja Dragun",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "packsmith-maku85": {
+    "organization": "maku85",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "simwren-danjdewhurst": {
+    "organization": "Daniel Dewhurst",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
   }
 }

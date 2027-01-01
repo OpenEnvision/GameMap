@@ -675,6 +675,21 @@
 | Whetstone | galaxygaming9999-hub (Whetstone authors) | 维护者 | [一手来源](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt) | 仅署名维护者 | 仅显示维护者名称 |
 | Evercore | Daku-Seikatsu | 维护者 | [一手来源](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Jade Pass HTML5 | Wanghl-WHU (Jade Pass contributors) | 维护者 | [一手来源](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Reviewer Skill | Datto (Datto27) | 维护者 | [一手来源](https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Feel | Jalapeño Seed Productions | 维护者 | [一手来源](https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Xogot iOS 3D Game Development Skills | rookiegamezstudio (Xogot iOS 3D Skills Contributors) | 维护者 | [一手来源](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Asset Ledger | sik8h | 维护者 | [一手来源](https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Gemini–Antigravity Game Factory | Sanjay Purswani (sanjsanj) | 维护者 | [一手来源](https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PurrNet Cheetah | Romer Intelligence / PurrNet | 维护者 | [一手来源](https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| OpenGameKit | Selim.py (selimagirel) | 维护者 | [一手来源](https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Bonekit | mangerik | 维护者 | [一手来源](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
+| BalanceKit | BalanceKit contributors (jigballeta) | 维护者 | [一手来源](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Neko Animator | Neko Legends | 维护者 | [一手来源](https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| NiagaraAsCode | NiagaraAsCode contributors (sheeepa) | 维护者 | [一手来源](https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AgentRender | AgentRender contributors (LoreGlow) | 维护者 | [一手来源](https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GameDev Craft | Nemanja Dragun | 维护者 | [一手来源](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Packsmith | maku85 | 维护者 | [一手来源](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Simwren | Daniel Dewhurst | 维护者 | [一手来源](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3345,3 +3360,63 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Jade Pass HTML5
 
 维护者：Wanghl-WHU (Jade Pass contributors)。固定仓库提交：[63c3b4ce3f53](https://github.com/Wanghl-WHU/JadePass-HTML5/tree/63c3b4ce3f531aabccbb41961f265e987e5a2eeb)；[MIT 许可](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Game Reviewer Skill
+
+维护者：Datto (Datto27)。固定仓库提交：[07fa2df539bb](https://github.com/Datto27/game-reviewer-skill/tree/07fa2df539bbe10dbfaa56eafc403263d04a297d)；[MIT 许可](https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Game Feel
+
+维护者：Jalapeño Seed Productions。固定仓库提交：[43c50c2c1602](https://github.com/jalapenoseed/game-feel/tree/43c50c2c1602a70f998d86ffe603b3b367e54a71)；[MIT 许可](https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Xogot iOS 3D Game Development Skills
+
+维护者：rookiegamezstudio (Xogot iOS 3D Skills Contributors)。固定仓库提交：[87a32d334334](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/tree/87a32d33433421ae531f12465d53e8dacba6c79a)；[MIT 许可](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Godot Asset Ledger
+
+维护者：sik8h。固定仓库提交：[2ff86d2309a8](https://github.com/sik8h/godot-asset-ledger/tree/2ff86d2309a87dea1192d6f2d70895acaca306f6)；[MIT 许可](https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Godot Gemini–Antigravity Game Factory
+
+维护者：Sanjay Purswani (sanjsanj)。固定仓库提交：[0913eb7e4c2a](https://github.com/sanjsanj/godot-gemini-antigravity/tree/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6)；[MIT 许可](https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### PurrNet Cheetah
+
+维护者：Romer Intelligence / PurrNet。固定仓库提交：[692eea52d065](https://github.com/PurrNet/Cheetah/tree/692eea52d065c603e3d8eef4d9902e34925cb97e)；[MIT 许可](https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### OpenGameKit
+
+维护者：Selim.py (selimagirel)。固定仓库提交：[ecbabb954586](https://github.com/selimagirel/OpenGameKit/tree/ecbabb9545867584c20d09777c056f0c9a1319b7)；[MIT 许可](https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Bonekit
+
+维护者：mangerik。固定仓库提交：[e7eb633c1fbb](https://github.com/mangerik/bonekit/tree/e7eb633c1fbbaa2427c42ff69f9810951d20ddee)；[MIT OR Apache-2.0 许可](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-MIT)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### BalanceKit
+
+维护者：BalanceKit contributors (jigballeta)。固定仓库提交：[9f1c4e41288e](https://github.com/jigballeta/BalanceKit/tree/9f1c4e41288ee90e36aef42ec57f0c4c892b1344)；[MIT 许可](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Neko Animator
+
+维护者：Neko Legends。固定仓库提交：[55d3d5fe547a](https://github.com/neko-legends/neko-animator/tree/55d3d5fe547ad563016947c393b7f550a66cd360)；[MIT 许可](https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### NiagaraAsCode
+
+维护者：NiagaraAsCode contributors (sheeepa)。固定仓库提交：[f6442e43f5f0](https://github.com/sheeepa/NiagaraAsCode/tree/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc)；[MIT 许可](https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### AgentRender
+
+维护者：AgentRender contributors (LoreGlow)。固定仓库提交：[de685677aa61](https://github.com/LoreGlow/AgentRender/tree/de685677aa61265535a8c02aca0d13c36943dc26)；[MIT 许可](https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### GameDev Craft
+
+维护者：Nemanja Dragun。固定仓库提交：[9902ae20f9b7](https://github.com/ndragun92/gamedev-craft/tree/9902ae20f9b7e4fd9680a1e79219818158b66f2e)；[MIT 许可](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Packsmith
+
+维护者：maku85。固定仓库提交：[05792991d9b9](https://github.com/maku85/packsmith/tree/05792991d9b9f5abac1bf76a757f8f4f5cbb442c)；[MIT 许可](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Simwren
+
+维护者：Daniel Dewhurst。固定仓库提交：[58af42af5c28](https://github.com/danjdewhurst/simwren/tree/58af42af5c2871c5b7fc1a117852a37081ca9e34)；[MIT 许可](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。

@@ -6201,5 +6201,289 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "opengamekit-selimagirel",
+    "name": "OpenGameKit",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Procedural pixel-art and game asset workbench with presets and optional agent integration.",
+    "detail": "Pinned usage guide documents local palette-based sprite, tile and effect customization, export recipes and procedural audio tooling. Software is MIT; supplied character artwork is separately credited and not covered automatically. Preset and compatibility claims are from maintainers, not measured here; no artwork, audio, generation, installation or export performed.",
+    "url": "https://github.com/selimagirel/OpenGameKit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/selimagirel/OpenGameKit/tree/ecbabb9545867584c20d09777c056f0c9a1319b7"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/LICENSE"
+      },
+      {
+        "label": "Pinned docs/GUIDE.md",
+        "url": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/docs/GUIDE.md"
+      },
+      {
+        "label": "Pinned THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Sprite generation",
+      "Tilesets",
+      "Agent tools"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "bonekit-mangerik",
+    "name": "Bonekit",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "SVG vector character animation authoring and portable Godot/web runtime contract.",
+    "detail": "Pinned runtime specification defines fixed time-step inputs, basic movement, action clips, signal semantics and shared conformance data; the AI gateway protocol documents agent communication separately. Code is dual MIT/Apache-2.0; character and codec rights have separate boundaries. Runtime equivalence is specified, not independently tested; no editor or media accessed.",
+    "url": "https://github.com/mangerik/bonekit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/mangerik/bonekit/tree/e7eb633c1fbbaa2427c42ff69f9810951d20ddee"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-MIT"
+      },
+      {
+        "label": "Pinned LICENSE-APACHE",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-APACHE"
+      },
+      {
+        "label": "Pinned docs/runtime-spec.md",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/docs/runtime-spec.md"
+      },
+      {
+        "label": "Pinned docs/ai-protocol.md",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/docs/ai-protocol.md"
+      }
+    ],
+    "tags": [
+      "SVG",
+      "Character animation",
+      "Godot",
+      "Runtime contract"
+    ],
+    "stages": [
+      "assets",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "neko-animator",
+    "name": "Neko Animator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "3D rig animation editor with IK, hand and foot pins, spring motion and export-oriented authoring.",
+    "detail": "Pinned README and standalone spring-step source describe a timeline, IK, limb pinning and a shared spring update for baking and runtime. Maintainer documentation describes model export and foot-slide measurements; no imported character, runtime clip, FBX/GLB export or accuracy check was performed.",
+    "url": "https://github.com/neko-legends/neko-animator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/neko-legends/neko-animator/tree/55d3d5fe547ad563016947c393b7f550a66cd360"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/LICENSE"
+      },
+      {
+        "label": "Pinned src/core/spring-step.ts",
+        "url": "https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/src/core/spring-step.ts"
+      }
+    ],
+    "tags": [
+      "Animation",
+      "IK",
+      "Rigging",
+      "Foot contact"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "niagara-as-code-sheeepa",
+    "name": "NiagaraAsCode",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Bidirectional text workflows and Git mirrors for Unreal Niagara effects.",
+    "detail": "Pinned plugin guide describes native GraphDsl/ToolsetRegistry and compatibility backends, source-of-truth uasset editing, transactional rollback after parse or compile failures and deterministic ndsl mirrors. The author documents UE version ranges and coverage; no engine, plugin, effect compilation or parity run was performed.",
+    "url": "https://github.com/sheeepa/NiagaraAsCode",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sheeepa/NiagaraAsCode/tree/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/LICENSE"
+      },
+      {
+        "label": "Pinned Plugins/NiagaraDslToolset/README.md",
+        "url": "https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/Plugins/NiagaraDslToolset/README.md"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Niagara",
+      "VFX",
+      "MCP",
+      "Version control"
+    ],
+    "stages": [
+      "assets",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "agentrender-loreglow",
+    "name": "AgentRender",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Source-reviewed Blender and Unreal scene observation/editing prototype with persistent sessions and quality routing.",
+    "detail": "Pinned validation explicitly marks the development snapshot release blocked, with measurements limited to two Blender scenes, two Unreal maps and three game templates on one Linux NVIDIA host. Router source distinguishes quality tiers. No performance or visual parity claim is independently established; no render, plugin installation or execution.",
+    "url": "https://github.com/LoreGlow/AgentRender",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LoreGlow/AgentRender/tree/de685677aa61265535a8c02aca0d13c36943dc26"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/LICENSE"
+      },
+      {
+        "label": "Pinned docs/VALIDATION.md",
+        "url": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/docs/VALIDATION.md"
+      },
+      {
+        "label": "Pinned agentrender/router.py",
+        "url": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/agentrender/router.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Unreal Engine",
+      "Scene editing",
+      "Visual feedback",
+      "Agent tools"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "packsmith-maku85",
+    "name": "Packsmith",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-assisted procedural 3D asset pack generation from a shared style specification.",
+    "detail": "Pinned skill and README document style-driven code generation, shared palettes, GLB packs and selection manifests. Code MIT; example packs CC0 while the referenced photograph has separate rights. No source assets, models, reference photo, rendering or exports performed; output quality is not independently verified.",
+    "url": "https://github.com/maku85/packsmith",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/maku85/packsmith/tree/05792991d9b9f5abac1bf76a757f8f4f5cbb442c"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Asset generation",
+      "GLB",
+      "Procedural modeling",
+      "Agent skills"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

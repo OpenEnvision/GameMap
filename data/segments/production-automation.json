@@ -3637,5 +3637,197 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-asset-ledger-sik8h",
+    "name": "Godot Asset Ledger",
+    "category": "publishing",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local Godot asset-provenance ledger and disclosure, credits and audit draft generator.",
+    "detail": "Pinned MIT README and Python source describe a standard-library CLI recording per-asset or glob origin, model, licence and credit metadata, auditing missing entries and generating editable release disclosure and credit drafts. The author explicitly says it does not validate recorded licences or submit to stores, holds no credentials and is not legal advice. No actual project scan, file modification, store submission, policy verification or execution performed.",
+    "url": "https://github.com/sik8h/godot-asset-ledger",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sik8h/godot-asset-ledger/tree/2ff86d2309a87dea1192d6f2d70895acaca306f6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/LICENSE"
+      },
+      {
+        "label": "Pinned asset_ledger.py",
+        "url": "https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/asset_ledger.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Asset provenance",
+      "AI disclosure",
+      "Release preparation",
+      "Audit"
+    ],
+    "stages": [
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-gemini-antigravity-sanjsanj",
+    "name": "Godot Gemini–Antigravity Game Factory",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented Godot project template with staged handoffs, headless error detection, controller focus-graph tests and GPU capture scripts.",
+    "detail": "Pinned MIT source shows a sequential headless runner treating script errors as failures despite a zero exit code, a BFS focus-graph and user-facing copy test, and a windowed screenshot script with explicit resolution presets. Screenshot script expects an authored capture scene and only checks output presence, not gameplay quality. Author labels Godot 4.8 and store-readiness aspirations; neither engine version support nor actual release readiness was independently tested. No editor, package, credentials, media or store action.",
+    "url": "https://github.com/sanjsanj/godot-gemini-antigravity",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/tree/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/LICENSE"
+      },
+      {
+        "label": "Pinned tools/run_tests.py",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tools/run_tests.py"
+      },
+      {
+        "label": "Pinned tests/test_focus_graph.gd",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tests/test_focus_graph.gd"
+      },
+      {
+        "label": "Pinned tools/capture_screenshots.py",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tools/capture_screenshots.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Agent workflow",
+      "Headless testing",
+      "Controller QA",
+      "Screenshot capture"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "purrnet-cheetah",
+    "name": "PurrNet Cheetah",
+    "category": "production",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Deterministic multiplayer ECS runtime with a separate simulation layer, prediction and rollback.",
+    "detail": "Pinned README describes a simulation written in the engine language and compiled to native code or WebAssembly, with server authority, prediction, rollback and multi-engine packages. The license credits Romer Intelligence, Pebbles Games Consultancy and Riten SARL. Bit-identical execution and compatibility are author claims; no compiler, samples, servers or benchmarks were run.",
+    "url": "https://github.com/PurrNet/Cheetah",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/PurrNet/Cheetah/tree/692eea52d065c603e3d8eef4d9902e34925cb97e"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/LICENSE"
+      }
+    ],
+    "tags": [
+      "Multiplayer",
+      "Rollback",
+      "ECS",
+      "Determinism"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "balancekit-jigballeta",
+    "name": "BalanceKit",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local game-economy modeling, seeded simulations and read-only agent balance checks.",
+    "detail": "Pinned scenario and agent documentation describes baseline-versus-candidate comparison, individual-player traces, seeded runs and read-only MCP operations. The maintained harbor example expects specific failures and a passing proposal; this is an author-defined regression example, not independent player evidence. No scenario, package or MCP server run.",
+    "url": "https://github.com/jigballeta/BalanceKit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jigballeta/BalanceKit/tree/9f1c4e41288ee90e36aef42ec57f0c4c892b1344"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/LICENSE"
+      },
+      {
+        "label": "Pinned docs/agents.md",
+        "url": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/docs/agents.md"
+      },
+      {
+        "label": "Pinned docs/scenarios.md",
+        "url": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/docs/scenarios.md"
+      }
+    ],
+    "tags": [
+      "Game balance",
+      "Economy",
+      "Simulation",
+      "MCP"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

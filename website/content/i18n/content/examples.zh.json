@@ -15250,5 +15250,133 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:time-racers-anchorintegrationllc": {
+    "description": "具有海岸赛道、圈速计时和对手车辆的风格化卡丁车竞速游戏。",
+    "aiUse": "作者披露 Codex 参与原创代码及生成素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-last-wick-pratyaksha-prasad": {
+    "description": "以火焰角色、绘制桥梁和关卡目标为特色的绘画物理谜题游戏。",
+    "aiUse": "作者披露 Codex 参与实现和测试，并说明环境绘画使用 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:snowball-paradox-gollyer2": {
+    "description": "通过雪球回声重放先前行动来解开房间谜题的时间循环平台游戏。",
+    "aiUse": "作者披露 Codex 构建原型，Claude Code 重建游戏。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:plastic-patrol-kirtus-justus": {
+    "description": "在渲染桌面上使用玩具角色、办公用品和场景目标的回合制游戏。",
+    "aiUse": "作者披露 Codex 参与实现、Blender 建模、测试及发布。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:mochi-mochi-breakout-tanuu5": {
+    "description": "具有变形糯米团方块和辅助道具的渲染三维打砖块游戏。",
+    "aiUse": "作者披露 Claude Code 参与开发并描述自动化 Chrome 测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ebbwall-asalundberg0-code": {
+    "description": "涉及多时代、渲染城堡城镇及资源管理的城市与王国模拟游戏。",
+    "aiUse": "作者披露 Claude Code 参与开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:side-hustle-city-that-ai-putzing-girl": {
+    "description": "具有配送任务、交通、区域推进及车辆升级的城市驾驶游戏。",
+    "aiUse": "作者披露 Claude Code 参与实现及作者指导的测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:afterclock-bl6ser": {
+    "description": "具有投篮时机、得分记录及回放机制的第一人称篮球游戏。",
+    "aiUse": "作者披露 Codex 参与实现和素材流水线。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:istanbul-two-sides-muhammet-emin-akyuz": {
+    "description": "具有虚构化城市区域及剧情任务的浏览器城市探索驾驶游戏。",
+    "aiUse": "作者披露 Claude Code 与专业智能体参与代码、素材及文档。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:saturn-league-celsowm": {
+    "description": "具有计时比赛、加速及分屏模式的原创复古车辆足球游戏。",
+    "aiUse": "作者披露 Claude Code 参与开发，并说明仅在模拟器中测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:vyber-5-baleboy": {
+    "description": "具有短篇可玩章节及时间交互的风格化虚构巨型机器人游戏。",
+    "aiUse": "作者披露 Claude Code 参与开发，Google Gemini 参与二维角色素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:basar-the-loyal-guardian-nomad-ai-ochmn": {
+    "description": "具有牧羊犬伙伴、羊群目标及文本或语音指令界面的牧羊游戏。",
+    "aiUse": "作者披露 Claude Code 参与设计、实现、模型及测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cactus-country-drwillard": {
+    "description": "具有区域探索与图鉴目标的第一人称仙人掌摄影游戏。",
+    "aiUse": "作者披露使用 Claude Opus 5.6 从单次提示开发游戏。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:sakura-ronin-drivenup": {
+    "description": "具有回合计时及樱花场景的渲染虚构武士对决游戏。",
+    "aiUse": "作者披露使用 Claude 与 Blender 构建和优化游戏。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:fracture-parallel-realities-kartavya": {
+    "description": "具有联动双重世界、步数限制及热量交互的悬浮岛屿谜题。",
+    "aiUse": "作者披露 Claude Code 参与开发，并记录浏览器证据采集流程。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:weekend-autocross-diggintootherside": {
+    "description": "具有车辆选择和个人最佳成绩记录的三维锥桶赛道计时游戏。",
+    "aiUse": "作者披露 Claude 参与开发，并描述无图形界面的机器人基准。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }

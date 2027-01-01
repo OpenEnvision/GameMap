@@ -25699,5 +25699,145 @@
     "description": "48060229d33a31d4233e5acc6d5e0e98f37863788158f030b7488413fd9bdd56",
     "aiUse": "10012e123b97aa2d06d9b78a7fc3f8369677fc2af4047ead283db141e4a5feea",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "resource:game-reviewer-skill-datto": {
+    "summary": "43443bc03ef1f517e3c2027003e96731ded0b5aaaae074d72af28d9e479988f9",
+    "detail": "8f80d88d5a643f832171735e6f60dde67711ef4b2a53992b4882db640a2fff27"
+  },
+  "resource:game-feel-jalapenoseed": {
+    "summary": "6a53e3d42ae6c8b17d2c091a8fc07ccdddc7794e415d76e0386c5536e9b91c8b",
+    "detail": "7f776cbfe515b3e4f9d51ea371e4b410f813292e4b1806bd732555fc0e7c2a74"
+  },
+  "resource:xogot-ios-3d-skills-rookiegamez": {
+    "summary": "38606cffbb8581ad8154280f98a6799494462dcd558a250d1dfe43037efcc416",
+    "detail": "8795b2e86edba79e6ae1e88664880d7244ce82ac1726027f4decf1d7cb032ee8"
+  },
+  "resource:godot-asset-ledger-sik8h": {
+    "summary": "5bc454a5856f48e753992ad90ee7fd2d6a11476bf9b59181461105455d0c0290",
+    "detail": "ae924de4e1a8d3844345b2105f21a05746d4a7576b68fa977bd47423757c059f"
+  },
+  "resource:godot-gemini-antigravity-sanjsanj": {
+    "summary": "9e5ff7aaec6b5c348e86cde67c257b1cdf87361bed39a404babeec3f16b701b2",
+    "detail": "1be39cdd88fe4f6a2865d7e407ea60788b930c1eb8db94ca91baf57db131f789"
+  },
+  "resource:purrnet-cheetah": {
+    "summary": "fafad8b4be32d9ee7f040b356adf30ec7661e6834b00e1312805d8cb29d72625",
+    "detail": "293d766e37040dd8570e56079f9cdb8b400eab71df62754fefab3d84eb5581e2"
+  },
+  "resource:opengamekit-selimagirel": {
+    "summary": "382d2f961c815a3bd57fe673a63d3eb3db4f890d0fcd0624dc849fac6c64bfba",
+    "detail": "193d8ddaaa27c62ceea5880a03739a69d1f500e656c56b885e82c4335484cd47"
+  },
+  "resource:bonekit-mangerik": {
+    "summary": "caed296aa2dfa92acc1fd5e43a1d950c0628d2612a721e19402b185b34551b60",
+    "detail": "f20622f71183b36fb9e24e160cb7b0248cf3a42d89d8a4f6728163e4b0da95f3"
+  },
+  "resource:balancekit-jigballeta": {
+    "summary": "21cf4537523bb342896441ab2870f26af486a6b85410c23a3c81b03e10a95ccd",
+    "detail": "b69565186dcc7ef52a601e2b199065d9a1b945686a3acef058f3865085b6c3ac"
+  },
+  "resource:neko-animator": {
+    "summary": "058e75d2149e0a1ecdd6d126e5f13478969c4fd933b60dcc4f0b56a0dd7c35ba",
+    "detail": "20f3d0f3e8545130c076a721027d7232aa74f225bf278170147a17d749435d48"
+  },
+  "resource:niagara-as-code-sheeepa": {
+    "summary": "4cb61847767489659f64d82855e97f19c3229719c86db1f6544d9ebec0d79801",
+    "detail": "283900fb5d9ad94090333f8ac2b56692fbfc86c17e1cfcaf28e380ed28f07717"
+  },
+  "resource:agentrender-loreglow": {
+    "summary": "2fc313208049c1c0a120aa80266fce1d42ab5aa01a1f665f18598878b8eac45e",
+    "detail": "5c4259ca9fda0e27e314099f952bfbc1d1c63fef97183c4afcbf478b4edca3fe"
+  },
+  "resource:gamedev-craft-ndragun": {
+    "summary": "065e3fe2a9c00c3aa944c0670a1fc5ff4f59d9ef5b826a178fd2b6e2a540a610",
+    "detail": "7176e4e76f55a8c1bc45c44bfd02fd15ca8cd791117d08946744f8399ab34aea"
+  },
+  "resource:packsmith-maku85": {
+    "summary": "51efbda1d79711f1339a94f798627a164270658ed03063f34806f1aa0c774646",
+    "detail": "97cca4a1ff158b3d590e370724a64b17d703709eac8429f11db8ff2b2ad70ad9"
+  },
+  "resource:simwren-danjdewhurst": {
+    "summary": "5ab0816af45cb40c1cdaf1ec283674cb6bd7b2ad42163632124e771f200e46d3",
+    "detail": "3ef86edc3e4ee9bc9909e3912474afb837aaa2986ecde70ad2abd05b0406c33e"
+  },
+  "example:time-racers-anchorintegrationllc": {
+    "description": "9878de292f1ed66c124f7d3d938aac6ce3f346e5871354a0a00e998a35cdc220",
+    "aiUse": "d15c456992acb8149c5d09f9e2a8287467ad9380a59cd60737ad9bd8b859dd9a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-last-wick-pratyaksha-prasad": {
+    "description": "6e10aa0ee6befd374f2c52cdb7e00007051284a28519ccf46ea56cc3b2ce6804",
+    "aiUse": "94df2498cc2a68ebc2b95d47fab2b4ea80289b3a494dbcaca3d286380af932e8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:snowball-paradox-gollyer2": {
+    "description": "980f166a2640c8535cde3ae56dd3034aa15d3c09884309fe58d7e3d2cb229519",
+    "aiUse": "c6109a2c8dfee671534d4cb91bc1bcafa9c2f0310131e6a11eca0110ac1562a3",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:plastic-patrol-kirtus-justus": {
+    "description": "20b271d1645e72e0d3d83eca3ad1bacb3d3bfaa0853d13533fc9cac1800fe6b4",
+    "aiUse": "a6630d695c471731d04ee4c7bb5803e7b757f8f0771e764cbfd7e08e483dbb37",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:mochi-mochi-breakout-tanuu5": {
+    "description": "b1834c3b3972a83c551622d5b30bc990cbc882a21ac5ed9d7d8dfd019ae9ba12",
+    "aiUse": "927aa826f5e76dd5e5e6da7c5742eda53f29280204e8f321883e3e9e39ac7b78",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:ebbwall-asalundberg0-code": {
+    "description": "c76d2bec13c7e6b223b727ed3229dde83e73a8b0a69abe328f65d384aa551977",
+    "aiUse": "e0e0d0616ceb6b554604e66b7aff0a15650f9753a6c1fc1e592975b4f171df0a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:side-hustle-city-that-ai-putzing-girl": {
+    "description": "bce9b71ab1f879a1de3ed2e9a7b7b01ac147e424d5cc8c9077a0e05e83fddc07",
+    "aiUse": "5b66f121b1687f766e83e195f908cec5cd5039356e0a36190b18050979b817c9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:afterclock-bl6ser": {
+    "description": "5458fba460dff452271e09ef3df491b279bd34a2e62ce8109bdef862666bf1c9",
+    "aiUse": "a9c02a5997dfb71ecfef9cb22620c1a5fad9ced86cffd297d4d8aff0d9acca5e",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:istanbul-two-sides-muhammet-emin-akyuz": {
+    "description": "e6cb634b058af6f937d6a8f993c747514c0e750dd7dba0b7efeec8f5f226c709",
+    "aiUse": "d662b92157c4135c7a961c0bf996430a7c3c2db370d9e4b5744142ce84532ed5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:saturn-league-celsowm": {
+    "description": "c5baabc7ac9c75b0973a841c5e8936503dfc6982a35157fc2d8d17812418d6cc",
+    "aiUse": "04d985987ed3c09db2ecbdb6dc9de27b348a16580674e4a877310506be684773",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:vyber-5-baleboy": {
+    "description": "961b4fb7f65524815421ffe3da112b6725babab8beebe546586faace02db58a2",
+    "aiUse": "03a300936f421839d4337dd4c4128e1568febc7a5e8f5a1b371eada9b72285d2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:basar-the-loyal-guardian-nomad-ai-ochmn": {
+    "description": "d62ca5c909b01309140d0b2cc168e3b74893b5f0e4609d96474c99395bb29f6b",
+    "aiUse": "c10f3bb7ccb801e09e5af386d86024df9cb444a29e56ef6cfca1cf76c9f7b74e",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cactus-country-drwillard": {
+    "description": "c6d9fe9b83733bb79243f7e28c960dfddfa66f8981a38063b18fdcb54777da16",
+    "aiUse": "70c202fc1c777a991c124ca4dabc7ac825b664712ba9374ea44a9583ba10fbb9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:sakura-ronin-drivenup": {
+    "description": "cfd270d7395dc70e3e18901cf939094cd14443874e38ddd730eeec7c85d93c9c",
+    "aiUse": "19b1d0b55a718f08592f3af5db79554feed8b4f403ef695b64c6736a54192030",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:fracture-parallel-realities-kartavya": {
+    "description": "9e6fa2aeb420339aec9396afa7795557413c44a8e5070b9559ea0485cd5343e9",
+    "aiUse": "61b51d9f3c369ba4dc724806abb80577e7afff0d6a15ebd3b78335e231048874",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:weekend-autocross-diggintootherside": {
+    "description": "8df8743942479eca35daa54796417c179dc165c03152362b60a423294787af8b",
+    "aiUse": "bc09223c1a334d560c078b2b37829a36872dd40f2d05f01617ffc0418e0c85a2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }
