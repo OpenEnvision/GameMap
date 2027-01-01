@@ -15570,5 +15570,269 @@
       "查阅作者披露与原始游戏截图。",
       "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
     ]
+  },
+  "example:one-nice-photo-bysergimm": {
+    "description": "限时的恐龙家庭合照挑战，包含实时渲染角色与有趣的姿势调整。",
+    "aiUse": "作者披露 Claude（Anthropic）参与设计、代码与程序化 3D 资产，未确认具体客户端。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:last-match-3d-polishfletcherwalk": {
+    "description": "限时潜行冒险，微小的旅者在火柴熄灭前穿越巨大的房间。",
+    "aiUse": "作者明确披露 AI 辅助代码、图像、声音及文本，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:little-witch-is-late-madrodenteam": {
+    "description": "限时法术牌组谜题，小女巫规划法术并攀登正在坍塌的塔楼。",
+    "aiUse": "团队明确披露 Claude Code 与 Codex 参与编程。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:koi-rewind-liuguolai": {
+    "description": "限时循环谜题，锦鲤沿过去的轨迹游动、盛开莲花并完成灯笼铃声接力。",
+    "aiUse": "作者披露 Codex 参与设计与 Canvas 编程，Claude Code 审阅时间逻辑并建议接力机制。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:tenfold-glow-dewforestgames": {
+    "description": "时间循环花园谜题，多次飞行互相协作点亮花朵并收集水滴。",
+    "aiUse": "作者披露 Codex 参与设计、JavaScript 代码、Canvas 美术与动画。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:chamber-shift-crimphardergames": {
+    "description": "第一人称工作室谜题，在 3D 导航与嵌套的 2D 收集挑战间切换。",
+    "aiUse": "作者披露 AI 辅助代码、图像、声音与文本；未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:10-second-isle-ggamjin": {
+    "description": "限时浮岛经营游戏，包含工人、奇幻生物与资源进度。",
+    "aiUse": "作者明确署名 Claude 参与代码与 3D 模型，未确认具体客户端。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:undone-in-ten-sleepy-drum": {
+    "description": "限时毛线互动游戏，包含针织角色与倍数机制。",
+    "aiUse": "作者称 Claude AI agent 参与设计、编码与测试；测试为作者自述。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:get-well-bear-nervousmachine": {
+    "description": "刺绣风格游戏，使用缝线与材料修补毛绒角色。",
+    "aiUse": "作者披露 Claude Code Opus 5.6 参与编码，Sonnet 5.6 协助测试与写作。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:the-false-building-experimentbasedesign": {
+    "description": "固定视角像素走廊中的限时电梯决策游戏。",
+    "aiUse": "作者署名 ChatGPT 与 Codex GPT-6.3 Astra 参与代码和图像，Muse 参与设计简报和质量检查。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:ten-of-me-ak-deploy": {
+    "description": "限时 3D 人偶曝光游戏，包含曝光图像累积与评分。",
+    "aiUse": "作者署名 Claude Code 参与游戏代码；作者链接的仓库含 Three.js 渲染目标与评分代码。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:last-airlock-bobiality": {
+    "description": "限时水下站救援电梯游戏，通过单一门控与虚构走廊来客进行判断。",
+    "aiUse": "作者披露 AI 辅助编程、写作、美术及声音；未确认具体编程助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:duck-rescue-10-seconds-doublelattecapy": {
+    "description": "限时街机游戏，通过水波将橡皮鸭引导至安全区域。",
+    "aiUse": "作者披露 AI 辅助代码和图像；未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:echoes-of-ten-asterai": {
+    "description": "时间循环方格谜题，协作过往路径来激活符文并通过门。",
+    "aiUse": "作者署名 ChatGPT 参与设计、代码、美术与测试，Atlas（ChatGPT）和 Claude 参与设计审阅。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:slow-melt-gabriel-rauber": {
+    "description": "限时物理平台游戏，针织雪人抛掷头部攀登雪地关卡。",
+    "aiUse": "作者署名 Claude 参与代码和合成声音、Codex 参与美术；设计和测试为作者自述的人类工作。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:echo-station-peterxing": {
+    "description": "无声限时中继谜题，记录的光线路径通过时间回溯协作。",
+    "aiUse": "作者披露 ChatGPT/Codex 参与概念、逻辑、代码、程序化 Canvas 画面与文本。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:matchless-purrmafrost": {
+    "description": "限时物理街机游戏，操控火焰在火柴燃尽前跨越不同火柴。",
+    "aiUse": "作者署名 Claude Code 参与点子、规则、代码、图像与声音。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:no-peeking-rayden-nguyen": {
+    "description": "限时卡通潜行游戏，躲避偷看的怪兽并收集饼干。",
+    "aiUse": "作者署名 Claude Code 参与制作，并称美术由代码绘制。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:short-staffed-gufler": {
+    "description": "快节奏烘焙迷你游戏，包含混合、烘焙、装饰和配送订单。",
+    "aiUse": "作者署名 Codex 参与编程、设计与测试，使用 GoboScript/TurboWarp 进行整合。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:the-tenth-second-kaharamamm": {
+    "description": "点击式时间循环悬疑谜题，在反复的十秒间隔中探索房屋并修复时钟。",
+    "aiUse": "作者披露 AI 辅助代码、图像、声音及文本，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:last-flake-bytexa": {
+    "description": "第一人称扫雪模拟试玩版，包含设备升级与自动化助手。",
+    "aiUse": "作者披露 AI 辅助代码，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:lunafab-donaldfe": {
+    "description": "3D 月面工厂模拟，包含六边格建设、资源物流和限时进度。",
+    "aiUse": "作者署名 Google Antigravity 与 Gemini 辅助开发。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:primal-slacker-hacphong": {
+    "description": "低多边形史前冒险，包含探索、制作和生存进度。",
+    "aiUse": "作者披露 AI 辅助代码，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:sandslop-beach-vacuum-sandslop": {
+    "description": "第一人称海滩清洁模拟，包含设备升级和不同岛屿。",
+    "aiUse": "作者署名 Claude 参与代码与文本，并称海滩与资产由游戏代码生成。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:scrapbound-elvenslayer": {
+    "description": "低多边形车辆街机 roguelite 原型，包含竞技场波次与卡车升级。",
+    "aiUse": "作者署名 Claude 与 Codex 参与代码及设计，并介绍自研 C# 引擎。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:swingborn-arena-knutgames": {
+    "description": "风格化奇幻竞技场游戏，包含蓄力释放、不同角色与进度。",
+    "aiUse": "作者署名 Claude 参与代码、模型、声音与文本；人工测试为作者自述。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:vibe-knuckle-yealeygames": {
+    "description": "水彩风奇幻动作 roguelite，包含房间进度、效果与首领遭遇。",
+    "aiUse": "作者署名 Claude 参与代码与文本，Gemini 和 Qwen-Image 参与美术阶段，随后人工重绘。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:nine-wagons-ninewagons": {
+    "description": "西部题材生存策略游戏，包含路线选择、资源管理与回合制遭遇。",
+    "aiUse": "作者明确署名 Claude Code 协助制作游戏。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:turtle-spa-nervousmachine": {
+    "description": "轻松的 3D 模拟游戏，使用游戏内工具清洁卡通海龟外壳。",
+    "aiUse": "作者署名 Claude Code Opus 5.6 参与代码、Sonnet 5.6 协助测试与文本。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:amal-oasis-amal": {
+    "description": "轻松的 3D 探索游戏，包含耳廓狐、动物伙伴与互动绿洲活动。",
+    "aiUse": "作者披露 AI 生成 3D 模型、插画与音乐，辅助代码和文本，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:aero-flight-sim-ariminterective": {
+    "description": "3D 飞行模拟游戏，包含追踪镜头、导航与职业进度。",
+    "aiUse": "作者披露 AI 辅助代码、图像、声音和文本，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:neko-dango-rileying": {
+    "description": "轻松物理谜题，在盒子里堆叠并合并猫形物件。",
+    "aiUse": "作者披露 AI 协助设计、JavaScript 开发与试玩测试，并生成美术。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:doobies-neek": {
+    "description": "派对游戏，包含棋盘玩法及色彩丰富的 3D 迷你游戏。",
+    "aiUse": "作者页面披露 AI 辅助代码、图像、声音与文本；所链接 AI 政策未能访问，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
   }
 }
