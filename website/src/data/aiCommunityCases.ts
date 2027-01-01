@@ -69775,4 +69775,1292 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "stamp-panic-mistmur",
+    "title": "Stamp Panic!",
+    "description": "A timed cartoon desk puzzle with fictional cases, a changing rule sheet and score streaks.",
+    "engine": "HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits OpenAI Codex for JavaScript, HTML, CSS, SVG, text and tests.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://mistmur.itch.io/stamp-panic",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Stamp Panic!",
+      "url": "https://mistmur.itch.io/stamp-panic",
+      "kind": "source",
+      "note": "11 seconds, score 40800, streak 46, request 047 and multiplier x10 are visible with ordinary decision buttons. Creator credits OpenAI Codex with JS, HTML, CSS, SVG, text and tests. Fictional cartoon game, not real-world permit or eligibility decisions; no independent runtime or audio. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://mistmur.itch.io/stamp-panic",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://mistmur.itch.io/stamp-panic",
+      "note": "The creator credits OpenAI Codex for JavaScript, HTML, CSS, SVG, text and tests."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "stamp-panic-mistmur",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "1eb7ef4a25618e4b4eb163ed565195e912d506cba1b8d523c4ba1872fcfd1724",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "doublewick-tidepoolpip",
+    "title": "Doublewick",
+    "description": "A lantern shadow puzzle with rotating shapes and two target silhouettes.",
+    "engine": "HTML5 Canvas",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits OpenAI Codex for Canvas code, artwork and automated tests.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://tidepoolpip.itch.io/doublewick",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Doublewick",
+      "url": "https://tidepoolpip.itch.io/doublewick",
+      "kind": "source",
+      "note": "Show 01/15, verified Kitten and Fish shapes, three stars, replay and next-show controls identify a completed game puzzle. Creator credits Codex for Canvas 2D code and assets and automated tests; no human playtesting is claimed. No independent runtime, audio or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://tidepoolpip.itch.io/doublewick",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://tidepoolpip.itch.io/doublewick",
+      "note": "The creator credits OpenAI Codex for Canvas code, artwork and automated tests."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "doublewick-tidepoolpip",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "37b69d87381f80b7b7c060fbcfee5a1989deb09e4ed2527cbe9824b0a117e248",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "foldstrike-titiksha",
+    "title": "Foldstrike",
+    "description": "A side-view origami animal duel with round timing and distinct fictional characters.",
+    "engine": "HTML5 Canvas",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits OpenAI Codex agents for game code, writing and procedural visuals.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://titiksha.itch.io/foldstrike",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Foldstrike",
+      "url": "https://titiksha.itch.io/foldstrike",
+      "kind": "source",
+      "note": "P1 Fox versus Wolf CPU, 48 seconds, live health bars and jump/fold inputs indicate an active fictional duel. Creator credits OpenAI Codex agents for Canvas game code, writing and procedural visuals. No independent runtime or audio; fictional game only. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://titiksha.itch.io/foldstrike",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://titiksha.itch.io/foldstrike",
+      "note": "The creator credits OpenAI Codex agents for game code, writing and procedural visuals."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "foldstrike-titiksha",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "d8e67bd968ca52171923d96896874ef9048bbb1267cc0634ef7b708fa330469c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "moonloom-joy0035",
+    "title": "Moonloom",
+    "description": "A moonlit thread puzzle with connected points, butterflies and move targets.",
+    "engine": "HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits OpenAI Codex for code and puzzles, with AI-assisted in-game backgrounds.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://joy0035.itch.io/moonloom",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Moonloom",
+      "url": "https://joy0035.itch.io/moonloom",
+      "kind": "source",
+      "note": "Level 9/18, 1/4 butterflies, one lit obstacle, moves 0 par 2 and undo, restart and hint controls establish the ordinary level state before moves. Author credits Codex for code and puzzle logic and AI generation for in-game backgrounds. No independent runtime, audio or package; actual creator gallery UI, not standalone generated art. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://joy0035.itch.io/moonloom",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://joy0035.itch.io/moonloom",
+      "note": "The creator credits OpenAI Codex for code and puzzles, with AI-assisted in-game backgrounds."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "moonloom-joy0035",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "5d5b1c773bc88cbf82393c07f620445a15d781f5ddc48b924d9aad0d5efc6b2a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "scrap-wars-multiversgaming",
+    "title": "Scrap Wars",
+    "description": "A stylized fictional vehicle competition with customizable components and arena rounds.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude for code and 3D models.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://multiversgaming.itch.io/scrap-wars",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Scrap Wars",
+      "url": "https://multiversgaming.itch.io/scrap-wars",
+      "kind": "source",
+      "note": "Round timer 69, 85% and 76% condition, part counts 10/12 and 9/12, and playback controls show an active in-game round. Author credits Claude for code and 3D models. Fictional game screenshot only; no real-world vehicle or weapon design, network access, runtime, audio or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://multiversgaming.itch.io/scrap-wars",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://multiversgaming.itch.io/scrap-wars",
+      "note": "The creator credits Claude for code and 3D models."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "scrap-wars-multiversgaming",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "2e4e39b45de9d83e7e9cba9c07e7e4efb5a16cf7a90bd4861aa21b47ad1af093",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "operation-north-pole-uzicrack",
+    "title": "Operation North Pole",
+    "description": "A monochrome first-person cartoon adventure with workshop rooms and gate objectives.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Google AI Studio for development.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://uzicrack.itch.io/northpole",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Operation North Pole",
+      "url": "https://uzicrack.itch.io/northpole",
+      "kind": "source",
+      "note": "The HUD shows elapsed 00:33, gate buttons 0/2, health 100 and a sealed-gate notification within the fictional room. Author lists Google AI Studio for development and Suno; no music accessed or reproduced. Fictional game only, no real-world weapon or tactic details, independent runtime or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://uzicrack.itch.io/northpole",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://uzicrack.itch.io/northpole",
+      "note": "The creator credits Google AI Studio for development."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "operation-north-pole-uzicrack",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "9e7e71da6860cc21b12ad0c02e09674b6b40c786769cb362a14a40e64a2bf899",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "one-more-layer-kkssn55",
+    "title": "One More Layer",
+    "description": "A portrait stacking game with delivery goals, timing feedback and cartoon cats.",
+    "engine": "HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude and OpenAI Codex for code and text.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://kkssn55.itch.io/one-more-floor",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: One More Layer",
+      "url": "https://kkssn55.itch.io/one-more-floor",
+      "kind": "source",
+      "note": "Five layers, three hearts, Perfect x1.1 and a seven-loaf delivery goal identify actual interactive stacking progress, not a cover. Author credits Claude and OpenAI Codex for code and text, and AI-assisted 3D/rendered sprite art. Planar portrait interaction classified 2D conservatively; no independent runtime, audio or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://kkssn55.itch.io/one-more-floor",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://kkssn55.itch.io/one-more-floor",
+      "note": "The creator credits Claude and OpenAI Codex for code and text."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "one-more-layer-kkssn55",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "c501b0637a7066898b99e6bf179f19e0efe53105d57ed1a21c1c48b34528ed29",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "undercroft-vendatta77",
+    "title": "Undercroft",
+    "description": "A rendered dungeon adventure with shapeshifting and cooperative arena objectives.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude for code, systems and checks.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://vendatta77.itch.io/undercroft",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Undercroft",
+      "url": "https://vendatta77.itch.io/undercroft",
+      "kind": "source",
+      "note": "Floor 10 Boss 0:14, The Changeling, health and mass indicators, four form slots and a bestiary message show an ordinary game state. Author credits Claude for code, systems and checks and lists Three.js. No independent runtime, network, audio or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://vendatta77.itch.io/undercroft",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://vendatta77.itch.io/undercroft",
+      "note": "The creator credits Claude for code, systems and checks."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "undercroft-vendatta77",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "153ea08f2dfa0c43158f9eb66707a242b6327656fce8d128a238ec4ea2d02c58",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "chameleon-overdrive-indisync",
+    "title": "Chameleon Overdrive",
+    "description": "A 3D fictional stealth action game in a stylized built environment.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Google AI Studio and AI-assisted coding.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://indisync.itch.io/chameleon-overdrive",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Chameleon Overdrive",
+      "url": "https://indisync.itch.io/chameleon-overdrive",
+      "kind": "source",
+      "note": "The fixed perspective scene has recognizable player, rotating-looking radar rays, colored floor tiles, obstacles and collectible nodes corresponding to the author's stealth puzzle description. No numeric HUD or progress claim; gallery shows actual game geometry rather than a cover or title. Author explicitly credits Google AI Studio and AI-assisted coding. No independent runtime, audio or package; no real-world security evasion advice. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://indisync.itch.io/chameleon-overdrive",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://indisync.itch.io/chameleon-overdrive",
+      "note": "The creator credits Google AI Studio and AI-assisted coding."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "chameleon-overdrive-indisync",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "018bd3200c3f36d68ce419b52ce9549be9ff21aaefae167f5f1eeb483a1e0606",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "deadwater-kingterse",
+    "title": "Deadwater",
+    "description": "A fictional open-world sailing adventure with underwater environments and exploration.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Google AI Studio for AI-assisted prototyping and coding.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://kingterse.itch.io/deadwateronlinecom",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Deadwater",
+      "url": "https://kingterse.itch.io/deadwateronlinecom",
+      "kind": "source",
+      "note": "Ghost Ship Hunt 13:59, Captain 37/42, ship hold 6/36, eight quests and the named ghost vessel establish ordinary game UI; original portrait aspect retained. Author credits Google AI Studio and AI-assisted coding under human direction. No independent runtime, download, account, audio or real-world sailing advice. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://kingterse.itch.io/deadwateronlinecom",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://kingterse.itch.io/deadwateronlinecom",
+      "note": "The creator credits Google AI Studio for AI-assisted prototyping and coding."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "deadwater-kingterse",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "f9082fe1458dd6c2f48301e4f238a345d956f9d2f652059ae3e4cec9793410fd",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "project-ferrum-scrap-abdullahaalanazi",
+    "title": "Project Ferrum: SCRAP",
+    "description": "A first-person work-in-progress science-fiction horror adventure.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude for most code and Meshy for models.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://abdullahaalanazi.itch.io/project-ferrum-scrap",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Project Ferrum: SCRAP",
+      "url": "https://abdullahaalanazi.itch.io/project-ferrum-scrap",
+      "kind": "source",
+      "note": "The objective Reset the breakers 2/3 and small aiming/interaction marker appear in a rendered environment; not the separate poster, start menu or scripted dialogue shot. Author credits Claude for most code and Meshy for models. Creator identifies work-in-progress Windows demo; no download/install, native runtime, audio, video or electrical instructions. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://abdullahaalanazi.itch.io/project-ferrum-scrap",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://abdullahaalanazi.itch.io/project-ferrum-scrap",
+      "note": "The creator credits Claude for most code and Meshy for models."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "project-ferrum-scrap-abdullahaalanazi",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "79d2356590365af6b6febe986fff11f2d9147c32214a22e66a01d0eea85ee6c5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "crowd-surf-inked-alien",
+    "title": "Crowd Surf",
+    "description": "A stylized crowd-surfing arcade physics game with score feedback.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for programming and code-generated graphics.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://inkedalien.itch.io/crowd-surf",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Crowd Surf",
+      "url": "https://inkedalien.itch.io/crowd-surf",
+      "kind": "source",
+      "note": "Level 9, elapsed 0:13, par 2:45, collectible and VIP counters plus hype meter show an ordinary active game state. Author credits Claude Code for code-generated graphics and programming, and AI-generated cover art separately. Selected screenshot is game UI, no audio accessed or music generated, no independent runtime. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://inkedalien.itch.io/crowd-surf",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://inkedalien.itch.io/crowd-surf",
+      "note": "The creator credits Claude Code for programming and code-generated graphics."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "crowd-surf-inked-alien",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "6c2c507f0826532140ee7b3bbfdb6cb762e519abed324cf6a710cf016633a586",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "shako-punch-linki-games",
+    "title": "しゃこぱんち / SHAKO PUNCH",
+    "description": "A stylized underwater creature action game with a rendered ocean arena.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and AI-assisted models directed by the creator.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://linki9s7.itch.io/shako-punch",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: しゃこぱんち / SHAKO PUNCH",
+      "url": "https://linki9s7.itch.io/shako-punch",
+      "kind": "source",
+      "note": "Giant Octopus status bar, score 818, chain 3 and objective 0/3 show an active fictional underwater arcade game. Author credits Claude Code, Three.js, and human-directed Meshy and Tripo models. No independent runtime, audio or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://linki9s7.itch.io/shako-punch",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://linki9s7.itch.io/shako-punch",
+      "note": "The creator credits Claude Code and AI-assisted models directed by the creator."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "shako-punch-linki-games",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "130ebc211b9ac803787d5e62b72844459ba224d50d48096863825cec79215816",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "forbidden-city-3d-emperor-simulator-damien819",
+    "title": "Forbidden City 3D: Emperor Simulator",
+    "description": "A historical-inspired fictional imperial court simulator with choices and season progression.",
+    "engine": "WebGL",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code and translations without specifying a coding assistant.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://damien819.itch.io/forbidden-city-simulator",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Forbidden City 3D: Emperor Simulator",
+      "url": "https://damien819.itch.io/forbidden-city-simulator",
+      "kind": "source",
+      "note": "Year 1 Spring, health 82, treasury 18,500 taels, paused compass and coronation event controls show ordinary simulator state. Some side text is already clipped in the source image; no crop was performed. Author discloses generative AI-assisted code and translation, assistant unspecified. Historical-inspired game; accuracy of the depiction not independently established. No runtime, audio or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://damien819.itch.io/forbidden-city-simulator",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://damien819.itch.io/forbidden-city-simulator",
+      "note": "The creator discloses AI-assisted code and translations without specifying a coding assistant."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "forbidden-city-3d-emperor-simulator-damien819",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "7af12202afa3881d63f5042fa5c42ce3e8fe14898a21e3d17b3e69ef189f91cb",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "the-third-knock-mathemattic",
+    "title": "The Third Knock",
+    "description": "A fixed-camera pixel-art house exploration adventure with retro sprite backgrounds.",
+    "engine": "NES",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits OpenAI Codex for development and AI-assisted background art.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://mathemattic.itch.io/the-third-knock",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: The Third Knock",
+      "url": "https://mathemattic.itch.io/the-third-knock",
+      "kind": "source",
+      "note": "The character sprite is clearly rendered in a fixed-camera hallway corresponding to the creator-described NES exploration engine, without title or promotional text. No progress or input claimed. Creator credits OpenAI Codex for development and AI-assisted background art. Author describes 3D-derived backgrounds baked to NES sprites and tiles; conservatively classified 2D rather than native 3D. No ROM download, runtime, audio or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://mathemattic.itch.io/the-third-knock",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://mathemattic.itch.io/the-third-knock",
+      "note": "The creator credits OpenAI Codex for development and AI-assisted background art."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "the-third-knock-mathemattic",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "5a24f1aa32e6b9cef00dca8a6d0b6fccf40dba9a00d9878bf2cb72691e74c7d5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "palm-social-jkingz93",
+    "title": "Palm Social",
+    "description": "A virtual beach life simulator with home interactions and avatar activities.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator reports AI-assisted code and human editing and playtesting.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://jkingz93.itch.io/palm-social",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Palm Social",
+      "url": "https://jkingz93.itch.io/palm-social",
+      "kind": "source",
+      "note": "Surf Shed and Your Home labels, Third person control, and Preparing tomato herb soup with Cancel button establish an active in-game life-simulation interaction. Author reports AI-assisted code and human editing and playtesting. No independent runtime, multiplayer, account, audio, package or cooking advice. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://jkingz93.itch.io/palm-social",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://jkingz93.itch.io/palm-social",
+      "note": "The creator reports AI-assisted code and human editing and playtesting."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "palm-social-jkingz93",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "aa19fbb3e0f275be7517a4db8f3d29c5efa0f8526820ad90180a9f6f6c3839ac",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "scandinavian-flick-chippingaround",
+    "title": "Scandinavian Flick",
+    "description": "A fictional third-person forest rally racing prototype with stage progress and timed runs.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Opus 5.6 and AI-assisted code.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://chippingaround.itch.io/scandinavian-flick",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Scandinavian Flick",
+      "url": "https://chippingaround.itch.io/scandinavian-flick",
+      "kind": "source",
+      "note": "Kaanajoki stage, time 0:55.2, stage progress indicator, gear 3 and speed 93 km/h in the game distinguish ordinary race UI from the cinematic gallery images. Author credits Claude Opus 5.6 and provides AI code disclosure; exact client unspecified. Fictional game screenshot only, no real-world driving technique, runtime, audio, video or package. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://chippingaround.itch.io/scandinavian-flick",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://chippingaround.itch.io/scandinavian-flick",
+      "note": "The creator credits Claude Opus 5.6 and AI-assisted code."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "scandinavian-flick-chippingaround",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "c98d3bc1112d91958243ff28244f42f4397ba2c6519bfec1babb91c0ca445a4d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "werewolf-3d-dhip1205",
+    "title": "Werewolf 3D",
+    "description": "A first-person cartoon social deduction game with day and night role choices.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code and human ideas, rules and playtesting.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://dhip1205.itch.io/werewolf-3d",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Werewolf 3D",
+      "url": "https://dhip1205.itch.io/werewolf-3d",
+      "kind": "source",
+      "note": "Night 1, moderator prompt and role-choice controls show an ordinary interactive game state rather than a title screen. Creator discloses generative AI-assisted code and human ideas, rules and playtesting. Early first-person social deduction game with author-described bots and optional online rooms; neither mode, voice nor network independently tested. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://dhip1205.itch.io/werewolf-3d",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://dhip1205.itch.io/werewolf-3d",
+      "note": "The creator discloses AI-assisted code and human ideas, rules and playtesting."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "werewolf-3d-dhip1205",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "c7e8b0fcab3898d4c1d9e29f0fe07acaa5f3d0367f8cf74148553cfed46e7b60",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "hero-city-open-world-superhero-game-salutgames",
+    "title": "Hero City: Open World Superhero Game",
+    "description": "A stylized superhero open-world adventure with fictional robot encounters and upgrades.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code, graphics and text.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://salut-games.itch.io/hero-city",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Hero City: Open World Superhero Game",
+      "url": "https://salut-games.itch.io/hero-city",
+      "kind": "source",
+      "note": "The Mega Mech objective, level indicator, health and minimap show an active third-person game scene. Creator page marks AI-assisted code, graphics and text; exact assistant unspecified. Author describes HTML5 release. No independent runtime, completion or audio claim. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://salut-games.itch.io/hero-city",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://salut-games.itch.io/hero-city",
+      "note": "The creator discloses AI-assisted code, graphics and text."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "hero-city-open-world-superhero-game-salutgames",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "837e82d5a8eab7d68c2b14364c017630bff07de1aebd3fc0fd06eb407bc5d580",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "cici-galaxy-oxente-games",
+    "title": "Cici Galaxy",
+    "description": "A planetary platform adventure featuring curved small worlds, gravity changes and star collection.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code, graphics and sounds.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://reiserfs.itch.io/cici-galaxy",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Cici Galaxy",
+      "url": "https://reiserfs.itch.io/cici-galaxy",
+      "kind": "source",
+      "note": "Five hearts, jetpack meter, Frosting King 1 of 4, star objective 0/3 and dialogue show an active game state on a curved 3D planet. Creator's page discloses AI-assisted code; exact coding-tool role not inferred from unrelated media credits. Author describes planet gravity and exploration. No independent runtime, package or audio. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://reiserfs.itch.io/cici-galaxy",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://reiserfs.itch.io/cici-galaxy",
+      "note": "The creator discloses AI-assisted code, graphics and sounds."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "cici-galaxy-oxente-games",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "2db447e89aa366b2c00a75acdb300cddbea22a340e6c98a9c88b363130a51cd3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "the-lantern-inn-demo-criogenio-com",
+    "title": "The Lantern Inn - Demo",
+    "description": "A co-op rendered dungeon expedition and inn restoration game with multiple character classes.",
+    "engine": "Unspecified",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code and translation.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://criogenio-games.itch.io/the-lantern-inn",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: The Lantern Inn - Demo",
+      "url": "https://criogenio-games.itch.io/the-lantern-inn",
+      "kind": "source",
+      "note": "The Lightless Mere floor 3, coins 38/500, four player-class HUDs and visible spell effects establish an active rendered dungeon scene. Creator discloses AI-assisted code and translation. Isometric 3D rendered dungeon; author describes cooperative expeditions and inn restoration. No package, native execution, multiplayer or audio verified. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://criogenio-games.itch.io/the-lantern-inn",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://criogenio-games.itch.io/the-lantern-inn",
+      "note": "The creator discloses AI-assisted code and translation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "the-lantern-inn-demo-criogenio-com",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "62735784169eae976f8212333fb0f5cb562a14d95f1bc85e7237e8b9122aacc4",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "steel-front-free-beta-dowhara-games",
+    "title": "STEEL FRONT — Free Beta",
+    "description": "A fictional rendered grid maze tower-defense beta with wave and resource progression.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://dowharagames.itch.io/steel-front",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: STEEL FRONT — Free Beta",
+      "url": "https://dowharagames.itch.io/steel-front",
+      "kind": "source",
+      "note": "Base 19, credits 34 and wave 6/10 with placement controls and a rendered game grid show a normal in-progress state. Creator explicitly describes a 3D maze tower-defense game and discloses AI-assisted code; gameplay occurs on a planar grid. No Android APK, online run or audio verified. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://dowharagames.itch.io/steel-front",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://dowharagames.itch.io/steel-front",
+      "note": "The creator discloses AI-assisted code."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "steel-front-free-beta-dowhara-games",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "e9bb209767f9edaaa2243f54ab8aa4b7b631f85ac892a3e523ca8f0f633e2ddf",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "ten-seconds-reodesuxz",
+    "title": "TEN SECONDS",
+    "description": "A portrait clock arcade game with numbered targets, remaining time and score streaks.",
+    "engine": "HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses code generated with AI tools.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://reodesuxz.itch.io/ten-seconds",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: TEN SECONDS",
+      "url": "https://reodesuxz.itch.io/ten-seconds",
+      "kind": "source",
+      "note": "Seconds left 8.29, score 0 and visible numbered targets indicate an ordinary early play state; author explicitly identifies the gallery as gameplay captures. Creator discloses AI-generated code, assistant unspecified. Submitted to Slapjam #4. No independent runtime or audio. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://reodesuxz.itch.io/ten-seconds",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://reodesuxz.itch.io/ten-seconds",
+      "note": "The creator discloses code generated with AI tools."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "ten-seconds-reodesuxz",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "cc0f743904c1ae638b9839861f5866136bdd96dd5a65e795f585616c5f494420",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "one-more-robot-down-between-worlds",
+    "title": "One More Robot Down",
+    "description": "A fictional first-person robot boss-rush arcade game with rendered themed arenas.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted development and selected UI artwork.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://between-worlds.itch.io/one-more-robot-down",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: One More Robot Down",
+      "url": "https://between-worlds.itch.io/one-more-robot-down",
+      "kind": "source",
+      "note": "Phase 01, elapsed 00:01, game health and boss progress display identify the creator's ordinary first-person arcade game state. Creator discloses AI-assisted development and selected UI art, with Three.js geometry; no runtime, audio, package, real-world weapon design or tactics. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://between-worlds.itch.io/one-more-robot-down",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://between-worlds.itch.io/one-more-robot-down",
+      "note": "The creator discloses AI-assisted development and selected UI artwork."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "one-more-robot-down-between-worlds",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "aa7be50ffebde16ef6e9f92f48ea59db06d5883a1e211f3b1184037e46f85992",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "ashford-online-ashfordonline",
+    "title": "Ashford Online",
+    "description": "A stylized fantasy role-playing game with exploration, quests, equipment and character progression.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code and writing with third-party 3D assets.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://ashfordonline.itch.io/ashford-online",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Ashford Online",
+      "url": "https://ashfordonline.itch.io/ashford-online",
+      "kind": "source",
+      "note": "Level 55, quest markers, minimap, health and multiple hotbar slots distinguish ordinary game UI. No individual chat labels transcribed or identity inferred. Creator discloses AI-assisted code and writing with third-party 3D assets. Author says current experience uses AI-controlled adventurers, not shared multiplayer. No account, network, independent runtime or audio. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://ashfordonline.itch.io/ashford-online",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://ashfordonline.itch.io/ashford-online",
+      "note": "The creator discloses AI-assisted code and writing with third-party 3D assets."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "ashford-online-ashfordonline",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "c1218d5e49129d568b5c360a9dd2bc028fd6e8a43b98d872d2c43ae8b3b995a1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "red-crayon-means-poppies-demo-edwordy",
+    "title": "Red Crayon means Poppies [demo]",
+    "description": "A fictional narrative art game with collage tools, art commissions and resource management.",
+    "engine": "Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI assistance in coding and development.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://edwordy.itch.io/red-crayon-means-poppies-demo",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Red Crayon means Poppies [demo]",
+      "url": "https://edwordy.itch.io/red-crayon-means-poppies-demo",
+      "kind": "source",
+      "note": "Friday 10 March, $12 and supply counters with interactive desk elements show an ordinary game state rather than promotional artwork. Creator discloses AI assistance in coding, marketing and development. Author describes human-drawn pixel art, Godot and a prototype demo. Fictional setting; no independent execution or packages. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://edwordy.itch.io/red-crayon-means-poppies-demo",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://edwordy.itch.io/red-crayon-means-poppies-demo",
+      "note": "The creator discloses AI assistance in coding and development."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "red-crayon-means-poppies-demo-edwordy",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "49d8c5c9ae26a28ace55a6716b1c798ae21b384a8bd10c14e629aebe2e72514b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "hungry-hungry-ufo-hero-game-co",
+    "title": "Hungry Hungry UFO",
+    "description": "A retro shape-matching arcade prototype with colorful level progression.",
+    "engine": "Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude for assistance learning Godot and reports human-made design and artistic assets.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://herogameco.itch.io/hungry-hungry-ufo",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Hungry Hungry UFO",
+      "url": "https://herogameco.itch.io/hungry-hungry-ufo",
+      "kind": "source",
+      "note": "Level 3, partially filled meter, geometric targets and shape input legend establish ordinary game state. Creator credits Claude AI for help learning Godot and says art, game design and audio were human-made. No audio accessed and no independent runtime. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://herogameco.itch.io/hungry-hungry-ufo",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://herogameco.itch.io/hungry-hungry-ufo",
+      "note": "The creator credits Claude for assistance learning Godot and reports human-made design and artistic assets."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "hungry-hungry-ufo-hero-game-co",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "8f80b7b7f497902fcf24e136d6a4416a5aaa00d85b88046f6215d55a40e1fd53",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "night-shift-boseit-studio-boseit-studio",
+    "title": "Night Shift (Boseit Studio)",
+    "description": "A first-person fictional convenience-store night-shift horror adventure with tasks and story progression.",
+    "engine": "Unspecified",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code, graphics, sounds and text.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://boseit.itch.io/night-shift",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Night Shift (Boseit Studio)",
+      "url": "https://boseit.itch.io/night-shift",
+      "kind": "source",
+      "note": "Night 1 at 1:57 AM, flashlight and bottom-left game meter establish ordinary gameplay view; frame contains no graphic injury. Creator discloses AI-assisted code, graphics, sounds and text. Author describes a downloadable desktop psychological horror game; no package, source code, audio or runtime accessed. Author title Night Shift; disambiguated from unrelated existing projects with similar titles. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://boseit.itch.io/night-shift",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://boseit.itch.io/night-shift",
+      "note": "The creator discloses AI-assisted code, graphics, sounds and text."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "night-shift-boseit-studio-boseit-studio",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "897a19bffcaf4e5d9a0c3bc5761d9ccde1f78585b4b535fc9f4f41b4fd06c390",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
