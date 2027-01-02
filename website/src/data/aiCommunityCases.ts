@@ -79067,4 +79067,878 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "demagnetized-nothing-games",
+    "title": "DEMAGNETIZED",
+    "description": "A first-person 3D puzzle project built around recording and replaying a character’s previous actions to solve environmental puzzles.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official developer discloses generative AI assistance in programming, selected in-game visual assets and promotional art. Specific coding provider and engine are not confirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5680580/DEMAGNETIZED/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5680580/DEMAGNETIZED/",
+      "kind": "reference",
+      "note": "The selected official parent gallery shows a first-person puzzle scene with a held red controller, key interaction hints, suspended horse and environment geometry. The creator explains that the game intentionally omits a conventional HUD; these visible interaction prompts are direct evidence of a game state. The frame is not independently tied to the public demo build. Current official parent store offers a free concept demo (embedded demo ID 5680610) and lists full release as to be announced. The selected screenshot is from the parent gallery and not confirmed as the demo build. No independent run or download. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5680580/DEMAGNETIZED/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Nothing Games; publisher is Nothing Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5680580/DEMAGNETIZED/",
+      "note": "The official developer discloses generative AI assistance in programming, selected in-game visual assets and promotional art. Specific coding provider and engine are not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "demagnetized-nothing-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "232775aac4558928ea9537bede5d0cb20eeb9977672d35d43cbb7906e2871ea5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5680580/DEMAGNETIZED/"
+    }
+  },
+
+  {
+    "id": "keystroke-pursuit-yihan-hu",
+    "title": "Keystroke Pursuit",
+    "description": "A typing-based arcade chase game with a stylized 3D toy town, progress goals and a text-input-driven race.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer says an unspecified AI coding assistant helped create procedural 3D models, animation, effects and UI in code, and helped draft game text and translations. No runtime generative content is claimed. The developer says text passages are public-domain literature; individual text rights and engine not independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4252600/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4252600/",
+      "kind": "reference",
+      "note": "The selected official gallery still shows an active typing-chase frame with two vehicles in an isometric city, route progress icons and a foreground typing panel. Although 3D models are author-disclosed, the core loop is text-based, so the track is conservatively 2D/2.5D. Official developer store lists November 3, 2026 release. No independent run, purchase or package verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4252600/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Yihan Hu; publisher is Yihan Hu. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4252600/",
+      "note": "The developer says an unspecified AI coding assistant helped create procedural 3D models, animation, effects and UI in code, and helped draft game text and translations. No runtime generative content is claimed. The developer says text passages are public-domain literature; individual text rights and engine not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "keystroke-pursuit-yihan-hu",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "10437b4da9b04f6e61a3c6e7400f91e0d28d405f968653aa8580701d32953132",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4252600/"
+    }
+  },
+
+  {
+    "id": "memory-dive-chapter-one-demo-brainliftgames",
+    "title": "Memory Dive: An 3xscape Game — Chapter One Demo",
+    "description": "A first-person 3D mystery and escape-room puzzle demo involving reconstructed memories, object inspection and connecting records.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses AI-assisted code, text, 3D geometry authored through code and Blender, and other development content under human review. No runtime generation or external AI service connection is claimed. Specific coding assistant and engine unconfirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5015150/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5015150/",
+      "kind": "reference",
+      "note": "The official dedicated demo gallery shows an active 3D object-inspection state with a selected wall television, mission timer, database and map controls, and input prompts. No independent runtime is claimed. Official dedicated demo store lists October 10, 2026 release; full parent project availability not asserted. No independent run or package verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5015150/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is BrainLiftGames; publisher is BrainLiftGames. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5015150/",
+      "note": "The developer discloses AI-assisted code, text, 3D geometry authored through code and Blender, and other development content under human review. No runtime generation or external AI service connection is claimed. Specific coding assistant and engine unconfirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "memory-dive-chapter-one-demo-brainliftgames",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "27a9ee4743649398b131d7c990841b91d087f00c9ef97abce05161f6d8a25e6c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5015150/"
+    }
+  },
+
+  {
+    "id": "gold-reaper-demo-wizard-grael-studio",
+    "title": "Gold Reaper Demo",
+    "description": "A colorful 3D survivor roguelike demo with character progression, collectible upgrades and timed fantasy encounters.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer says AI-assisted code was used to create certain visual effects and simple 3D elements with manual review, and AI assisted game text and translations. Most 3D assets and UI are described as licensed packs or artist work; individual licenses were not independently verified. No claim that all game code was AI-written.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5679890/Gold_Reaper_Demo/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5679890/Gold_Reaper_Demo/",
+      "kind": "reference",
+      "note": "The official demo gallery shows an active third-person fantasy game state with a character, visible health, encounter timer, minimap and progression indicators in a pink low-poly grove. No independent run or demo completion claim. Official dedicated demo page lists December 29, 2026 release. Full game content is distinguished on the store page. No independent run, purchase or package verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5679890/Gold_Reaper_Demo/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Wizard Grael Studio; publisher is Wizard Grael Studio. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5679890/Gold_Reaper_Demo/",
+      "note": "The developer says AI-assisted code was used to create certain visual effects and simple 3D elements with manual review, and AI assisted game text and translations. Most 3D assets and UI are described as licensed packs or artist work; individual licenses were not independently verified. No claim that all game code was AI-written."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "gold-reaper-demo-wizard-grael-studio",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "f7fe1c2117c092645f60b55369a496906b3e255dedd181360676aa4b8f969b3b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5679890/Gold_Reaper_Demo/"
+    }
+  },
+
+  {
+    "id": "banners-and-crowns-edobgames",
+    "title": "Banners & Crowns",
+    "description": "A turn-based fantasy kingdom strategy game with isometric tile maps, city development, research, diplomacy and seasons.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses an AI coding assistant in development and procedural low-poly map, unit and building models built in code, with other visual content selected and edited by the creator. No runtime generative AI is claimed. Specific coding provider and engine unconfirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5387000/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5387000/",
+      "kind": "reference",
+      "note": "The original author gallery shows an active turn-based board, highlighted tile, selected character, city and field props, minimap and turn controls. The author identifies procedural 3D map models and an optional 2D map; the tile-based core loop is classified conservatively as 2D/2.5D. Official store lists October 22, 2026 Early Access release. No independent runtime or source/license verification beyond public project evidence. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5387000/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is EDOBGames; publisher is EDOBGames. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5387000/",
+      "note": "The developer discloses an AI coding assistant in development and procedural low-poly map, unit and building models built in code, with other visual content selected and edited by the creator. No runtime generative AI is claimed. Specific coding provider and engine unconfirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "banners-and-crowns-edobgames",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "581ab8a89eb8154cad948f0deccc84db754fa9e457d1645074e82c6871b2729e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5387000/"
+    }
+  },
+
+  {
+    "id": "a-little-grass-on-mars-engazan",
+    "title": "A Little Grass on Mars",
+    "description": "A 3D terraforming simulation where an astronaut cat grows vegetation, develops logistics and builds colony transport.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses use of Tripo AI for the astronaut character and animations, AI assistance for selected 3D models, other content and localization, with human review. The developer says no AI-generated content is produced during gameplay; development engine and source code remain unconfirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5852230/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5852230/",
+      "kind": "reference",
+      "note": "Official gallery #13 shows the in-world construction mechanic over a rendered 3D terraformed terrain, with build costs, placement inputs, time and sector HUD. This is a live-state gameplay construction interface, not the title or settings screen. Official store lists released January 1, 2027. Paid desktop reference only; no purchase or package verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5852230/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Engazan; publisher is Engazan. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5852230/",
+      "note": "The developer discloses use of Tripo AI for the astronaut character and animations, AI assistance for selected 3D models, other content and localization, with human review. The developer says no AI-generated content is produced during gameplay; development engine and source code remain unconfirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "a-little-grass-on-mars-engazan",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "bf28d14dbd597261bc2ec497ee059c33124c0e1112def1283336798822eef19d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5852230/"
+    }
+  },
+
+  {
+    "id": "mine-ore-else-aixceptional",
+    "title": "Mine Ore Else",
+    "description": "A stylized top-down robot mining competition with destructible rock tunnels, ore collection, deliveries and progression.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses AI assistance writing parts of the source code, with human review; the robot and mining models are described as licensed human-made assets. No runtime generative AI is claimed. The actual code, engine and asset licenses are not independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5569950/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5569950/",
+      "kind": "reference",
+      "note": "Official base-game gallery #8 shows an active timed Gold Rush state with character, mine, cart, ore inventory, full-sack notice and scoreboard. The top-down core loop is conservatively categorized as 2D/2.5D despite stylized 3D models. Official base-game listing gives November 29, 2026 release, now Free to Play; paid multiplayer DLC is separate and not admitted as another game. No independent run or package verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5569950/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Aixceptional; publisher is Aixceptional. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5569950/",
+      "note": "The developer discloses AI assistance writing parts of the source code, with human review; the robot and mining models are described as licensed human-made assets. No runtime generative AI is claimed. The actual code, engine and asset licenses are not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "mine-ore-else-aixceptional",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "3914c176c7690916f01a11dc4e37d9d026eb860ba685f55b87fd9a02d8fe97ad",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5569950/"
+    }
+  },
+
+  {
+    "id": "grind-with-your-friends-cape-north-games",
+    "title": "Grind With Your Friends",
+    "description": "A 3D co-op fantasy RPG with shared skill progression, gathering, crafting, quests and dungeons.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports AI help writing code, refining art and textures, producing some 3D assets and animations, and other development content under human review and integration. No runtime AI generation is claimed; the actual engine, code and asset licenses are not independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5460950/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5460950/",
+      "kind": "reference",
+      "note": "The official gallery shows party members cooking around a fire in a 3D scene, visible skill progression, party status, quest and minimap HUD. No independent play or multiplayer participation claimed. Official Steam release December 27, 2026; paid desktop reference only. No package or independent play verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5460950/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Cape North Games; publisher is Cape North Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5460950/",
+      "note": "The developer reports AI help writing code, refining art and textures, producing some 3D assets and animations, and other development content under human review and integration. No runtime AI generation is claimed; the actual engine, code and asset licenses are not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "grind-with-your-friends-cape-north-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "cbbef7720358c9964249db792ebdda1d6eefe505ce1f29c196a2741fdb00e5bc",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5460950/"
+    }
+  },
+
+  {
+    "id": "dig-addict-cool-cro-games",
+    "title": "Dig Addict",
+    "description": "A first-person 3D incremental digging game with layered rock exploration, mineral collection, tool upgrades and underground puzzles.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses AI assistance with code, 3D models and visual effects. Official store identifies Godot Engine, whose MIT license does not establish this proprietary game’s source or asset rights. No specific AI provider or independent runtime confirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5719970/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5719970/",
+      "kind": "reference",
+      "note": "Official gallery #1 shows active underground mineral collection with a pickup notification, depth, cargo, progress and tool HUD. The depicted activity is mining, not a menu or casino screen. Official Steam release December 23, 2026; paid desktop reference. No package or independent runtime verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5719970/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Cool Cro Games; publisher is Cool Cro Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5719970/",
+      "note": "The developer discloses AI assistance with code, 3D models and visual effects. Official store identifies Godot Engine, whose MIT license does not establish this proprietary game’s source or asset rights. No specific AI provider or independent runtime confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "dig-addict-cool-cro-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "7639fcb51b6e42f7906c5ffeb7fab7fe269fddbf0b843e82b2f41623fc105e72",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5719970/"
+    }
+  },
+
+  {
+    "id": "wazato-sabotage-or-mistake-nichicoma-games",
+    "title": "WAZATO: Sabotage or Mistake?",
+    "description": "A multiplayer party game with 3D physical minigames, team objectives and social deduction between rounds.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Developer disclosure says much of the artwork, 3D models and other development content was generated using AI tools, selected, edited and tested by the developer. No runtime generation is claimed. The engine, code and asset rights are not established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4953670/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4953670/",
+      "kind": "reference",
+      "note": "Official gallery #3 depicts the active Frog Tongues minigame with four characters, physically modeled objects, a shared target score and time. The broader game is author-described as 3D minigames; no live multiplayer or independent runtime claim. Official Steam release October 29, 2026; paid online multiplayer desktop reference. No account, purchase or independent run. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4953670/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Nichicoma Games; publisher is Nichicoma Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4953670/",
+      "note": "Developer disclosure says much of the artwork, 3D models and other development content was generated using AI tools, selected, edited and tested by the developer. No runtime generation is claimed. The engine, code and asset rights are not established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "wazato-sabotage-or-mistake-nichicoma-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "3398b835a6a723eede2b7f65929911e535703675c6e3b303c12fa4ae394c4dc6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4953670/"
+    }
+  },
+
+  {
+    "id": "3d-printing-store-simulator-iw-works",
+    "title": "3D Printing Store Simulator",
+    "description": "A first-person 3D shop-management simulation centered on printing products, stocking shelves, setting prices and serving customers.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports generative AI assistance on selected pre-generated 3D assets and other development content, reviewed by the team. The author states there is no runtime AI generation or external AI service connection. Engine, code and individual asset rights not independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5353020/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5353020/",
+      "kind": "reference",
+      "note": "Official gallery #1 shows the in-game retail loop, with stocked shelves, visible item price labels, multiple shoppers carrying baskets and an in-world customer reaction. Other examined views were static prop or printer closeups; no independent run claimed. Official Steam release December 6, 2026; paid desktop reference only. No independent package or runtime verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5353020/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is IW Works; publisher is IW Works. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5353020/",
+      "note": "The developer reports generative AI assistance on selected pre-generated 3D assets and other development content, reviewed by the team. The author states there is no runtime AI generation or external AI service connection. Engine, code and individual asset rights not independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "3d-printing-store-simulator-iw-works",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "48195bc9391b3baa14d1bc81a4633a229752dc8e3ccb618a356fccc96dd580be",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5353020/"
+    }
+  },
+
+  {
+    "id": "gymvally-northgig-studios",
+    "title": "GymVally",
+    "description": "A low-poly 3D gym-management simulation with equipment building, staff, member needs and hands-on activities.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses using Anthropic Claude to help write procedural model-generation code and other development content including icons and German/English text. Creator claims human selection, adjustment and testing with no runtime AI generation. Actual implementation and licenses not independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5663290/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5663290/",
+      "kind": "reference",
+      "note": "Official gallery #22 depicts the ordinary gym-management state with a customer cleanliness reaction, floor layout, active time, attendance and task HUD. The displayed unlimited funds are consistent with the creator-documented built-in sandbox mode, not evidence of a career-mode run or independent play. Official December 21, 2026 Early Access release. Author documents career and sandbox modes. No purchase, package or independent run. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5663290/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Northgig Studios; publisher is Northgig Studios. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5663290/",
+      "note": "The developer discloses using Anthropic Claude to help write procedural model-generation code and other development content including icons and German/English text. Creator claims human selection, adjustment and testing with no runtime AI generation. Actual implementation and licenses not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "gymvally-northgig-studios",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "99addb72878535e46220493352625e7169bb3eb0b20afe09fe892fd0dfce838b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5663290/"
+    }
+  },
+
+  {
+    "id": "gnome-gnomesons-shenanigans",
+    "title": "Gnome Gnomeson's Shenanigans",
+    "description": "A first-person 3D organizing game about catching many mischievous gnomes and returning them to category shelves.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The solo developer reports AI assistance with some in-game visual assets; gameplay, lore, concepts, art direction and quality assurance are author-described as hand-made. No claim of AI-written game code or specific provider. Source and asset licenses remain unverified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5813440/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5813440/",
+      "kind": "reference",
+      "note": "The official gallery #30 shows the actual first-person organizing game, with figures on and off shelves and visible collection and objective counters; no independent progress or completeness claim. Official Steam release December 30, 2026. Paid desktop reference only; no installation or independent run. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5813440/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Gnome Gnomeson; publisher is Gnome Gnomeson. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5813440/",
+      "note": "The solo developer reports AI assistance with some in-game visual assets; gameplay, lore, concepts, art direction and quality assurance are author-described as hand-made. No claim of AI-written game code or specific provider. Source and asset licenses remain unverified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "gnome-gnomesons-shenanigans",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "86d8a0630131b611822e95bd857ac6a9875cc2115c46bf3da3377a9001479b6c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5813440/"
+    }
+  },
+
+  {
+    "id": "astra-tactics-mey-games",
+    "title": "Astra Tactics",
+    "description": "An isometric tactical RPG with turn-based terrain, elemental interactions and party progression.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses AI-generated selected game artwork and other pre-release voice, sound and localization content. No runtime generative content is claimed; AI-written source code, engine, and asset licenses not established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5800290/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5800290/",
+      "kind": "reference",
+      "note": "Official gallery #0 depicts an active tactical encounter with units positioned on elevation tiles, health bars, turn and stage HUD, and combat feedback. The pixel-art isometric grid core loop is conservatively 2D/2.5D. Official Steam release December 28, 2026; desktop reference only, no independent runtime. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5800290/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Mey Games; publisher is Mey Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5800290/",
+      "note": "The developer discloses AI-generated selected game artwork and other pre-release voice, sound and localization content. No runtime generative content is claimed; AI-written source code, engine, and asset licenses not established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "astra-tactics-mey-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "393ac7f753ff6ea83976e6f9bd81e6a939a998467bf24b5eb8161ea06aa5ea74",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5800290/"
+    }
+  },
+
+  {
+    "id": "borrowed-glow-fluvilume",
+    "title": "Borrowed Glow",
+    "description": "A 2.5D Chinese mystery adventure with point-and-click exploration and a lantern connecting clues across time.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses AI-assisted creation of selected visual assets and multilingual voice tracks; no runtime AI-generated content is claimed. No AI code, engine or specific source license established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5783710/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5783710/",
+      "kind": "reference",
+      "note": "Official gallery #1 shows the active 2.5D exploration mechanic with a lit lantern, multiple investigation hotspots, a charge indicator and dossier control. It is a game state, not standalone illustrated key art. Official Steam release December 28, 2026. Paid desktop reference only, no package or independent game run. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5783710/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Fluvilume; publisher is Fluvilume. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5783710/",
+      "note": "The developer discloses AI-assisted creation of selected visual assets and multilingual voice tracks; no runtime AI-generated content is claimed. No AI code, engine or specific source license established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "borrowed-glow-fluvilume",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "81042bf10d9a0c4c1e6145cef14bc424444f3b00fd318b7ca63a8457c86ac202",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5783710/"
+    }
+  },
+
+  {
+    "id": "earth-ish-earth-ish-team",
+    "title": "Earth-ish",
+    "description": "A first-person 3D open-world building and terraforming game about reclaiming land, automating resources and restoring landmarks.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses AI-assisted coding, some 3D models, textures and other content, selected and edited by the creator. The author states there is no runtime AI content generation. Specific coding tool, engine and source or asset rights not independently confirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5609150/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5609150/",
+      "kind": "reference",
+      "note": "Official gallery #1 shows active land raising with material and region progress HUD, objective distance and terrain particles; no independent play or online co-op verification. Official Steam release December 16, 2026. Paid desktop project reference only; no download, purchase or independent run. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5609150/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Earth-ish Team; publisher is Earth-ish Team / Bons Jeux Studio. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5609150/",
+      "note": "The developer discloses AI-assisted coding, some 3D models, textures and other content, selected and edited by the creator. The author states there is no runtime AI content generation. Specific coding tool, engine and source or asset rights not independently confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "earth-ish-earth-ish-team",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "6ae711f9a921131686e935ce9ef24b0ca56e7a61ad80089a1f656aad7537e1fe",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5609150/"
+    }
+  },
+
+  {
+    "id": "it-wants-you-to-stay-ai-design-game-studios",
+    "title": "It Wants You To Stay",
+    "description": "A first-person 3D psychological horror exploration game involving shifting spaces, evidence photography and managing light.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer names Claude Code, OpenAI Codex, Meshy, Scenario and additional AI tools for code, many 3D models and other development content; some human-made models are also described as credited. Specific asset rights and implementation are not independently confirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4336360/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4336360/",
+      "kind": "reference",
+      "note": "Official gallery #0 shows the game’s VHS-style viewport with a creature, live-looking evidence counts, distances, timer and input prompts. It is a creator-published still from the game gallery, not a retrieved recording or independently run state. Official Steam Early Access release October 22, 2026; desktop project reference only. No package or independent run. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4336360/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is AI & Design Game Studios; publisher is AI & Design Game Studios. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4336360/",
+      "note": "The developer names Claude Code, OpenAI Codex, Meshy, Scenario and additional AI tools for code, many 3D models and other development content; some human-made models are also described as credited. Specific asset rights and implementation are not independently confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "it-wants-you-to-stay-ai-design-game-studios",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "e456f1b2f986d8d42a5a803ef94d2d5a203049fbb46dd841f00f6ac6ca37d53a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4336360/"
+    }
+  },
+
+  {
+    "id": "mind-against-fate-hakan-ozurun",
+    "title": "Mind Against Fate",
+    "description": "A turn-based fantasy arena RPG with grid-based character movement, class customization and tactical encounters.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports Cursor coding assistance with Google Gemini and Anthropic Claude models, Meshy-assisted 3D asset bases, and AI-generated character portraits and item icons further refined by hand. Implementation and individual asset rights not independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4948680/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4948680/",
+      "kind": "reference",
+      "note": "Official gallery #1 depicts an active arena selection state, highlighted movement grid, character stats and turn controls. The grid-based core loop is conservatively categorized as 2D/2.5D despite a 3D environment. Official listing dates release August 14, 2026; retained store page shows the free-to-play base game. Third-party account requirement is disclosed; no login, package access or independent play. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4948680/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Mind Against Fate; publisher is Hakan Ozurun. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4948680/",
+      "note": "The developer reports Cursor coding assistance with Google Gemini and Anthropic Claude models, Meshy-assisted 3D asset bases, and AI-generated character portraits and item icons further refined by hand. Implementation and individual asset rights not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "mind-against-fate-hakan-ozurun",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "2bddd2991530d5571e433362b2a62921786edcaa79d541e08b0f1857bc048829",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4948680/"
+    }
+  },
+
+  {
+    "id": "moga-td-moga",
+    "title": "MOGA TD",
+    "description": "A cooperative fantasy tower-defense game in which players manage shared resources and defend a hex-grid board across waves.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator reports extensive human-directed AI production, including Claude-written code, GPT Image and Nano Banana artwork, and Meshy models fitted by hand. No runtime generative content is claimed. The particular coding client, engine and asset rights are not independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5118570/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5118570/",
+      "kind": "reference",
+      "note": "Official gallery #2 shows an active numbered wave with creatures on the hex board, resource counters, minimap and shared play controls. The planar hex-grid core loop is classified conservatively as 2D/2.5D, despite modeled 3D assets. Official Steam release November 13, 2026; paid desktop reference. No package or independent run. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5118570/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is MOGA; publisher is MOGA. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5118570/",
+      "note": "The creator reports extensive human-directed AI production, including Claude-written code, GPT Image and Nano Banana artwork, and Meshy models fitted by hand. No runtime generative content is claimed. The particular coding client, engine and asset rights are not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "moga-td-moga",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "a6306bafec7c1c343042f9a2f0e49994f05b4bc5f14665420d2e7c69e41d8e7f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5118570/"
+    }
+  },
+
 ]

@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1157 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1164 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1157 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 174 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 274 resources
+- [5. 3D assets & animation](#3d) — 275 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 245 resources
+- [7. Game creation & design](#production) — 251 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5813,6 +5813,7 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Material Maker](https://www.materialmaker.org/) | Build tileable PBR materials from a node graph and export maps for a game engine. | Tools & platforms | Assets / Scenes |
 | [MeshLab](https://www.meshlab.net/) | Clean up scanned or generated geometry and simplify a mesh for delivery. | Tools & platforms | Assets / Shipping |
 | [Adobe Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) | Bake mesh maps and paint PBR textures directly on a game prop or character. | Tools & platforms | Assets |
+| [JustRigIt](https://github.com/SuddleMercury/justrigit) · 2026 | A local auto-rigging and motion-retargeting workflow with GLB export for game asset authoring. | Tools & platforms | Assets / Scenes |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | Versioned text-to-model generation with separate geometry and texture seeds. | Tools & platforms | Assets |
 | [Adobe Mixamo](https://www.mixamo.com/) | Automatically rigs humanoid characters and transfers motion-library animations to models for game asset workflows. | Tools & platforms | Assets |
 | [Blockbench](https://blockbench.net/) | Model, texture and animate low-poly 3D props and characters in a desktop or browser editor. | Tools & platforms | Assets |
@@ -7645,6 +7646,12 @@ Bake the mesh maps for a UV-unwrapped prop, add layers for painted metal and edg
 
 Tags: `Texture painting` · `PBR` · `Mesh maps` · `Baking`. Source reviewed: 2026-12-03.
 
+**[JustRigIt](https://github.com/SuddleMercury/justrigit)**
+
+Pinned package version 0.3.0 and AGPL-3.0-or-later repository documentation describe auto-rigging, retargeting, floor guard and capture using GEM-X. The author specifies GLB export and glTFast for Unity import; engine compatibility and motion quality were not independently tested. Repository license is not a blanket license for third-party dependencies or model weights. No installation, model, assets or audiovisual content accessed.
+
+Tags: `Rigging` · `Retargeting` · `Animation` · `GLB`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/SuddleMercury/justrigit/tree/144ff20a1f6163812c6cc2cd7042a8b1eebdc732) · [Pinned project documentation](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md) · [Pinned repository license](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/LICENSE) · [Pinned package manifest](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/package.json)
+
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 
 H3 text-to-model requests (v3.1-20260211 and v3.0-20250812) expose separate geometry and texture seeds plus PBR controls. Persist model_version and task ID, query with the submitting API key, and download successful output files promptly: their URLs expire after five minutes by default. Low-poly generation can fail on complex inputs. Cross-version reproducibility, output rights, cancellation endpoints and retry charges remain unverified.
@@ -8940,6 +8947,12 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Unreal MCP (Ivan Murzak)](https://github.com/IvanMurzak/Unreal-MCP) · 2026 | An Unreal Engine editor MCP plugin with a managed .NET bridge, Blueprint and C++ authoring, visual feedback and opt-in runtime tooling. | Tools & platforms | Coding / Scenes / Testing |
 | [AutoPlay QA](https://github.com/ShaunNYC/autoplay-qa) · 2026 | An evidence-oriented AI game testing prototype pairing a model-driven tester with session recording, replay and review. | Tools & platforms | Testing |
 | [OpenClaw Unity Plugin](https://github.com/TomLeeLive/openclaw-unity-plugin) · 2026 | A Unity editor MCP bridge for inspecting scenes, assets and objects, project authoring and editor test workflows. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot MCP Bridge](https://github.com/TomasLucasUTN/godot-mcp-bridge) · 2026 | A Godot editor MCP integration for scene inspection, authoring and editor testing. | Tools & platforms | Coding / Scenes / Testing |
+| [OpenClaw Unreal Plugin](https://github.com/TomLeeLive/openclaw-unreal-plugin) · 2026 | An Unreal Engine editor MCP bridge for scene, actor and component workflows. | Tools & platforms | Coding / Scenes / Testing |
+| [OpenClaw Godot Plugin](https://github.com/TomLeeLive/openclaw-godot-plugin) · 2026 | An MCP bridge for Godot editor and runtime inspection and scene/input workflows. | Tools & platforms | Coding / Scenes / Testing |
+| [AnvilMcp](https://github.com/dannroda/anvil-mcp) · 2026 | A Godot editor MCP plugin for scene authoring, inspection, regression playtest workflows and project export. | Tools & platforms | Coding / Scenes / Testing |
+| [Conduit MCP](https://github.com/Advik-B/ConduitMCP) · 2026 | A native Godot MCP integration pairing an in-engine Rust bridge with a local broker for authoring and runtime observation. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot MCP Toolkit](https://github.com/GerhardBotha97/godot-mcp-toolkit) · 2026 | A Godot 4 editor-and-runtime MCP toolkit for scene authoring, inspection, assertions and performance monitoring. | Tools & platforms | Coding / Scenes / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9682,6 +9695,42 @@ Tags: `Game QA` · `Replay` · `Evidence` · `Python` · `AI agents`. Source rev
 Pinned package declares version 1.7.0; the root license is Apache-2.0 despite a stale MIT badge in the README. Author documents Unity 2021.3+ target, tested only on Unity 6.3, and limitations of simulated input for gameplay using the legacy input system. It exposes project-changing functionality; the reviewed testing guide describes editor and UI automation, not proof of independent functional or security evaluation. No installation, editor execution, connection, credentials or game assets accessed.
 
 Tags: `Unity` · `MCP` · `Editor automation` · `UI testing` · `Game development`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/TomLeeLive/openclaw-unity-plugin/tree/b00c8116468bd3f4fd93c22fa057e536def95992) · [Pinned project documentation](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md) · [Pinned repository license](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/LICENSE) · [Pinned package manifest](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/package.json) · [Pinned implementation](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/Documentation~/TESTING.md)
+
+**[Godot MCP Bridge](https://github.com/TomasLucasUTN/godot-mcp-bridge)**
+
+The pinned repository is a substantially diverged fork of Tomer Yud’s Godot MCP; MIT license retains both authors. Documentation describes editor undo, bounded scene reads, restrictions on file operations and version-specific restart behavior. Author testing notes refer to Godot 4.5/4.7; C# scaffolding is limited. No independent functional or security validation, installation, editor runtime or credentials accessed.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Scene inspection`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/TomasLucasUTN/godot-mcp-bridge/tree/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c) · [Pinned project documentation](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/README.md) · [Pinned repository license](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/LICENSE) · [Pinned implementation](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/TESTING.md) · [Pinned implementation](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/CHANGELOG.md)
+
+**[OpenClaw Unreal Plugin](https://github.com/TomLeeLive/openclaw-unreal-plugin)**
+
+Pinned plugin descriptor declares 1.4.0, while the README version is stale. The root license is Apache-2.0. Author documentation describes editor inspection and project-changing tools; documented access boundaries are not an independent security assessment. No installation, editor execution, connection, credential or game asset access.
+
+Tags: `Unreal Engine` · `MCP` · `Editor automation` · `Scene inspection`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/TomLeeLive/openclaw-unreal-plugin/tree/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78) · [Pinned project documentation](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/README.md) · [Pinned repository license](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/LICENSE) · [Pinned implementation](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/OpenClaw.uplugin)
+
+**[OpenClaw Godot Plugin](https://github.com/TomLeeLive/openclaw-godot-plugin)**
+
+The pinned changelog documents version 1.4.0 and the root license is Apache-2.0 despite the README MIT badge. Author documentation describes a beta tested on Godot 4.6-stable only, including editor and runtime control; project-changing capabilities require appropriate permissions. No independent functional or security assessment, installation, editor/game execution, connection or credentials accessed.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Runtime inspection`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/TomLeeLive/openclaw-godot-plugin/tree/228a8d1c37753836de299f40671692787d513a9f) · [Pinned project documentation](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/README.md) · [Pinned repository license](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/LICENSE) · [Pinned implementation](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/CHANGELOG.md)
+
+**[AnvilMcp](https://github.com/dannroda/anvil-mcp)**
+
+The pinned MIT repository documents Godot 4.7 or later and development alongside ForgeAgent. Its compact tool list and restricted code-mode documentation describe per-tool permission handling while noting limits, no rollback for earlier successful calls, and no memory bound. Project-changing capabilities require a trusted workflow; these documented boundaries and test claims are not an independent security or runtime assessment. No installation or execution.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Regression testing`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/dannroda/anvil-mcp/tree/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e) · [Pinned project documentation](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md) · [Pinned repository license](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/LICENSE) · [Pinned implementation](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/docs/Editor-tools.md)
+
+**[Conduit MCP](https://github.com/Advik-B/ConduitMCP)**
+
+Pinned MIT source documents Godot 4.4+ and author testing on 4.7.1, editor undo-based mutations, runtime observation and debugger workflows. Its API-gap notes distinguish editor and game integration, typed value support, and remaining engine-dependent acceptance checks. The project has high-impact tool capabilities; reported release-build boundaries and author tests are not independently certified. No sample scene, recordings, editor, installation or credentials accessed.
+
+Tags: `Godot` · `Rust` · `GDExtension` · `MCP` · `Runtime inspection`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/Advik-B/ConduitMCP/tree/95ffe2126ec95489cfe8eb5d07109a92b323383c) · [Pinned project documentation](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md) · [Pinned repository license](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/LICENSE) · [Pinned implementation](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/docs/api-gaps.md)
+
+**[Godot MCP Toolkit](https://github.com/GerhardBotha97/godot-mcp-toolkit)**
+
+Pinned MIT changelog documents version 0.3.0, bounded result handling, runtime monitoring and assertion support. The author reports 179 tools across 24 categories and live category tests, including a corrected signal-monitoring bug. README explicitly identifies some non-undoable project mutations and arbitrary-script tools; per-tool permission annotations are not implemented. Author tests are not independent verification or safety guarantees. No installation, runtime or credentials accessed.
+
+Tags: `Godot` · `MCP` · `Runtime inspection` · `Game QA` · `Profiling`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/GerhardBotha97/godot-mcp-toolkit/tree/763b6fd56aa77283c1ba9ace69193605dda31b62) · [Pinned project documentation](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md) · [Pinned repository license](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/LICENSE) · [Pinned implementation](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/CHANGELOG.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

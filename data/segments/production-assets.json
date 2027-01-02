@@ -1175,5 +1175,48 @@
       "3d"
     ],
     "verified": "2026-12-03"
+  },
+  {
+    "id": "justrigit-suddlemercury",
+    "name": "JustRigIt",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A local auto-rigging and motion-retargeting workflow with GLB export for game asset authoring.",
+    "detail": "Pinned package version 0.3.0 and AGPL-3.0-or-later repository documentation describe auto-rigging, retargeting, floor guard and capture using GEM-X. The author specifies GLB export and glTFast for Unity import; engine compatibility and motion quality were not independently tested. Repository license is not a blanket license for third-party dependencies or model weights. No installation, model, assets or audiovisual content accessed.",
+    "tags": [
+      "Rigging",
+      "Retargeting",
+      "Animation",
+      "GLB"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/SuddleMercury/justrigit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/SuddleMercury/justrigit/tree/144ff20a1f6163812c6cc2cd7042a8b1eebdc732"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/LICENSE"
+      },
+      {
+        "label": "Pinned package manifest",
+        "url": "https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/package.json"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
   }
 ]

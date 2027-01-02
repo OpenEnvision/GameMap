@@ -92868,5 +92868,339 @@
         "Pinned author repository and application subtree contain source code and README files, but no root or application-level license was found. Paper license and game/mod asset rights are separate. No installation, accounts, API calls, game assets, media or model retrieval."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2311-07446",
+    "title": "Story-to-Motion: Synthesizing Infinite and Controllable Character Animation from Long Text",
+    "description": "Convert long narrative descriptions into scheduled character actions, motion-matched trajectories and blended animation sequences.",
+    "authors": "Zhongfei Qing, Zhongang Cai, Zhitao Yang, Lei Yang",
+    "year": 2023,
+    "publication": "SIGGRAPH Asia 2023 Technical Communications (arXiv v1 reviewed)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Text-to-motion",
+      "Motion matching",
+      "Motion blending",
+      "Trajectory control"
+    ],
+    "url": "https://arxiv.org/abs/2311.07446v1",
+    "arxivId": "2311.07446",
+    "pdfUrl": "https://arxiv.org/pdf/2311.07446v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2311.07446v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2311.07446v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://story2motion.github.io/"
+      },
+      {
+        "label": "Conference publication DOI",
+        "url": "https://doi.org/10.1145/3610543.3626176"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2311.07446v1"
+      }
+    ],
+    "classification": "The approach decomposes a story into actions, known scene locations and durations, retrieves matching motion clips under semantic and trajectory constraints, and uses a progressive mask transformer for transitions. In Table 2, author-reported AMASS trajectory error for wave, circle and square paths is 0.156, 0.249 and 0.151 m versus 2.306, 1.951 and 3.242 m for GAMMA. The comparisons address component tasks; the method requires known scene coordinates and a suitable motion database, whose size bounds diversity. No general engine-ready or collision-free controller has been independently demonstrated.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://story2motion.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2311.07446v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2311.07446v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://story2motion.github.io/"
+        },
+        {
+          "label": "Conference publication DOI",
+          "url": "https://doi.org/10.1145/3610543.3626176"
+        }
+      ],
+      "notes": [
+        "The official author project links the paper and demonstration but no implementation repository was identified. The source, motion datasets and asset rights are not established; no media or implementation retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-13626",
+    "title": "FlashMotion: Ultra-Fast Long-Term 3D Motion Generation",
+    "description": "Use few-step motion-space flow and a bidirectional state-space model for efficient long-sequence 3D character motion generation.",
+    "authors": "Kaixing Yang, Xulong Tang, Ronghui Li, Xiangyue Zhang, Ziqiao Peng, Mingshuang Luo, Chenxi Zhao, Haoyu Wu, Ju Fan, Hongyan Liu, Puwei Wang, Zijiao Zeng, Jun He",
+    "year": 2026,
+    "publication": "arXiv preprint (v2 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Long-horizon motion",
+      "Text-to-motion",
+      "Motion editing",
+      "Flow matching"
+    ],
+    "url": "https://arxiv.org/abs/2611.13626v2",
+    "arxivId": "2611.13626",
+    "pdfUrl": "https://arxiv.org/pdf/2611.13626v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2611.13626v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2611.13626v2"
+      },
+      {
+        "label": "Author project",
+        "url": "https://sun-happy-ykx.github.io/FlashMotion-Project/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/Sun-Happy-YKX/FlashMotion"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2611.13626v2"
+      }
+    ],
+    "classification": "FlashMotion predicts clean pose sequences using motion-space MeanFlow with consistency constraints and a non-autoregressive BiMamba backbone, supporting soft-mask editing. In Table I the author reports four-step BABEL generation throughput of 46,303 frames/s at 10,000 frames versus 3,417 for ST2M; the speed metric is batch-one generation only, excluding external encoding, retargeting and IK. The text benchmark comprises 311 validation sequences of 201–1,030 frames; long-sequence throughput does not establish real-time interactive engine latency. FID is competitive but not best. No runtime or model results independently reproduced.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Sun-Happy-YKX/FlashMotion",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/Sun-Happy-YKX/FlashMotion/blob/c874ed0e350ca5e51a4c7633f0b9af4bde9aa96b/LICENSE"
+          },
+          "url": "https://github.com/Sun-Happy-YKX/FlashMotion"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://sun-happy-ykx.github.io/FlashMotion-Project/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.13626v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2611.13626v2"
+        },
+        {
+          "label": "Author project",
+          "url": "https://sun-happy-ykx.github.io/FlashMotion-Project/"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/Sun-Happy-YKX/FlashMotion/blob/c874ed0e350ca5e51a4c7633f0b9af4bde9aa96b/README.md"
+        },
+        {
+          "label": "Pinned code license",
+          "url": "https://github.com/Sun-Happy-YKX/FlashMotion/blob/c874ed0e350ca5e51a4c7633f0b9af4bde9aa96b/LICENSE"
+        }
+      ],
+      "notes": [
+        "Pinned root source code is MIT; author README identifies released checkpoints and data but their respective rights and third-party components are separate. No weight/data/media retrieval, installation or execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2302-00883",
+    "title": "Synthesizing Physical Character-Scene Interactions",
+    "description": "Train physics-based character policies for object interactions using scene-conditioned motion imitation and environment randomization.",
+    "authors": "Mohamed Hassan, Yunrong Guo, Tingwu Wang, Michael J. Black, Sanja Fidler, Xue Bin Peng",
+    "year": 2023,
+    "publication": "ACM SIGGRAPH 2023 (arXiv v1 reviewed)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Reinforcement learning",
+      "Character-scene interaction",
+      "Motion control"
+    ],
+    "url": "https://arxiv.org/abs/2302.00883v1",
+    "arxivId": "2302.00883",
+    "pdfUrl": "https://arxiv.org/pdf/2302.00883v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2302.00883v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2302.00883v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://xbpeng.github.io/projects/InterPhys/"
+      },
+      {
+        "label": "Official NVIDIA publication",
+        "url": "https://research.nvidia.com/publication/2023-08_synthesizing-physical-character-scene-interactions"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2302.00883v1"
+      }
+    ],
+    "classification": "The study extends adversarial motion priors by conditioning the policy and discriminator on surrounding objects. In Section 7.1 and Table 1 the authors report 90.4% sitting, 90.2% lying down and 94.3% carrying success over 4,096 trials per task, using explicit distance thresholds and a 20-second time limit. Section 8 notes separate policies for each task, single-object scenes, failures to reach the goal, and expected degradation outside the training distribution. No independent engine integration or runtime reproduction.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://xbpeng.github.io/projects/InterPhys/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2302.00883v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2302.00883v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://xbpeng.github.io/projects/InterPhys/"
+        },
+        {
+          "label": "Official NVIDIA publication",
+          "url": "https://research.nvidia.com/publication/2023-08_synthesizing-physical-character-scene-interactions"
+        }
+      ],
+      "notes": [
+        "The NVIDIA publication and author project identify the paper, but no official implementation repository was found on reviewed sources. Third-party reimplementations do not establish author release. Data, assets and implementation rights are not established; no media, code or data retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2502-20805",
+    "title": "FunHOI: Annotation-Free 3D Hand-Object Interaction Generation via Functional Text Guidance",
+    "description": "Use functional text guidance to synthesize static hand-object configurations with image-based 3D reconstruction and contact-aware alignment.",
+    "authors": "Yongqi Tian, Xueyu Sun, Haoyuan He, Jianlei Wang, Caigui Jiang",
+    "year": 2026,
+    "publication": "arXiv v3 reviewed; IEEE TVCG bibliographic record (PMID 42430320)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Hand-object interaction",
+      "3D reconstruction",
+      "Contact refinement",
+      "Character animation"
+    ],
+    "url": "https://arxiv.org/abs/2502.20805v3",
+    "arxivId": "2502.20805",
+    "pdfUrl": "https://arxiv.org/pdf/2502.20805v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2502.20805v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2502.20805v3"
+      },
+      {
+        "label": "PubMed bibliographic index",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42430320/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2502.20805v3"
+      }
+    ],
+    "classification": "The method generates a task-conditioned 2D guide, reconstructs hand and object meshes separately, then aligns scale and refines contacts. In Sections IV-A/B the authors report 4–5 minutes per sample on one RTX 4090 excluding category-specific fine-tuning. Evaluation of geometry substitutes real dataset images for generated guidance, with 500 images per dataset; this does not establish equivalent end-to-end text-conditioned accuracy. Section V identifies heavy occlusion, single-view ambiguity, and sensitivity to initialization; it synthesizes static poses, not continuous motion or real-time gameplay. No independent runtime.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2502.20805v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2502.20805v3"
+        },
+        {
+          "label": "PubMed bibliographic index",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42430320/"
+        }
+      ],
+      "notes": [
+        "Pinned arXiv v3 manuscript reviewed. PubMed identifies IEEE TVCG DOI 10.1109/TVCG.2026.3712181; publisher DOI and author homepage were inaccessible in this review and not retried. No author implementation established from manuscript. Code, model and dataset rights unverified; no code, weights, data or media retrieved."
+      ]
+    }
   }
 ]

@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1157 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1164 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 174 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 274 项资源
+- [5. 3D 资产与动画](#3d) — 275 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 245 项资源
+- [7. 游戏生成与设计](#production) — 251 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -5813,6 +5813,7 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Material Maker](https://www.materialmaker.org/) | 在节点图中制作可平铺的 PBR 材质，导出引擎所需的贴图。 | 工具与平台 | 美术资产 / 场景 |
 | [MeshLab](https://www.meshlab.net/) | 清理扫描或生成的几何模型，减面后交付到游戏项目。 | 工具与平台 | 美术资产 / 发布 |
 | [Adobe Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) | 为游戏道具或角色烘焙网格贴图，直接在模型表面绘制 PBR 纹理。 | 工具与平台 | 美术资产 |
+| [JustRigIt](https://github.com/SuddleMercury/justrigit) · 2026 | 面向游戏资产制作的本地自动绑骨和动作重定向工具，支持 GLB 导出。 | 工具与平台 | 美术资产 / 场景 |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | 按版本提供文生模型能力，分别控制几何和纹理随机种子。 | 工具与平台 | 美术资产 |
 | [Adobe Mixamo](https://www.mixamo.com/) | 为人形角色自动绑定骨骼，并将动作库中的动画适配到模型，接入游戏资产制作流程。 | 工具与平台 | 美术资产 |
 | [Blockbench](https://blockbench.net/) | 用桌面或网页编辑器制作低多边形 3D 道具和角色，绘制贴图并添加动画。 | 工具与平台 | 美术资产 |
@@ -7645,6 +7646,12 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 
 标签: `Texture painting` · `PBR` · `Mesh maps` · `Baking`. 资料审阅日期: 2026-12-03.
 
+**[JustRigIt](https://github.com/SuddleMercury/justrigit)**
+
+固定包版本 0.3.0，仓库文档声明 AGPL-3.0-or-later，描述自动绑骨、动作重定向、地面约束及 GEM-X 捕捉。作者注明 GLB 导出与 Unity 导入所需 glTFast；未独立验证引擎兼容性和动作质量。仓库许可不代表第三方依赖或模型权重许可。未安装或访问模型、资产、音视频。
+
+标签: `Rigging` · `Retargeting` · `Animation` · `GLB`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/SuddleMercury/justrigit/tree/144ff20a1f6163812c6cc2cd7042a8b1eebdc732) · [Pinned project documentation](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md) · [Pinned repository license](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/LICENSE) · [固定版本的包清单](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/package.json)
+
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 
 H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹理种子及 PBR 控制。保存 model_version 与任务 ID，使用提交请求的 API Key 查询，并及时下载成功输出：文件 URL 默认五分钟过期。复杂输入可能导致低多边形生成失败；跨版本复现、输出权利、取消端点和重试费用仍需确认。
@@ -8940,6 +8947,12 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Unreal MCP (Ivan Murzak)](https://github.com/IvanMurzak/Unreal-MCP) · 2026 | Unreal Engine 编辑器 MCP 插件，包含管理式 .NET 桥接、蓝图及 C++ 编写、视觉反馈和可选运行时工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [AutoPlay QA](https://github.com/ShaunNYC/autoplay-qa) · 2026 | 面向证据的 AI 游戏测试原型，结合模型驱动的测试代理、会话记录、回放与审阅。 | 工具与平台 | 测试验证 |
 | [OpenClaw Unity Plugin](https://github.com/TomLeeLive/openclaw-unity-plugin) · 2026 | 用于场景、资产及对象检查、项目编辑及编辑器测试流程的 Unity MCP 桥接。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot MCP Bridge](https://github.com/TomasLucasUTN/godot-mcp-bridge) · 2026 | 连接 Godot 编辑器的 MCP 工具，支持场景检查、编辑及测试。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [OpenClaw Unreal Plugin](https://github.com/TomLeeLive/openclaw-unreal-plugin) · 2026 | 用于场景、Actor 及组件流程的 Unreal Engine 编辑器 MCP 桥接工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [OpenClaw Godot Plugin](https://github.com/TomLeeLive/openclaw-godot-plugin) · 2026 | 连接 Godot 编辑器与运行时的 MCP 工具，涉及场景检查及输入流程。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [AnvilMcp](https://github.com/dannroda/anvil-mcp) · 2026 | 面向 Godot 编辑器的 MCP 插件，用于场景制作、检查、回归测试流程和项目导出。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Conduit MCP](https://github.com/Advik-B/ConduitMCP) · 2026 | 原生 Godot MCP 集成，通过引擎内 Rust 桥接及本地代理支持场景制作与运行观察。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot MCP Toolkit](https://github.com/GerhardBotha97/godot-mcp-toolkit) · 2026 | 连接 Godot 4 编辑器与运行时的 MCP 工具，用于场景制作、检查、断言与性能监控。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9682,6 +9695,42 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定包版本为 1.7.0；根许可 Apache-2.0，README 的 MIT 徽章已过时。作者注明目标 Unity 2021.3+，仅测试 Unity 6.3，并指出旧输入系统的游戏内模拟输入限制。该工具具有修改项目能力；审阅的测试指南描述编辑器与 UI 自动化，并不代表独立功能或安全评估。未安装、执行编辑器、连接服务、访问凭据或游戏素材。
 
 标签: `Unity` · `MCP` · `Editor automation` · `UI testing` · `Game development`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/TomLeeLive/openclaw-unity-plugin/tree/b00c8116468bd3f4fd93c22fa057e536def95992) · [Pinned project documentation](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md) · [Pinned repository license](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/LICENSE) · [固定版本的包清单](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/package.json) · [Pinned implementation](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/Documentation~/TESTING.md)
+
+**[Godot MCP Bridge](https://github.com/TomasLucasUTN/godot-mcp-bridge)**
+
+固定仓库是 Tomer Yud 的 Godot MCP 的实质性分叉，MIT 许可保留双方署名。文档描述编辑器撤销、有界场景读取、文件操作限制及不同版本的重启行为；作者测试记录涉及 Godot 4.5/4.7，C# 支持限于脚手架。未独立验证功能或安全性，未安装、执行编辑器或访问凭据。
+
+标签: `Godot` · `MCP` · `Editor automation` · `Scene inspection`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/TomasLucasUTN/godot-mcp-bridge/tree/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c) · [Pinned project documentation](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/README.md) · [Pinned repository license](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/LICENSE) · [Pinned implementation](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/TESTING.md) · [Pinned implementation](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/CHANGELOG.md)
+
+**[OpenClaw Unreal Plugin](https://github.com/TomLeeLive/openclaw-unreal-plugin)**
+
+固定插件描述文件声明版本 1.4.0，README 版本信息已过时；根许可 Apache-2.0。作者文档描述编辑器检查及具备项目修改能力的工具，所述访问边界不等于独立安全评估。未安装、运行编辑器、连接服务或访问凭据和游戏资产。
+
+标签: `Unreal Engine` · `MCP` · `Editor automation` · `Scene inspection`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/TomLeeLive/openclaw-unreal-plugin/tree/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78) · [Pinned project documentation](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/README.md) · [Pinned repository license](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/LICENSE) · [Pinned implementation](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/OpenClaw.uplugin)
+
+**[OpenClaw Godot Plugin](https://github.com/TomLeeLive/openclaw-godot-plugin)**
+
+固定变更日志记录 1.4.0，根许可 Apache-2.0，与 README 的 MIT 徽章不一致。作者文档描述仅在 Godot 4.6-stable 测试的 beta 版本，涉及编辑器与运行时控制，修改项目的能力需要适当权限。未独立验证功能或安全性，未安装、运行编辑器或游戏、连接服务或访问凭据。
+
+标签: `Godot` · `MCP` · `Editor automation` · `Runtime inspection`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/TomLeeLive/openclaw-godot-plugin/tree/228a8d1c37753836de299f40671692787d513a9f) · [Pinned project documentation](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/README.md) · [Pinned repository license](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/LICENSE) · [Pinned implementation](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/CHANGELOG.md)
+
+**[AnvilMcp](https://github.com/dannroda/anvil-mcp)**
+
+固定 MIT 仓库文档要求 Godot 4.7 或更新版本，与 ForgeAgent 配合开发。紧凑工具表及受限代码模式文档描述逐工具权限，同时注明执行限制、此前成功调用不自动回滚且没有内存上限。涉及项目修改的能力需要可信流程；文档中的边界及测试声明不等于独立安全或运行评估。未安装或执行。
+
+标签: `Godot` · `MCP` · `Editor automation` · `Regression testing`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/dannroda/anvil-mcp/tree/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e) · [Pinned project documentation](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md) · [Pinned repository license](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/LICENSE) · [Pinned implementation](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/docs/Editor-tools.md)
+
+**[Conduit MCP](https://github.com/Advik-B/ConduitMCP)**
+
+固定 MIT 源码文档要求 Godot 4.4+，作者在 4.7.1 测试，描述编辑器撤销式修改、运行观察及调试流程。API 差异文档区分编辑器与游戏集成、类型值支持及仍需引擎的验收检查。工具具备高影响能力；所述发布版本边界与作者测试未经独立认证。未获取示例场景、录屏、编辑器、安装包或凭据。
+
+标签: `Godot` · `Rust` · `GDExtension` · `MCP` · `Runtime inspection`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/Advik-B/ConduitMCP/tree/95ffe2126ec95489cfe8eb5d07109a92b323383c) · [Pinned project documentation](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md) · [Pinned repository license](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/LICENSE) · [Pinned implementation](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/docs/api-gaps.md)
+
+**[Godot MCP Toolkit](https://github.com/GerhardBotha97/godot-mcp-toolkit)**
+
+固定 MIT 变更日志记录 0.3.0、结果大小限制、运行监控及断言。作者报告 24 类 179 个工具及实际项目分类测试，曾修复信号监控缺陷。README 明确某些修改不能撤销，存在任意脚本能力，逐工具权限注解尚未实现。作者测试不代表独立验证或安全保证。未安装、运行或访问凭据。
+
+标签: `Godot` · `MCP` · `Runtime inspection` · `Game QA` · `Profiling`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/GerhardBotha97/godot-mcp-toolkit/tree/763b6fd56aa77283c1ba9ace69193605dda31b62) · [Pinned project documentation](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md) · [Pinned repository license](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/LICENSE) · [Pinned implementation](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/CHANGELOG.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

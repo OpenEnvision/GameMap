@@ -779,6 +779,13 @@
 | Unreal MCP (Ivan Murzak) | Ivan Murzak | 维护者 | [一手来源](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | AutoPlay QA | Shaun Wang / AutoPlay QA contributors | 维护者 | [一手来源](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | OpenClaw Unity Plugin | TomLeeLive | 维护者 | [一手来源](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP Bridge | Tomas Lucas / Tomer Yud | 维护者 | [一手来源](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| JustRigIt | SuddleMercury | 维护者 | [一手来源](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| OpenClaw Unreal Plugin | TomLeeLive | 维护者 | [一手来源](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| OpenClaw Godot Plugin | TomLeeLive | 维护者 | [一手来源](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| AnvilMcp | Daniel Rodriguez Aires | 维护者 | [一手来源](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Conduit MCP | Advik | 维护者 | [一手来源](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP Toolkit | GerhardBotha97 | 维护者 | [一手来源](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3865,3 +3872,31 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### OpenClaw Unity Plugin
 
 维护者：TomLeeLive。固定仓库提交：[b00c8116468b](https://github.com/TomLeeLive/openclaw-unity-plugin/tree/b00c8116468bd3f4fd93c22fa057e536def95992)；[项目文档](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md)；[仓库许可](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/LICENSE)，根 LICENSE Apache-2.0，README MIT 徽章与根许可不一致，以实际许可文件为准。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Godot MCP Bridge
+
+维护者：Tomas Lucas / Tomer Yud。固定仓库提交：[dcaed680bc3b](https://github.com/TomasLucasUTN/godot-mcp-bridge/tree/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c)；[项目文档](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/README.md)；[仓库许可](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/LICENSE)，MIT，保留 Tomas Lucas 与 Tomer Yud 原始署名。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### JustRigIt
+
+维护者：SuddleMercury。固定仓库提交：[144ff20a1f61](https://github.com/SuddleMercury/justrigit/tree/144ff20a1f6163812c6cc2cd7042a8b1eebdc732)；[项目文档](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md)；[仓库许可](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/LICENSE)，仓库 AGPL-3.0-or-later，第三方模型权重与依赖许可需分别核实。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### OpenClaw Unreal Plugin
+
+维护者：TomLeeLive。固定仓库提交：[66e33b232884](https://github.com/TomLeeLive/openclaw-unreal-plugin/tree/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78)；[项目文档](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/README.md)；[仓库许可](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/LICENSE)，根 LICENSE Apache-2.0，以实际许可文件为准。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### OpenClaw Godot Plugin
+
+维护者：TomLeeLive。固定仓库提交：[228a8d1c3775](https://github.com/TomLeeLive/openclaw-godot-plugin/tree/228a8d1c37753836de299f40671692787d513a9f)；[项目文档](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/README.md)；[仓库许可](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/LICENSE)，根 LICENSE Apache-2.0，README MIT 徽章与根许可不一致。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### AnvilMcp
+
+维护者：Daniel Rodriguez Aires。固定仓库提交：[61ad1c0202ca](https://github.com/dannroda/anvil-mcp/tree/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e)；[项目文档](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md)；[仓库许可](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/LICENSE)，MIT，署名 Daniel Rodriguez Aires。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Conduit MCP
+
+维护者：Advik。固定仓库提交：[95ffe2126ec9](https://github.com/Advik-B/ConduitMCP/tree/95ffe2126ec95489cfe8eb5d07109a92b323383c)；[项目文档](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md)；[仓库许可](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/LICENSE)，MIT，署名 Advik。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Godot MCP Toolkit
+
+维护者：GerhardBotha97。固定仓库提交：[763b6fd56aa7](https://github.com/GerhardBotha97/godot-mcp-toolkit/tree/763b6fd56aa77283c1ba9ace69193605dda31b62)；[项目文档](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md)；[仓库许可](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/LICENSE)，MIT，署名 GerhardBotha97。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。

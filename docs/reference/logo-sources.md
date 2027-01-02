@@ -854,6 +854,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot · Share animation between humanoid rigs | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Unreal · Time a dust puff to each footstep | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Inspect a fire particle graph | Unity | brand | [Primary source](https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| JustRigIt | SuddleMercury | creator | [Primary source](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md) | No published project mark | Maintainer name only |
 | Tripo Model Generation API | Tripo AI / VAST | brand | [Primary source](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | [Original image](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
 | GameAtlas | AllSpark Team / GameAtlas | brand | [Primary source](https://github.com/AllSpark-Research/GameAtlas) | [Original image](https://allspark-research.github.io/GameAtlas/favicon.svg) | <code>logos/gameatlas-research-962ee7e4aec0.svg</code> |
 | Sprint3D | Alaya Lab | brand | [Primary source](https://github.com/AlayaLab/sprint3d) | [Original image](https://alayalab.ai/assets/brand/alaya-lab-icon-dark.svg) | <code>logos/alaya-lab-5a8322ca3e48.svg</code> |
@@ -1117,6 +1118,12 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Unreal MCP (Ivan Murzak) | Ivan Murzak | creator | [Primary source](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md) | No published project mark | Maintainer name only |
 | AutoPlay QA | Shaun Wang / AutoPlay QA contributors | creator | [Primary source](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md) | No published project mark | Maintainer name only |
 | OpenClaw Unity Plugin | TomLeeLive | creator | [Primary source](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md) | No published project mark | Maintainer name only |
+| Godot MCP Bridge | Tomas Lucas / Tomer Yud | creator | [Primary source](https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/README.md) | No published project mark | Maintainer name only |
+| OpenClaw Unreal Plugin | TomLeeLive | creator | [Primary source](https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/README.md) | No published project mark | Maintainer name only |
+| OpenClaw Godot Plugin | TomLeeLive | creator | [Primary source](https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/README.md) | No published project mark | Maintainer name only |
+| AnvilMcp | Daniel Rodriguez Aires | creator | [Primary source](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md) | No published project mark | Maintainer name only |
+| Conduit MCP | Advik | creator | [Primary source](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md) | No published project mark | Maintainer name only |
+| Godot MCP Toolkit | GerhardBotha97 | creator | [Primary source](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -4600,6 +4607,10 @@ Epic Games publishes the Niagara guide in the Unreal Engine documentation.
 
 Unity publishes the technical article and distributes the sample through Visual Effect Graph.
 
+### JustRigIt
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
 ### Tripo Model Generation API
 
 Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
@@ -5649,6 +5660,30 @@ Name-only maintainer credit; pinned repository license notice retained. No logo,
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 
 ### OpenClaw Unity Plugin
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Godot MCP Bridge
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### OpenClaw Unreal Plugin
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### OpenClaw Godot Plugin
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### AnvilMcp
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Conduit MCP
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Godot MCP Toolkit
 
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 

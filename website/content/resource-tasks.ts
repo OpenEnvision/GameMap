@@ -551,6 +551,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "effigy-rinellasky",
           "assetforge-infanso",
           "blender-mcp-studio-leonardomeng",
+          "justrigit-suddlemercury",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",
@@ -712,6 +713,12 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "ivanmurzak-unreal-mcp",
           "autoplay-qa-shaun-wang",
           "openclaw-unity-plugin-tomleelive",
+          "godot-mcp-bridge-tomaslucas",
+          "openclaw-unreal-plugin-tomleelive",
+          "openclaw-godot-plugin-tomleelive",
+          "anvil-mcp-dannroda",
+          "conduit-mcp-advik-b",
+          "godot-mcp-toolkit-gerhardbotha97",
         ],
       },
       {

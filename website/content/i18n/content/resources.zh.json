@@ -5015,5 +5015,33 @@
   "resource:openclaw-unity-plugin-tomleelive": {
     "summary": "用于场景、资产及对象检查、项目编辑及编辑器测试流程的 Unity MCP 桥接。",
     "detail": "固定包版本为 1.7.0；根许可 Apache-2.0，README 的 MIT 徽章已过时。作者注明目标 Unity 2021.3+，仅测试 Unity 6.3，并指出旧输入系统的游戏内模拟输入限制。该工具具有修改项目能力；审阅的测试指南描述编辑器与 UI 自动化，并不代表独立功能或安全评估。未安装、执行编辑器、连接服务、访问凭据或游戏素材。"
+  },
+  "resource:godot-mcp-bridge-tomaslucas": {
+    "summary": "连接 Godot 编辑器的 MCP 工具，支持场景检查、编辑及测试。",
+    "detail": "固定仓库是 Tomer Yud 的 Godot MCP 的实质性分叉，MIT 许可保留双方署名。文档描述编辑器撤销、有界场景读取、文件操作限制及不同版本的重启行为；作者测试记录涉及 Godot 4.5/4.7，C# 支持限于脚手架。未独立验证功能或安全性，未安装、执行编辑器或访问凭据。"
+  },
+  "resource:justrigit-suddlemercury": {
+    "summary": "面向游戏资产制作的本地自动绑骨和动作重定向工具，支持 GLB 导出。",
+    "detail": "固定包版本 0.3.0，仓库文档声明 AGPL-3.0-or-later，描述自动绑骨、动作重定向、地面约束及 GEM-X 捕捉。作者注明 GLB 导出与 Unity 导入所需 glTFast；未独立验证引擎兼容性和动作质量。仓库许可不代表第三方依赖或模型权重许可。未安装或访问模型、资产、音视频。"
+  },
+  "resource:openclaw-unreal-plugin-tomleelive": {
+    "summary": "用于场景、Actor 及组件流程的 Unreal Engine 编辑器 MCP 桥接工具。",
+    "detail": "固定插件描述文件声明版本 1.4.0，README 版本信息已过时；根许可 Apache-2.0。作者文档描述编辑器检查及具备项目修改能力的工具，所述访问边界不等于独立安全评估。未安装、运行编辑器、连接服务或访问凭据和游戏资产。"
+  },
+  "resource:openclaw-godot-plugin-tomleelive": {
+    "summary": "连接 Godot 编辑器与运行时的 MCP 工具，涉及场景检查及输入流程。",
+    "detail": "固定变更日志记录 1.4.0，根许可 Apache-2.0，与 README 的 MIT 徽章不一致。作者文档描述仅在 Godot 4.6-stable 测试的 beta 版本，涉及编辑器与运行时控制，修改项目的能力需要适当权限。未独立验证功能或安全性，未安装、运行编辑器或游戏、连接服务或访问凭据。"
+  },
+  "resource:anvil-mcp-dannroda": {
+    "summary": "面向 Godot 编辑器的 MCP 插件，用于场景制作、检查、回归测试流程和项目导出。",
+    "detail": "固定 MIT 仓库文档要求 Godot 4.7 或更新版本，与 ForgeAgent 配合开发。紧凑工具表及受限代码模式文档描述逐工具权限，同时注明执行限制、此前成功调用不自动回滚且没有内存上限。涉及项目修改的能力需要可信流程；文档中的边界及测试声明不等于独立安全或运行评估。未安装或执行。"
+  },
+  "resource:conduit-mcp-advik-b": {
+    "summary": "原生 Godot MCP 集成，通过引擎内 Rust 桥接及本地代理支持场景制作与运行观察。",
+    "detail": "固定 MIT 源码文档要求 Godot 4.4+，作者在 4.7.1 测试，描述编辑器撤销式修改、运行观察及调试流程。API 差异文档区分编辑器与游戏集成、类型值支持及仍需引擎的验收检查。工具具备高影响能力；所述发布版本边界与作者测试未经独立认证。未获取示例场景、录屏、编辑器、安装包或凭据。"
+  },
+  "resource:godot-mcp-toolkit-gerhardbotha97": {
+    "summary": "连接 Godot 4 编辑器与运行时的 MCP 工具，用于场景制作、检查、断言与性能监控。",
+    "detail": "固定 MIT 变更日志记录 0.3.0、结果大小限制、运行监控及断言。作者报告 24 类 179 个工具及实际项目分类测试，曾修复信号监控缺陷。README 明确某些修改不能撤销，存在任意脚本能力，逐工具权限注解尚未实现。作者测试不代表独立验证或安全保证。未安装、运行或访问凭据。"
   }
 }
