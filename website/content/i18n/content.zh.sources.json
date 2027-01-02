@@ -27125,5 +27125,148 @@
     "description": "815caae1fb5d2441b97c40d81e0f6e4eee072a4d320344ac40cdf250383f06b4",
     "aiUse": "d171089571f315da88ca539e7b6e8ee666ee5ab1161235d61f9ea12024991c94",
     "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "paper:paper-arxiv-2311-07446": {
+    "description": "4e91eb3a98e7abeaeb0673bf262fd229b168ca9322a6aebb0d1405e9ccb44227",
+    "topics": "d8fd663fe0c5297e5884e6744b1812a3eb7b6ec4c543e68d97143e657bdb2a88",
+    "classification": "942a4dff5afd22511c078b6699b95811436fee0654585305eaf24b255caf4da8"
+  },
+  "paper:paper-arxiv-2611-13626": {
+    "description": "8659df3d27ddc81178f6155b9f8caf00de0aae8cf6dae9635c46e3928a8831cf",
+    "topics": "0dd24d35827d385bdb6cce5a86ca93541770d6dc64879ac01b05515e1b25219c",
+    "classification": "9a34cf3d9b3809afa36d384dbbc6155a1e6b64c066b6845d916f322756fcb7ec"
+  },
+  "paper:paper-arxiv-2302-00883": {
+    "description": "738fd19bfda874092061fd12cd2342069f726b20eba9b21d4086dcdbd3d576bb",
+    "topics": "398798fab88c248a93e34c705bde9ce5d7c24ab5b7133e68be8032af4115b659",
+    "classification": "bb0bb9821b9811b666170bc2bfc85ef7537020d2461c001f7589690138a0910b"
+  },
+  "paper:paper-arxiv-2502-20805": {
+    "description": "165a6c9b5b55d9a2eed0e58b8919d4c7b6f62c23bf76f4c8609cc12b264bb2c7",
+    "topics": "83a42c7d52b960c086d20b749e2b3dd0bfe66e92436c41a1d831fc6be61f1b88",
+    "classification": "c9d425c7fababb5038df61469c5cbe04c5635119d25975b2a29a3e25f94a18b8"
+  },
+  "resource:godot-mcp-bridge-tomaslucas": {
+    "summary": "ba181e538909bf9a0e499e17db669887405f53c63ec27a142600c185357d7f56",
+    "detail": "fe8e1f34baf2802b49da74f0c8b2ee17717dd43560cbfd95164c07518740edc7"
+  },
+  "resource:justrigit-suddlemercury": {
+    "summary": "9e9c51c8c9fd29f53343701b82a4d4bc41fc689182314e82d553d3794ac7dc65",
+    "detail": "49822b50a09e3f787b4318e29bfeee0a4bde4467078718854e12ece8bd48a5a7"
+  },
+  "resource:openclaw-unreal-plugin-tomleelive": {
+    "summary": "e6acad5c5123fadd298eb0a7750acacdbb1e35057f6d37ea88100dcbe40e6781",
+    "detail": "5f9c1968a4632294e2818d1257024aafbcf0f9c481d75329d75c9551a241358f"
+  },
+  "resource:openclaw-godot-plugin-tomleelive": {
+    "summary": "756c466fd3b70cdfa21fcaf7a4d119e48112240ce7787cd44f05afd534ea1ad5",
+    "detail": "47f328dbc6b862cebc56f9ffa4693b2efb4d0d3aa649544075f5e38ab20511e7"
+  },
+  "resource:anvil-mcp-dannroda": {
+    "summary": "5689942689a2c378903f1fa2b08b5b10912833885a8006e099daca0f0e08f253",
+    "detail": "4e842e32479cfaf09e27078da4294c680e565dda0f4461894bd390dec520caa7"
+  },
+  "resource:conduit-mcp-advik-b": {
+    "summary": "a3c97b87903fc860a9bcb38f2dad981a64162c6de2eeeea0f3c2df6b949fb589",
+    "detail": "536b7c869180d1cd9b3e81d68fc73cd23a44c808173f3d71f0449c36aea3fc3b"
+  },
+  "resource:godot-mcp-toolkit-gerhardbotha97": {
+    "summary": "afaab5beedbfca8f0c39b2157a1709a938ae50cf410742e649b5ae1f77c972ef",
+    "detail": "1ba9563e511c57965a5a9e7f8a858f74ce79957d278633a3663d58ffbf2b7617"
+  },
+  "example:demagnetized-nothing-games": {
+    "description": "897cf125dd768c84e046fbbbaf060b7712b850c6ae3c64dbf0d3dfca49f455ce",
+    "aiUse": "469c1bd9df9033ba8595dcf8d8f9076af3c854291f11a1dc46a228aa6d7817fe",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:keystroke-pursuit-yihan-hu": {
+    "description": "590738cb52d926d9260fc1b151cd43c265996ae71894faac19a7efc01bd5fb7e",
+    "aiUse": "ee8d19e5c08c4f427f7fa0ec717771d83adaa350d2e1e8ff5a14c0deb8129690",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:memory-dive-chapter-one-demo-brainliftgames": {
+    "description": "d0078597b179b42bc487100aba01dd437bccd3e0f7ae8ffc67fe62416f438f0a",
+    "aiUse": "7c986fc6a7108cd306f0124b7ac77f89cafc6d14d9f1e000ef9c128d7f49a3c6",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:gold-reaper-demo-wizard-grael-studio": {
+    "description": "f15ad833380c5118e12150ffd11088d94c9731fbedff4d9bc02dc39d82c638ad",
+    "aiUse": "0ff3a6076e64a0192529594a4ad1033d78a4c06f1ecc05be80d99254af43fe5c",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:banners-and-crowns-edobgames": {
+    "description": "5c3028a31bffceac49b0df589e68bba7651f4132a5e2974c370a5d9a7cfe52c1",
+    "aiUse": "0c1410e83d7c81d22b5107953c6466fbc782295e6bc542e61444bfa21ada02ce",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:a-little-grass-on-mars-engazan": {
+    "description": "597b7378bad7b807f7009f5a503e7ac2d1d694c129172adef2d0f38c201e72fc",
+    "aiUse": "04841fd836d5cb5c49f5303608df260a1aea8defa71f991de752a549717055c5",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:mine-ore-else-aixceptional": {
+    "description": "11a76514215c82abb268e1afa7e6c8f9e66d67558ba31084ea112f81bfebbc9c",
+    "aiUse": "ba859f70c39f2588bf0f0e7793a178fecf78db299bebf671c7d9984fa358c96d",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:grind-with-your-friends-cape-north-games": {
+    "description": "367fd2b51c5c382b476914b1a7cab3ff37d16680016f2ed34c122a7b2d0c27bd",
+    "aiUse": "d209bae12d35440ce3c2584c3b6d3ba503c38bab47be980242c1526f5f990c44",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:dig-addict-cool-cro-games": {
+    "description": "e2cf475dfdf57a51de8393dee49429977a6ec3324396fbc126a5d3007fc2531f",
+    "aiUse": "5b1c54c5b5be56355dab9a2c1d7ef3fafe7c269409283e5240f5285a8aef251b",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:wazato-sabotage-or-mistake-nichicoma-games": {
+    "description": "27d529631c6a0c1601c98502a710d58bb27004257768fb50cd34d6395c0f3908",
+    "aiUse": "2dba38210488219e7117929943dff34dd75bd4b7a5a6055d978433f7b83f5e4b",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:3d-printing-store-simulator-iw-works": {
+    "description": "51d04da06c4cca7c52d1767d4e947ed10b361e36c1952488e627a1e327f012d0",
+    "aiUse": "d747ee5f2153b0ac1b655febd3dd875702e8ac4b0d53ffc6a6017e967b0bede4",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:gymvally-northgig-studios": {
+    "description": "fa00eeec832c562d196e02dcc96c435a981fcc2f922b7df694e8fcfdf6a2b9dc",
+    "aiUse": "66b111d6ff279176a89fb52eb7cfe1f94b0c71aad62704d726eedabccc41f1a9",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:gnome-gnomesons-shenanigans": {
+    "description": "9d7160017d41213de91ae5c26f0ba091e36485c208797d5afb1dec5a5ec0f7a1",
+    "aiUse": "ab49f6ad1957e670cd46242da0b6e110ebdf2ad92c1ffaab48d9c66342b8b147",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:astra-tactics-mey-games": {
+    "description": "e6d12196306791b709b1ca047b3b6cf7f2104850818f7df2fe82160ee0b92835",
+    "aiUse": "796f45d5dd5af0d338b439f56d917d0062fb96ff92d24c6c351335d6732347f2",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:borrowed-glow-fluvilume": {
+    "description": "048fe94a96489d6d7ae5177b0581987878b432c99f185cfb75aa1c66321b9bc2",
+    "aiUse": "96188c4b755b7fcf887deb7ecb7be0375c807197df0b08c945ce039523f35876",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:earth-ish-earth-ish-team": {
+    "description": "c829aa932548f2d00ebfc70ab4fabde33a42d8cfa7bc8d2d5d4b7752a9fc47f5",
+    "aiUse": "e61f7fb795758714080471e355dfed44d3f02dafe8b808f8557fa06503a0db73",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:it-wants-you-to-stay-ai-design-game-studios": {
+    "description": "780e54b76a646e5b01bcc0c5bf27c64762d547fef5db49bf469221f50a9f8cbf",
+    "aiUse": "c0d983a4c7baa4f7f8c7626550450de7624a54639d13320c092f7e1c780e212a",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:mind-against-fate-hakan-ozurun": {
+    "description": "15320e5209cf350a583085b1acb1ac53b9be1544e49f66a3fdba34f5c22db6cc",
+    "aiUse": "7e392fa008cf238b8562adb02236a164ac3cfaefbd2f54c589cc1461565bbcd5",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:moga-td-moga": {
+    "description": "57742f083184db5df73526be8acae781e3d0c167fd0c80bc04a3a3d7a6c54ba1",
+    "aiUse": "b5b2234095771119fb106162469fee689e35956c0c2b5b070c240e00d9e2a3b3",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
   }
 }

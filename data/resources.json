@@ -36452,6 +36452,49 @@
     "verified": "2026-12-03"
   },
   {
+    "id": "justrigit-suddlemercury",
+    "name": "JustRigIt",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A local auto-rigging and motion-retargeting workflow with GLB export for game asset authoring.",
+    "detail": "Pinned package version 0.3.0 and AGPL-3.0-or-later repository documentation describe auto-rigging, retargeting, floor guard and capture using GEM-X. The author specifies GLB export and glTFast for Unity import; engine compatibility and motion quality were not independently tested. Repository license is not a blanket license for third-party dependencies or model weights. No installation, model, assets or audiovisual content accessed.",
+    "tags": [
+      "Rigging",
+      "Retargeting",
+      "Animation",
+      "GLB"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/SuddleMercury/justrigit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/SuddleMercury/justrigit/tree/144ff20a1f6163812c6cc2cd7042a8b1eebdc732"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/LICENSE"
+      },
+      {
+        "label": "Pinned package manifest",
+        "url": "https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/package.json"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
     "id": "tripo-generation-api",
     "name": "Tripo Model Generation API",
     "category": "3d",
@@ -46911,6 +46954,281 @@
       {
         "label": "Pinned implementation",
         "url": "https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/Documentation~/TESTING.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-mcp-bridge-tomaslucas",
+    "name": "Godot MCP Bridge",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Godot editor MCP integration for scene inspection, authoring and editor testing.",
+    "detail": "The pinned repository is a substantially diverged fork of Tomer Yud’s Godot MCP; MIT license retains both authors. Documentation describes editor undo, bounded scene reads, restrictions on file operations and version-specific restart behavior. Author testing notes refer to Godot 4.5/4.7; C# scaffolding is limited. No independent functional or security validation, installation, editor runtime or credentials accessed.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Scene inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/TomasLucasUTN/godot-mcp-bridge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TomasLucasUTN/godot-mcp-bridge/tree/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/TESTING.md"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/CHANGELOG.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "openclaw-unreal-plugin-tomleelive",
+    "name": "OpenClaw Unreal Plugin",
+    "category": "production",
+    "type": "tool",
+    "summary": "An Unreal Engine editor MCP bridge for scene, actor and component workflows.",
+    "detail": "Pinned plugin descriptor declares 1.4.0, while the README version is stale. The root license is Apache-2.0. Author documentation describes editor inspection and project-changing tools; documented access boundaries are not an independent security assessment. No installation, editor execution, connection, credential or game asset access.",
+    "tags": [
+      "Unreal Engine",
+      "MCP",
+      "Editor automation",
+      "Scene inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/TomLeeLive/openclaw-unreal-plugin",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TomLeeLive/openclaw-unreal-plugin/tree/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/OpenClaw.uplugin"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "openclaw-godot-plugin-tomleelive",
+    "name": "OpenClaw Godot Plugin",
+    "category": "production",
+    "type": "tool",
+    "summary": "An MCP bridge for Godot editor and runtime inspection and scene/input workflows.",
+    "detail": "The pinned changelog documents version 1.4.0 and the root license is Apache-2.0 despite the README MIT badge. Author documentation describes a beta tested on Godot 4.6-stable only, including editor and runtime control; project-changing capabilities require appropriate permissions. No independent functional or security assessment, installation, editor/game execution, connection or credentials accessed.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Runtime inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/TomLeeLive/openclaw-godot-plugin",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TomLeeLive/openclaw-godot-plugin/tree/228a8d1c37753836de299f40671692787d513a9f"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/CHANGELOG.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "anvil-mcp-dannroda",
+    "name": "AnvilMcp",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Godot editor MCP plugin for scene authoring, inspection, regression playtest workflows and project export.",
+    "detail": "The pinned MIT repository documents Godot 4.7 or later and development alongside ForgeAgent. Its compact tool list and restricted code-mode documentation describe per-tool permission handling while noting limits, no rollback for earlier successful calls, and no memory bound. Project-changing capabilities require a trusted workflow; these documented boundaries and test claims are not an independent security or runtime assessment. No installation or execution.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Regression testing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/dannroda/anvil-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/dannroda/anvil-mcp/tree/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/docs/Editor-tools.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "conduit-mcp-advik-b",
+    "name": "Conduit MCP",
+    "category": "production",
+    "type": "tool",
+    "summary": "A native Godot MCP integration pairing an in-engine Rust bridge with a local broker for authoring and runtime observation.",
+    "detail": "Pinned MIT source documents Godot 4.4+ and author testing on 4.7.1, editor undo-based mutations, runtime observation and debugger workflows. Its API-gap notes distinguish editor and game integration, typed value support, and remaining engine-dependent acceptance checks. The project has high-impact tool capabilities; reported release-build boundaries and author tests are not independently certified. No sample scene, recordings, editor, installation or credentials accessed.",
+    "tags": [
+      "Godot",
+      "Rust",
+      "GDExtension",
+      "MCP",
+      "Runtime inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Advik-B/ConduitMCP",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Advik-B/ConduitMCP/tree/95ffe2126ec95489cfe8eb5d07109a92b323383c"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/docs/api-gaps.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-mcp-toolkit-gerhardbotha97",
+    "name": "Godot MCP Toolkit",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Godot 4 editor-and-runtime MCP toolkit for scene authoring, inspection, assertions and performance monitoring.",
+    "detail": "Pinned MIT changelog documents version 0.3.0, bounded result handling, runtime monitoring and assertion support. The author reports 179 tools across 24 categories and live category tests, including a corrected signal-monitoring bug. README explicitly identifies some non-undoable project mutations and arbitrary-script tools; per-tool permission annotations are not implemented. Author tests are not independent verification or safety guarantees. No installation, runtime or credentials accessed.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Runtime inspection",
+      "Game QA",
+      "Profiling"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/GerhardBotha97/godot-mcp-toolkit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/GerhardBotha97/godot-mcp-toolkit/tree/763b6fd56aa77283c1ba9ace69193605dda31b62"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/CHANGELOG.md"
       }
     ],
     "year": 2026,

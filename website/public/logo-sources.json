@@ -11613,5 +11613,68 @@
     "logoSourceUrl": null,
     "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
     "sha256": null
+  },
+  "godot-mcp-bridge-tomaslucas": {
+    "organization": "Tomas Lucas / Tomer Yud",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TomasLucasUTN/godot-mcp-bridge/blob/dcaed680bc3bb696fd423ad7a1ddadc94d4e019c/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "justrigit-suddlemercury": {
+    "organization": "SuddleMercury",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "openclaw-unreal-plugin-tomleelive": {
+    "organization": "TomLeeLive",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TomLeeLive/openclaw-unreal-plugin/blob/66e33b232884a3c1b0e71fcd1ff751a90d4d1f78/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "openclaw-godot-plugin-tomleelive": {
+    "organization": "TomLeeLive",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TomLeeLive/openclaw-godot-plugin/blob/228a8d1c37753836de299f40671692787d513a9f/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "anvil-mcp-dannroda": {
+    "organization": "Daniel Rodriguez Aires",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "conduit-mcp-advik-b": {
+    "organization": "Advik",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-mcp-toolkit-gerhardbotha97": {
+    "organization": "GerhardBotha97",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
   }
 }
