@@ -6184,5 +6184,149 @@
     ],
     "year": 2026,
     "verified": "2027-01-02"
+  },
+  {
+    "id": "codex-game-studios-webwork-rrs",
+    "name": "Codex Game Studios",
+    "category": "production",
+    "type": "tool",
+    "summary": "An independent Codex adaptation of Claude Code Game Studios, with generated project roles, workflow skills and compatibility tooling for Godot, Unity and Unreal projects.",
+    "detail": "Pinned MIT code and credits identify Donchitos as original framework author and WebWork-rrs as maintainer of the Codex adaptation. The actual converter source maps upstream command and role conventions to Codex project skills, preserving provenance and source-derived generated copies. It is a reusable process starter, not a completed game; reported compatibility, automation behavior and engine support are not independently tested. No scripts executed or credentials accessed.",
+    "tags": [
+      "Codex",
+      "Game development workflow",
+      "Godot",
+      "Unity",
+      "Unreal Engine"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/WebWork-rrs/Codex-Game-Studios",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/tree/8d1a915d1d230bfb687f38cabfa48374e369a51b"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/README.md"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CODEX.md"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/tools/codex/convert.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "threejs-editor-mcp-creativedswork",
+    "name": "Three.js Editor MCP",
+    "category": "production",
+    "type": "tool",
+    "summary": "A revision-aware local Three.js editing MCP App connecting source, scene inspection, parameters and runtime previews.",
+    "detail": "Version 0.2.0 pinned MIT documentation describes linked workspaces for DeepSeek Harness and a revision-aware, separate-origin runtime iframe. Its threat model assumes the local server and operating-system user are trusted; documented path checks and CSP restrictions are not independent security certification. No code or project executed.",
+    "tags": [
+      "Three.js",
+      "MCP",
+      "Editor",
+      "Runtime inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/creativedswork/threejs-editor-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/creativedswork/threejs-editor-mcp/tree/f88366cd6d4fde5b475b74a3f4933657f845159f"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/SECURITY.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "open-game-studio-grinzero",
+    "name": "Open Game Studio",
+    "category": "production",
+    "type": "tool",
+    "summary": "A local game production workbench for Codex organizing references, asset versions, canvases and traceable exports.",
+    "detail": "Pinned alpha README identifies workflow coverage and unfinished built-in services, automatic scanning and independent engine validation workers. Root license explicitly scopes MIT to the workbench while Monster module and generated skill are AGPL-3.0-only, with separate upstream rights. Not an entirely MIT repository or a certified end-to-end production system. No installation, account or asset generation.",
+    "tags": [
+      "Codex",
+      "Asset provenance",
+      "Production workflow",
+      "Versioning"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/GrinZero/open-game-studio",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/GrinZero/open-game-studio/tree/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/packages/monster/LICENSING.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
   }
 ]

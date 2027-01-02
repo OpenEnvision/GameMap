@@ -552,6 +552,10 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "assetforge-infanso",
           "blender-mcp-studio-leonardomeng",
           "justrigit-suddlemercury",
+          "gameassettools-z1rkti3",
+          "kimodo-mcp-jon-jc",
+          "mojulo-zombico",
+          "toonlab-call-me-sensei",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",
@@ -719,6 +723,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "anvil-mcp-dannroda",
           "conduit-mcp-advik-b",
           "godot-mcp-toolkit-gerhardbotha97",
+          "codex-game-studios-webwork-rrs",
+          "threejs-editor-mcp-creativedswork",
+          "open-game-studio-grinzero",
         ],
       },
       {

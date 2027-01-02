@@ -786,6 +786,13 @@
 | AnvilMcp | Daniel Rodriguez Aires | 维护者 | [一手来源](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Conduit MCP | Advik | 维护者 | [一手来源](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot MCP Toolkit | GerhardBotha97 | 维护者 | [一手来源](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Codex Game Studios | WebWork-rrs / Donchitos | 维护者 | [一手来源](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Three.js Editor MCP | creativedswork | 维护者 | [一手来源](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| GameAssetTools | Z1rkTi3 | 维护者 | [一手来源](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Kimodo MCP & Motion Studio | Jonathan Cho | 维护者 | [一手来源](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Open Game Studio | GrinZero | 维护者 | [一手来源](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Mojulo | zombico | 维护者 | [一手来源](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| ToonLab | Hyperbond Studio PTE. LTD. | 维护者 | [一手来源](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3900,3 +3907,31 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Godot MCP Toolkit
 
 维护者：GerhardBotha97。固定仓库提交：[763b6fd56aa7](https://github.com/GerhardBotha97/godot-mcp-toolkit/tree/763b6fd56aa77283c1ba9ace69193605dda31b62)；[项目文档](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md)；[仓库许可](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/LICENSE)，MIT，署名 GerhardBotha97。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Codex Game Studios
+
+维护者：WebWork-rrs / Donchitos。固定仓库提交：[8d1a915d1d23](https://github.com/WebWork-rrs/Codex-Game-Studios/tree/8d1a915d1d230bfb687f38cabfa48374e369a51b)；[项目文档](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md)；[仓库许可](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/LICENSE)，MIT，原作者 Donchitos，Codex 改编维护者 WebWork-rrs。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Three.js Editor MCP
+
+维护者：creativedswork。固定仓库提交：[f88366cd6d4f](https://github.com/creativedswork/threejs-editor-mcp/tree/f88366cd6d4fde5b475b74a3f4933657f845159f)；[项目文档](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md)；[仓库许可](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/LICENSE)，MIT，署名 threejs-editor-mcp contributors。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### GameAssetTools
+
+维护者：Z1rkTi3。固定仓库提交：[80a6e8f2092f](https://github.com/Z1rkTi3/GameAssetTools/tree/80a6e8f2092f269f83ad83549c8b34e78b8feaab)；[项目文档](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/README.md)；[仓库许可](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/LICENSE)，MIT，署名 Z1rkTi3。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Kimodo MCP & Motion Studio
+
+维护者：Jonathan Cho。固定仓库提交：[3afd7934c2ef](https://github.com/jon-jc/kimodo-mcp/tree/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3)；[项目文档](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/README.md)；[仓库许可](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/LICENSE)，MIT，署名 Jonathan Cho。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Open Game Studio
+
+维护者：GrinZero。固定仓库提交：[4bb43a25fa04](https://github.com/GrinZero/open-game-studio/tree/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3)；[项目文档](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md)；[仓库许可](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/LICENSE)，MIT（工作台）及 AGPL-3.0-only（Monster 模块与生成技能），署名 GrinZero。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Mojulo
+
+维护者：zombico。固定仓库提交：[33bfcca60649](https://github.com/zombico/mojulo/tree/33bfcca60649096c29784ab57d3e294a92470556)；[项目文档](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md)；[仓库许可](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/LICENSE)，Apache-2.0，署名 zombico。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### ToonLab
+
+维护者：Hyperbond Studio PTE. LTD.。固定仓库提交：[0a62e2e7a5c1](https://github.com/call-me-sensei-app/toonlab/tree/0a62e2e7a5c15669b902fb00731a84d7ac617afb)；[项目文档](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md)；[仓库许可](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/LICENSE)，MIT，署名 Hyperbond Studio PTE. LTD.。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。

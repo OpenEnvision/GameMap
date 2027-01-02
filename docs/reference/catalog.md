@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1164 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1171 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1164 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 174 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 275 resources
+- [5. 3D assets & animation](#3d) — 279 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 251 resources
+- [7. Game creation & design](#production) — 254 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5814,6 +5814,10 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [MeshLab](https://www.meshlab.net/) | Clean up scanned or generated geometry and simplify a mesh for delivery. | Tools & platforms | Assets / Shipping |
 | [Adobe Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) | Bake mesh maps and paint PBR textures directly on a game prop or character. | Tools & platforms | Assets |
 | [JustRigIt](https://github.com/SuddleMercury/justrigit) · 2026 | A local auto-rigging and motion-retargeting workflow with GLB export for game asset authoring. | Tools & platforms | Assets / Scenes |
+| [GameAssetTools](https://github.com/Z1rkTi3/GameAssetTools) · 2026 | A reusable Blender asset-production toolkit combining shared procedural recipes, CLI operations and a Blender interface. | Tools & platforms | Assets / Scenes / Testing |
+| [Kimodo MCP & Motion Studio](https://github.com/jon-jc/kimodo-mcp) · 2026 | An independent local animation workbench that connects Kimodo and FreeMoCap workflows to MCP clients and editor handoffs. | Tools & platforms | Assets / Scenes / Testing |
+| [Mojulo](https://github.com/zombico/mojulo) · 2026 | A local recipe-driven 3D asset and world authoring system with MCP access and engine export paths. | Tools & platforms | Assets / Scenes / Coding |
+| [ToonLab](https://github.com/call-me-sensei-app/toonlab) · 2026 | A Three.js anime-style rendering and content-integration toolkit with reusable material, environment and style presets. | Tools & platforms | Assets / Scenes / Coding |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | Versioned text-to-model generation with separate geometry and texture seeds. | Tools & platforms | Assets |
 | [Adobe Mixamo](https://www.mixamo.com/) | Automatically rigs humanoid characters and transfers motion-library animations to models for game asset workflows. | Tools & platforms | Assets |
 | [Blockbench](https://blockbench.net/) | Model, texture and animate low-poly 3D props and characters in a desktop or browser editor. | Tools & platforms | Assets |
@@ -7652,6 +7656,30 @@ Pinned package version 0.3.0 and AGPL-3.0-or-later repository documentation desc
 
 Tags: `Rigging` · `Retargeting` · `Animation` · `GLB`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/SuddleMercury/justrigit/tree/144ff20a1f6163812c6cc2cd7042a8b1eebdc732) · [Pinned project documentation](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md) · [Pinned repository license](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/LICENSE) · [Pinned package manifest](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/package.json)
 
+**[GameAssetTools](https://github.com/Z1rkTi3/GameAssetTools)**
+
+Pinned MIT version 0.4.0 documentation includes component locks, static mesh export, sprite framing and shared recipe checks. Author reports 141 tests on September 14, 2026 (Windows, Blender 5.2 LTS), including Python and Blender suites; not independently reproduced. Rigging and animation pipelines, LOD and collision generation are not implemented per README. No package or scripts executed.
+
+Tags: `Blender` · `Procedural assets` · `GLB` · `Sprite export`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/Z1rkTi3/GameAssetTools/tree/80a6e8f2092f269f83ad83549c8b34e78b8feaab) · [Pinned project documentation](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/README.md) · [Pinned repository license](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/LICENSE) · [Pinned implementation](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/docs/verification.md)
+
+**[Kimodo MCP & Motion Studio](https://github.com/jon-jc/kimodo-mcp)**
+
+Pinned MIT package manifest identifies version 0.1.0 and separate MCP, worker and studio entrypoints. README describes durable jobs, candidate inspection, motion diagnostics and Blender/Unreal handoffs. Requires separately configured model runtime, assets and editors; no independent motion fidelity, integration, rights or runtime verification. The demonstration character is not redistributed by the repository. No weights, videos or packages accessed.
+
+Tags: `Motion generation` · `Animation QA` · `MCP` · `Blender` · `Unreal Engine`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/jon-jc/kimodo-mcp/tree/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3) · [Pinned project documentation](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/README.md) · [Pinned repository license](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/LICENSE) · [Pinned implementation](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/pyproject.toml)
+
+**[Mojulo](https://github.com/zombico/mojulo)**
+
+Pinned Apache-2.0 README describes parameterized procedural worlds, character assets and export boundaries. Security policy says only current 3.x minor releases receive fixes and older releases are unmaintained with known issues. Author export and reproducibility claims are not independently verified; no runtime, installation or generation performed.
+
+Tags: `Procedural generation` · `3D worlds` · `MCP` · `Engine export`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/zombico/mojulo/tree/33bfcca60649096c29784ab57d3e294a92470556) · [Pinned project documentation](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md) · [Pinned repository license](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/LICENSE) · [Pinned implementation](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/SECURITY.md)
+
+**[ToonLab](https://github.com/call-me-sensei-app/toonlab)**
+
+Pinned MIT npm guide for version 0.5.1 describes WebGPU-first rendering with WebGL2 fallback, public shader and asset APIs. README explicitly says one-prompt complete polished worlds are not reliable and distinguishes local open-source from remote Pro workflows. Bundled asset CC0 claims do not cover user or third-party assets; no package, assets, remote service or runtime assessed.
+
+Tags: `Three.js` · `Toon shading` · `WebGPU` · `Materials` · `Style presets`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/call-me-sensei-app/toonlab/tree/0a62e2e7a5c15669b902fb00731a84d7ac617afb) · [Pinned project documentation](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) · [Pinned repository license](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/LICENSE) · [Pinned implementation](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/NPM-LIBRARY.md)
+
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 
 H3 text-to-model requests (v3.1-20260211 and v3.0-20250812) expose separate geometry and texture seeds plus PBR controls. Persist model_version and task ID, query with the submitting API key, and download successful output files promptly: their URLs expire after five minutes by default. Low-poly generation can fail on complex inputs. Cross-version reproducibility, output rights, cancellation endpoints and retry charges remain unverified.
@@ -8953,6 +8981,9 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [AnvilMcp](https://github.com/dannroda/anvil-mcp) · 2026 | A Godot editor MCP plugin for scene authoring, inspection, regression playtest workflows and project export. | Tools & platforms | Coding / Scenes / Testing |
 | [Conduit MCP](https://github.com/Advik-B/ConduitMCP) · 2026 | A native Godot MCP integration pairing an in-engine Rust bridge with a local broker for authoring and runtime observation. | Tools & platforms | Coding / Scenes / Testing |
 | [Godot MCP Toolkit](https://github.com/GerhardBotha97/godot-mcp-toolkit) · 2026 | A Godot 4 editor-and-runtime MCP toolkit for scene authoring, inspection, assertions and performance monitoring. | Tools & platforms | Coding / Scenes / Testing |
+| [Codex Game Studios](https://github.com/WebWork-rrs/Codex-Game-Studios) · 2026 | An independent Codex adaptation of Claude Code Game Studios, with generated project roles, workflow skills and compatibility tooling for Godot, Unity and Unreal projects. | Tools & platforms | Coding / Scenes / Testing |
+| [Three.js Editor MCP](https://github.com/creativedswork/threejs-editor-mcp) · 2026 | A revision-aware local Three.js editing MCP App connecting source, scene inspection, parameters and runtime previews. | Tools & platforms | Coding / Scenes / Testing |
+| [Open Game Studio](https://github.com/GrinZero/open-game-studio) · 2026 | A local game production workbench for Codex organizing references, asset versions, canvases and traceable exports. | Tools & platforms | Planning / Assets / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9731,6 +9762,24 @@ Tags: `Godot` · `Rust` · `GDExtension` · `MCP` · `Runtime inspection`. Sourc
 Pinned MIT changelog documents version 0.3.0, bounded result handling, runtime monitoring and assertion support. The author reports 179 tools across 24 categories and live category tests, including a corrected signal-monitoring bug. README explicitly identifies some non-undoable project mutations and arbitrary-script tools; per-tool permission annotations are not implemented. Author tests are not independent verification or safety guarantees. No installation, runtime or credentials accessed.
 
 Tags: `Godot` · `MCP` · `Runtime inspection` · `Game QA` · `Profiling`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/GerhardBotha97/godot-mcp-toolkit/tree/763b6fd56aa77283c1ba9ace69193605dda31b62) · [Pinned project documentation](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md) · [Pinned repository license](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/LICENSE) · [Pinned implementation](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/CHANGELOG.md)
+
+**[Codex Game Studios](https://github.com/WebWork-rrs/Codex-Game-Studios)**
+
+Pinned MIT code and credits identify Donchitos as original framework author and WebWork-rrs as maintainer of the Codex adaptation. The actual converter source maps upstream command and role conventions to Codex project skills, preserving provenance and source-derived generated copies. It is a reusable process starter, not a completed game; reported compatibility, automation behavior and engine support are not independently tested. No scripts executed or credentials accessed.
+
+Tags: `Codex` · `Game development workflow` · `Godot` · `Unity` · `Unreal Engine`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/WebWork-rrs/Codex-Game-Studios/tree/8d1a915d1d230bfb687f38cabfa48374e369a51b) · [Pinned project documentation](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/README.md) · [Pinned implementation](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CODEX.md) · [Pinned implementation](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md) · [Pinned repository license](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/LICENSE) · [Pinned implementation](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/tools/codex/convert.py)
+
+**[Three.js Editor MCP](https://github.com/creativedswork/threejs-editor-mcp)**
+
+Version 0.2.0 pinned MIT documentation describes linked workspaces for DeepSeek Harness and a revision-aware, separate-origin runtime iframe. Its threat model assumes the local server and operating-system user are trusted; documented path checks and CSP restrictions are not independent security certification. No code or project executed.
+
+Tags: `Three.js` · `MCP` · `Editor` · `Runtime inspection`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/creativedswork/threejs-editor-mcp/tree/f88366cd6d4fde5b475b74a3f4933657f845159f) · [Pinned project documentation](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md) · [Pinned repository license](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/LICENSE) · [Pinned implementation](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/SECURITY.md)
+
+**[Open Game Studio](https://github.com/GrinZero/open-game-studio)**
+
+Pinned alpha README identifies workflow coverage and unfinished built-in services, automatic scanning and independent engine validation workers. Root license explicitly scopes MIT to the workbench while Monster module and generated skill are AGPL-3.0-only, with separate upstream rights. Not an entirely MIT repository or a certified end-to-end production system. No installation, account or asset generation.
+
+Tags: `Codex` · `Asset provenance` · `Production workflow` · `Versioning`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/GrinZero/open-game-studio/tree/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3) · [Pinned project documentation](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md) · [Pinned repository license](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/LICENSE) · [Pinned implementation](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/packages/monster/LICENSING.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

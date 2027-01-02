@@ -855,6 +855,10 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Unreal · Time a dust puff to each footstep | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Inspect a fire particle graph | Unity | brand | [Primary source](https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | JustRigIt | SuddleMercury | creator | [Primary source](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md) | No published project mark | Maintainer name only |
+| GameAssetTools | Z1rkTi3 | creator | [Primary source](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/README.md) | No published project mark | Maintainer name only |
+| Kimodo MCP & Motion Studio | Jonathan Cho | creator | [Primary source](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/README.md) | No published project mark | Maintainer name only |
+| Mojulo | zombico | creator | [Primary source](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md) | No published project mark | Maintainer name only |
+| ToonLab | Hyperbond Studio PTE. LTD. | creator | [Primary source](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) | No published project mark | Maintainer name only |
 | Tripo Model Generation API | Tripo AI / VAST | brand | [Primary source](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | [Original image](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
 | GameAtlas | AllSpark Team / GameAtlas | brand | [Primary source](https://github.com/AllSpark-Research/GameAtlas) | [Original image](https://allspark-research.github.io/GameAtlas/favicon.svg) | <code>logos/gameatlas-research-962ee7e4aec0.svg</code> |
 | Sprint3D | Alaya Lab | brand | [Primary source](https://github.com/AlayaLab/sprint3d) | [Original image](https://alayalab.ai/assets/brand/alaya-lab-icon-dark.svg) | <code>logos/alaya-lab-5a8322ca3e48.svg</code> |
@@ -1124,6 +1128,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | AnvilMcp | Daniel Rodriguez Aires | creator | [Primary source](https://github.com/dannroda/anvil-mcp/blob/61ad1c0202ca20ba9fed50602fd7b19e14a6c43e/README.md) | No published project mark | Maintainer name only |
 | Conduit MCP | Advik | creator | [Primary source](https://github.com/Advik-B/ConduitMCP/blob/95ffe2126ec95489cfe8eb5d07109a92b323383c/README.md) | No published project mark | Maintainer name only |
 | Godot MCP Toolkit | GerhardBotha97 | creator | [Primary source](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md) | No published project mark | Maintainer name only |
+| Codex Game Studios | WebWork-rrs / Donchitos | creator | [Primary source](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md) | No published project mark | Maintainer name only |
+| Three.js Editor MCP | creativedswork | creator | [Primary source](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md) | No published project mark | Maintainer name only |
+| Open Game Studio | GrinZero | creator | [Primary source](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -4611,6 +4618,22 @@ Unity publishes the technical article and distributes the sample through Visual 
 
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 
+### GameAssetTools
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Kimodo MCP & Motion Studio
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Mojulo
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### ToonLab
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
 ### Tripo Model Generation API
 
 Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
@@ -5684,6 +5707,18 @@ Name-only maintainer credit; pinned repository license notice retained. No logo,
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 
 ### Godot MCP Toolkit
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Codex Game Studios
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Three.js Editor MCP
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Open Game Studio
 
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 

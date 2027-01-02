@@ -11676,5 +11676,68 @@
     "logoSourceUrl": null,
     "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
     "sha256": null
+  },
+  "codex-game-studios-webwork-rrs": {
+    "organization": "WebWork-rrs / Donchitos",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "threejs-editor-mcp-creativedswork": {
+    "organization": "creativedswork",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "gameassettools-z1rkti3": {
+    "organization": "Z1rkTi3",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "kimodo-mcp-jon-jc": {
+    "organization": "Jonathan Cho",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "open-game-studio-grinzero": {
+    "organization": "GrinZero",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "mojulo-zombico": {
+    "organization": "zombico",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "toonlab-call-me-sensei": {
+    "organization": "Hyperbond Studio PTE. LTD.",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
   }
 }

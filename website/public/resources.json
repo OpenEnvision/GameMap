@@ -36278,6 +36278,185 @@
     "verified": "2027-01-02"
   },
   {
+    "id": "gameassettools-z1rkti3",
+    "name": "GameAssetTools",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A reusable Blender asset-production toolkit combining shared procedural recipes, CLI operations and a Blender interface.",
+    "detail": "Pinned MIT version 0.4.0 documentation includes component locks, static mesh export, sprite framing and shared recipe checks. Author reports 141 tests on September 14, 2026 (Windows, Blender 5.2 LTS), including Python and Blender suites; not independently reproduced. Rigging and animation pipelines, LOD and collision generation are not implemented per README. No package or scripts executed.",
+    "tags": [
+      "Blender",
+      "Procedural assets",
+      "GLB",
+      "Sprite export"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Z1rkTi3/GameAssetTools",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Z1rkTi3/GameAssetTools/tree/80a6e8f2092f269f83ad83549c8b34e78b8feaab"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/docs/verification.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "kimodo-mcp-jon-jc",
+    "name": "Kimodo MCP & Motion Studio",
+    "category": "3d",
+    "type": "tool",
+    "summary": "An independent local animation workbench that connects Kimodo and FreeMoCap workflows to MCP clients and editor handoffs.",
+    "detail": "Pinned MIT package manifest identifies version 0.1.0 and separate MCP, worker and studio entrypoints. README describes durable jobs, candidate inspection, motion diagnostics and Blender/Unreal handoffs. Requires separately configured model runtime, assets and editors; no independent motion fidelity, integration, rights or runtime verification. The demonstration character is not redistributed by the repository. No weights, videos or packages accessed.",
+    "tags": [
+      "Motion generation",
+      "Animation QA",
+      "MCP",
+      "Blender",
+      "Unreal Engine"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/jon-jc/kimodo-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jon-jc/kimodo-mcp/tree/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/pyproject.toml"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "mojulo-zombico",
+    "name": "Mojulo",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A local recipe-driven 3D asset and world authoring system with MCP access and engine export paths.",
+    "detail": "Pinned Apache-2.0 README describes parameterized procedural worlds, character assets and export boundaries. Security policy says only current 3.x minor releases receive fixes and older releases are unmaintained with known issues. Author export and reproducibility claims are not independently verified; no runtime, installation or generation performed.",
+    "tags": [
+      "Procedural generation",
+      "3D worlds",
+      "MCP",
+      "Engine export"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/zombico/mojulo",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/zombico/mojulo/tree/33bfcca60649096c29784ab57d3e294a92470556"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/SECURITY.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "toonlab-call-me-sensei",
+    "name": "ToonLab",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A Three.js anime-style rendering and content-integration toolkit with reusable material, environment and style presets.",
+    "detail": "Pinned MIT npm guide for version 0.5.1 describes WebGPU-first rendering with WebGL2 fallback, public shader and asset APIs. README explicitly says one-prompt complete polished worlds are not reliable and distinguishes local open-source from remote Pro workflows. Bundled asset CC0 claims do not cover user or third-party assets; no package, assets, remote service or runtime assessed.",
+    "tags": [
+      "Three.js",
+      "Toon shading",
+      "WebGPU",
+      "Materials",
+      "Style presets"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/call-me-sensei-app/toonlab",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/call-me-sensei-app/toonlab/tree/0a62e2e7a5c15669b902fb00731a84d7ac617afb"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/NPM-LIBRARY.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
     "id": "tripo-generation-api",
     "name": "Tripo Model Generation API",
     "category": "3d",
@@ -45665,6 +45844,150 @@
       {
         "label": "Pinned implementation",
         "url": "https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/CHANGELOG.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "codex-game-studios-webwork-rrs",
+    "name": "Codex Game Studios",
+    "category": "production",
+    "type": "tool",
+    "summary": "An independent Codex adaptation of Claude Code Game Studios, with generated project roles, workflow skills and compatibility tooling for Godot, Unity and Unreal projects.",
+    "detail": "Pinned MIT code and credits identify Donchitos as original framework author and WebWork-rrs as maintainer of the Codex adaptation. The actual converter source maps upstream command and role conventions to Codex project skills, preserving provenance and source-derived generated copies. It is a reusable process starter, not a completed game; reported compatibility, automation behavior and engine support are not independently tested. No scripts executed or credentials accessed.",
+    "tags": [
+      "Codex",
+      "Game development workflow",
+      "Godot",
+      "Unity",
+      "Unreal Engine"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/WebWork-rrs/Codex-Game-Studios",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/tree/8d1a915d1d230bfb687f38cabfa48374e369a51b"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/README.md"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CODEX.md"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/tools/codex/convert.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "threejs-editor-mcp-creativedswork",
+    "name": "Three.js Editor MCP",
+    "category": "production",
+    "type": "tool",
+    "summary": "A revision-aware local Three.js editing MCP App connecting source, scene inspection, parameters and runtime previews.",
+    "detail": "Version 0.2.0 pinned MIT documentation describes linked workspaces for DeepSeek Harness and a revision-aware, separate-origin runtime iframe. Its threat model assumes the local server and operating-system user are trusted; documented path checks and CSP restrictions are not independent security certification. No code or project executed.",
+    "tags": [
+      "Three.js",
+      "MCP",
+      "Editor",
+      "Runtime inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/creativedswork/threejs-editor-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/creativedswork/threejs-editor-mcp/tree/f88366cd6d4fde5b475b74a3f4933657f845159f"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/SECURITY.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "open-game-studio-grinzero",
+    "name": "Open Game Studio",
+    "category": "production",
+    "type": "tool",
+    "summary": "A local game production workbench for Codex organizing references, asset versions, canvases and traceable exports.",
+    "detail": "Pinned alpha README identifies workflow coverage and unfinished built-in services, automatic scanning and independent engine validation workers. Root license explicitly scopes MIT to the workbench while Monster module and generated skill are AGPL-3.0-only, with separate upstream rights. Not an entirely MIT repository or a certified end-to-end production system. No installation, account or asset generation.",
+    "tags": [
+      "Codex",
+      "Asset provenance",
+      "Production workflow",
+      "Versioning"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/GrinZero/open-game-studio",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/GrinZero/open-game-studio/tree/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/packages/monster/LICENSING.md"
       }
     ],
     "year": 2026,
