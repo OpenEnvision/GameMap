@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1137 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1143 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1137 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 170 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 273 resources
+- [5. 3D assets & animation](#3d) — 274 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 230 resources
+- [7. Game creation & design](#production) — 235 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5669,6 +5669,7 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [AssetForge (InFaNsO)](https://github.com/InFaNsO/AssetForge) · 2026 | Early modular Blender asset-pipeline core with backend selection, stage provenance and validation hooks. | Tools & platforms | Assets / Testing / Shipping |
 | [DCC Buddy for Blender](https://github.com/dcc-mcp/dcc-mcp-blender) · 2026 | In-process MCP adapter for Blender mesh, material and render workflows. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender MCP Studio](https://github.com/LeonardoMeng/Blender-MCP-Studio) · 2026 | Alpha character-asset workflow with motion previews and export checks. | Tools & platforms | Assets / Scenes / Testing / Shipping |
+| [3D Lab Skills](https://github.com/LumosLab-Innovation/3D-lab-skills) · 2026 | A local model-approval workflow and Three.js animation contract for coding agents. | Tools & platforms | Coding / Scenes / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6499,6 +6500,12 @@ Tags: `Blender` · `MCP` · `DCC` · `Pipeline`. Source reviewed: 2027-01-01. Fu
 Pinned alpha 0.3.0a38 package registers a FastMCP adapter with tool annotations and separate read/write/fetch paths. It exposes asset inspection, planning and character workflows; authors describe GLB/VRM round-trip validation and independent background Blender. Author platform testing is limited; separate upstream rigs, motions, online assets and dependencies retain their terms, and no rendering, model download or export was performed.
 
 Tags: `Blender` · `MCP` · `Character animation` · `GLB`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/LeonardoMeng/Blender-MCP-Studio/tree/8f763dbb068a780620a59d61d6681ec13eecb500) · [Pinned README.md](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/README.md) · [Pinned LICENSE](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE) · [Pinned pyproject.toml](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/pyproject.toml) · [Pinned server.py](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/src/blender_mcp_studio/server.py)
+
+**[3D Lab Skills](https://github.com/LumosLab-Innovation/3D-lab-skills)**
+
+Pinned package 0.3.0 declares GPL-3.0-only. Its procedural example requires a named morph target; the separate behavior module provides parameter changes, updates, picking and reset for the same target. Source validation and render-source heuristics are distinct from actual model quality and runtime tests. Authors describe Blender GLB interoperability but live Blender setup is unverified. Example is a mechanical deformation fixture, not validated physiology. No models, media, install, Blender or browser execution.
+
+Tags: `Three.js` · `Blender` · `Agent Skills` · `Morph targets`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/LumosLab-Innovation/3D-lab-skills/tree/6b76a58023842dfdea9b255b2d8fa4cd4184646b) · [Pinned project documentation](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/README.md) · [Pinned LICENSE](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/LICENSE) · [Pinned package.json](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json) · [Pinned validate.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/validate.mjs) · [Pinned check-threejs-lab.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/check-threejs-lab.mjs) · [Pinned pulse-model.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-model.mjs) · [Pinned pulse-behavior.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-behavior.mjs)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8890,6 +8897,11 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Swallowtail](https://github.com/regiellis/godot-mcp-go) · 2026 | CLI-first Godot automation with optional MCP and editor/runtime communication. | Tools & platforms | Coding / Scenes / Testing |
 | [Godot .NET MCP](https://github.com/LuoxuanLove/godot-dotnet-mcp) · 2026 | Editor-native MCP plugin for Godot 4.6+ .NET projects. | Tools & platforms | Coding / Scenes / Testing |
 | [GDLI (Godot Agent CLI)](https://github.com/tibormester/godot-agent-cli) · 2026 | CLI-driven Godot editor and game observation with node references, input and visual evidence. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot AI](https://github.com/hi-godot/godot-ai) · 2026 | Editor-integrated Godot MCP and AI tooling with grouped project and scene operations. | Tools & platforms | Coding / Scenes / Testing |
+| [Open Godot MCP](https://github.com/OneStepAt4time/open-godot-mcp) · 2026 | Rust MCP server and Godot WebSocket bridge for editor and project operations. | Tools & platforms | Coding / Scenes / Testing |
+| [godot-assistant](https://github.com/jmsansan/godot-assistant) · 2026 | TypeScript MCP assistant for offline Godot project inspection and optional live editor or game evidence. | Tools & platforms | Coding / Scenes / Testing |
+| [Funplay MCP for Godot](https://github.com/FunplayAI/funplay-godot-mcp) · 2026 | Embedded Godot editor MCP server for scoped scene, scripting and play-mode workflows. | Tools & platforms | Coding / Scenes / Testing |
+| [AI Game Jam Starter](https://github.com/mkrn/ai-game-jam-starter) · 2026 | Three.js and Rapier template with small-game engine helpers and agent-oriented diagnostics. | Tools & platforms | Coding / Scenes / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9542,6 +9554,36 @@ Tags: `Godot` · `MCP` · `Editor tooling` · `C#`. Source reviewed: 2027-01-01.
 Pinned plugin 0.6.1 and JavaScript CLI route editor/game verbs and track runtime revisions, session metadata and trace-privacy options. Author describes a separate opt-in Evolution add-on with frozen acceptance checks and local benchmark fixtures. This is source review only: no editor connection, trace access, autonomous modification, binary install or benchmark execution.
 
 Tags: `Godot` · `CLI` · `MCP` · `Playtesting`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/tibormester/godot-agent-cli/tree/638dd7f2a9b82e8c60e048c74a5b85f54910216c) · [Pinned README.md](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/README.md) · [Pinned LICENSE](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE) · [Pinned gdli.js](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/cli/bin/gdli.js) · [Pinned plugin.cfg](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/plugin.cfg)
+
+**[Godot AI](https://github.com/hi-godot/godot-ai)**
+
+Pinned Python 4.6.8 and editor plugin configurations match. The FastMCP server registers domain tools and project/session resources, provides a capability-authenticated status probe with a tool catalog digest, and contains telemetry instrumentation. The author describes setup and testing; no download of runtime dependencies, editor connection, telemetry, or independent security/compatibility verification.
+
+Tags: `Godot` · `MCP` · `Editor tooling` · `Python`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/hi-godot/godot-ai/tree/584e646cd614df0a50e2e69e4bae757d0951438f) · [Pinned project documentation](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/docs/README.md) · [Pinned LICENSE](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/LICENSE) · [Pinned pyproject.toml](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/pyproject.toml) · [Pinned server.py](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/src/godot_ai/server.py) · [Pinned plugin.cfg](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/plugin/addons/godot_ai/plugin.cfg)
+
+**[Open Godot MCP](https://github.com/OneStepAt4time/open-godot-mcp)**
+
+Pinned Rust workspace version 0.1.2 includes JSON-RPC request routing to Godot and event forwarding; the GDScript WebSocket server receives and processes requests. The author describes undo/redo and playtesting functionality. Source inspection does not establish runtime operation, security, or compatibility; no executable downloaded or run.
+
+Tags: `Godot` · `MCP` · `Rust` · `Editor tooling`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/OneStepAt4time/open-godot-mcp/tree/afbf1ed18efc268dca003c692bc3331e98125ba2) · [Pinned project documentation](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/README.md) · [Pinned LICENSE](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/LICENSE) · [Pinned Cargo.toml](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/Cargo.toml) · [Pinned main.rs](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/crates/mcp-server/src/main.rs) · [Pinned websocket_server.gd](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/godot_plugin/addons/open_godot_mcp/websocket_server.gd)
+
+**[godot-assistant](https://github.com/jmsansan/godot-assistant)**
+
+Pinned 1.0.0 server registers project, scene, script, API, run, visual, resource and editor tool groups. The package distinguishes local engine/file operations from optional live bridge-dependent inspection and screenshots. Author claims are not an independent runtime result; no installation, game execution, or editor alteration.
+
+Tags: `Godot` · `MCP` · `TypeScript` · `QA`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/jmsansan/godot-assistant/tree/f753ed17cefb6e305c7937979a1df3c026dd72bc) · [Pinned project documentation](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/README.md) · [Pinned LICENSE](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/LICENSE) · [Pinned package.json](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/package.json) · [Pinned server.ts](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/src/server.ts) · [Pinned index.ts](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/src/index.ts)
+
+**[Funplay MCP for Godot](https://github.com/FunplayAI/funplay-godot-mcp)**
+
+Pinned 0.10.1 plugin registers an embedded server; the GDScript HTTP handler includes project-instance matching, request-origin checks and authentication functions. The project includes script execution capabilities, which are not a security guarantee. Author describes scene automation and viewport capture; no install, server start, code execution or independent security testing.
+
+Tags: `Godot` · `MCP` · `GDScript` · `Editor tooling`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/FunplayAI/funplay-godot-mcp/tree/ec595d2d9b3e664bf7d15064f140f121c07e7d97) · [Pinned project documentation](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/README.md) · [Pinned LICENSE](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE) · [Pinned plugin.cfg](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/plugin.cfg) · [Pinned funplay_mcp_server.gd](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/core/funplay_mcp_server.gd) · [Pinned plugin.gd](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/plugin.gd)
+
+**[AI Game Jam Starter](https://github.com/mkrn/ai-game-jam-starter)**
+
+Pinned 1.0.0 private project template exports camera, input, physics and animation helpers and a setup/update game loop. Its check script parses tuning data, attempts a temporary Vite build, checks asset paths and heuristically checks unimported engine identifiers; this is not a full gameplay verifier. Author describes a separate browser snapshot tool and classroom workflows. No template installation, asset retrieval, media or game execution.
+
+Tags: `Three.js` · `Rapier` · `Template` · `QA`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/mkrn/ai-game-jam-starter/tree/73c08f1ee4cb56ca602751090a1e09cf70df88b2) · [Pinned project documentation](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/README.md) · [Pinned LICENSE](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE) · [Pinned package.json](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/package.json) · [Pinned check.mjs](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/scripts/check.mjs) · [Pinned index.js](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/src/engine/index.js)
 
 **[Tiled](https://www.mapeditor.org/)**
 

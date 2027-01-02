@@ -11433,5 +11433,59 @@
     "logoSourceUrl": null,
     "notes": "Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.",
     "sha256": null
+  },
+  "godot-ai-hi-godot": {
+    "organization": "Godot AI contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT source attribution; maintainer name only, no logo or media. No installation, independent runtime or security verification.",
+    "sha256": null
+  },
+  "open-godot-mcp-onestep": {
+    "organization": "Open Godot MCP Contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT source attribution; maintainer name only, no logo or media. No installation, independent runtime or security verification.",
+    "sha256": null
+  },
+  "godot-assistant-jmsansan": {
+    "organization": "godot-assistant contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT source attribution; maintainer name only, no logo or media. No installation, independent runtime or security verification.",
+    "sha256": null
+  },
+  "funplay-mcp-godot": {
+    "organization": "FunplayAI",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT source attribution; maintainer name only, no logo or media. No installation, independent runtime or security verification.",
+    "sha256": null
+  },
+  "ai-game-jam-starter-mkrn": {
+    "organization": "AI Game Jam Starter contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT source and maintainer attribution; no logo or media. No installation, independent runtime or security verification.",
+    "sha256": null
+  },
+  "threejs-3d-lab-skills-lumoslab": {
+    "organization": "LumosLab-Innovation",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json",
+    "logoSourceUrl": null,
+    "notes": "Pinned GPL-3.0-only source and maintainer attribution; no logo or media. No installation, independent runtime or security verification.",
+    "sha256": null
   }
 }

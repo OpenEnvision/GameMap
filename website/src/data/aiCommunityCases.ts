@@ -76767,4 +76767,464 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "coinfall-pinball-darkskysnow",
+    "title": "COINFALL Pinball",
+    "description": "An incremental pinball game about placing devices, chaining coin rewards and upgrading a virtual table.",
+    "engine": "Unspecified",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude for the code, procedural 3D models, effects and text, with human design and direction.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://darkskysnow.itch.io/coinfall-pinball",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://darkskysnow.itch.io/coinfall-pinball",
+      "kind": "reference",
+      "note": "A glowing pinball table with virtual coins, device placement controls, chain counter and upgrade panels. The author gallery shows the active table and incremental scoring interface; no independent play."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://darkskysnow.itch.io/coinfall-pinball",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://darkskysnow.itch.io/coinfall-pinball",
+      "note": "Creator credits Claude for the code, procedural 3D models, effects and text, with human design and direction."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "coinfall-pinball-darkskysnow",
+      "sourceDate": "2026-12-31",
+      "importedAt": "2027-01-02",
+      "sha256": "8ffc7dc2fbe4f1cfe1eb94c39e3d6b625b2b6acccda52817eed36148c2930abe",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://darkskysnow.itch.io/coinfall-pinball"
+    }
+  },
+
+  {
+    "id": "kips-pads-activeplay",
+    "title": "Kip’s Pads",
+    "description": "A motion-controlled 3D arcade fitness game set in a rooftop ring with illuminated target pads.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude for code, text, generated 3D world and sound; the game uses Three.js and MediaPipe, and the developer describes a newly rebuilt 3D version.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://activeplay.itch.io/kips-pads",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://activeplay.itch.io/kips-pads",
+      "kind": "reference",
+      "note": "A kangaroo holding glowing pads while a gold stylized player avatar reaches toward them in a rooftop ring at dusk. Creator gallery depicts the described target interaction without a visible HUD. Author says a camera is required; no camera permission, movement input, runtime or audio accessed."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://activeplay.itch.io/kips-pads",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://activeplay.itch.io/kips-pads",
+      "note": "Creator credits Claude for code, text, generated 3D world and sound; the game uses Three.js and MediaPipe, and the developer describes a newly rebuilt 3D version."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "kips-pads-activeplay",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2027-01-02",
+      "sha256": "f79affec7886eb21e09b497b79fb01ee8b34ca1eb6b2f1a131479eb429a8b315",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://activeplay.itch.io/kips-pads"
+    }
+  },
+
+  {
+    "id": "korean-spinning-top-battle-ssjokelife",
+    "title": "얼음판 팽이싸움: Korean Spinning Top Battle",
+    "description": "A top-down arcade game inspired by traditional Korean spinning tops on a virtual ice rink.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude for code, code-drawn art and synthesized sounds, and AI playtesters for tuning. Human-directed; no independent playtest.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://ssjokelife.itch.io/paengi-fight",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://ssjokelife.itch.io/paengi-fight",
+      "kind": "reference",
+      "note": "Several colorful spinning tops on a circular ice arena with a visible score of 600, timer 44 and power meter. The creator gallery shows an active scored round; exact player versus AI showcase status cannot be independently determined from a still frame."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://ssjokelife.itch.io/paengi-fight",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://ssjokelife.itch.io/paengi-fight",
+      "note": "Creator credits Claude for code, code-drawn art and synthesized sounds, and AI playtesters for tuning. Human-directed; no independent playtest."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "korean-spinning-top-battle-ssjokelife",
+      "sourceDate": "2026-12-28",
+      "importedAt": "2027-01-02",
+      "sha256": "7c40c8a90ee90d2926edf06d5c45839ac85238ba710dc281c4f2f4468f7f795d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://ssjokelife.itch.io/paengi-fight"
+    }
+  },
+
+  {
+    "id": "tetherfall-steelboundstudio",
+    "title": "Tetherfall",
+    "description": "A one-button space arcade puzzle about swinging a cat between planets on yarn across short levels.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator disclosure lists AI-assisted code, graphics, sounds and text; specific coding model not established.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://steelboundstudio.itch.io/tetherfall",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://steelboundstudio.itch.io/tetherfall",
+      "kind": "reference",
+      "note": "A helmeted cartoon cat traveling between small planets by yarn, with Turn 6, a progress bar, three lives and two coins. Creator gallery shows the ordinary active game state rather than a cover or title screen; no independent runtime or input."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://steelboundstudio.itch.io/tetherfall",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://steelboundstudio.itch.io/tetherfall",
+      "note": "Creator disclosure lists AI-assisted code, graphics, sounds and text; specific coding model not established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "tetherfall-steelboundstudio",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2027-01-02",
+      "sha256": "4540f20a7f84e6cacc6694347fa21cecf74b28cbbe8ba008b50cd4d284028fea",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://steelboundstudio.itch.io/tetherfall"
+    }
+  },
+
+  {
+    "id": "snowball-arena-bpckeeeeeep-on",
+    "title": "Snowball Arena",
+    "description": "A Three.js snowball elimination arcade game on collapsing hexagonal ice floes.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator says GPT-6 Astra assisted implementation and iteration of the 3D browser prototype, including the ice-floe elimination loop. Author identifies Three.js, native JavaScript and Web Audio.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/143",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/143",
+      "kind": "reference",
+      "note": "An overhead view of colorful sleds rolling snowballs across white hexagonal ice tiles, with seven of eight participants remaining, a minimap and a round timer. The creator supplied this image in their own GitHub issue and identified it as an online room gameplay screenshot captured on 2026-11-16. No independent play, network room access or audio access. Creator linked https://snowball-arena-workbuddy.epic-tetra-9787.chatgpt.site/; the hosted page was not independently opened."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/143",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. No confirmed source code or independently verified playable/download access."
+    },
+    "evidence": {
+      "label": "Creator submission and AI disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/143",
+      "note": "Creator says GPT-6 Astra assisted implementation and iteration of the 3D browser prototype, including the ice-floe elimination loop. Author identifies Three.js, native JavaScript and Web Audio."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "snowball-arena-bpckeeeeeep-on",
+      "sourceDate": "2026-11-16",
+      "importedAt": "2027-01-02",
+      "sha256": "4233b6461a11942ef7427ad3d35c004e0bfbc432d47112d14f2c91209da0010e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/143"
+    }
+  },
+
+  {
+    "id": "play-badminton-online-dkuang1980",
+    "title": "Play Badminton Online",
+    "description": "A browser-based 3D badminton singles game with AI opponents and author-described training and tournament modes.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator identifies GPT-6 Astra (ChatGPT) as writing most of the code, using Three.js and WebGL. Tournament and training modes are author-described.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/159",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/159",
+      "kind": "reference",
+      "note": "Two 3D badminton players on a turquoise indoor court, a shuttlecock marker, a net, and circular position indicators. The creator supplied this portrait gameplay image and reported capture on 2026-12-25. The view shows an ordinary court interaction without an observable match score; no independent runtime or input. Creator linked https://playbadminton.online; the hosted game was not independently opened."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/159",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. No confirmed source code or independently verified playable/download access."
+    },
+    "evidence": {
+      "label": "Creator submission and AI disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/159",
+      "note": "Creator identifies GPT-6 Astra (ChatGPT) as writing most of the code, using Three.js and WebGL. Tournament and training modes are author-described."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "play-badminton-online-dkuang1980",
+      "sourceDate": "2026-12-25",
+      "importedAt": "2027-01-02",
+      "sha256": "1d1cd994406d8710b6bd3ca11edbeacafe14c4ee9823b00e113ffb3e05a6e1a0",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/159"
+    }
+  },
+
+  {
+    "id": "moxride-moxazza",
+    "title": "MoxRide",
+    "description": "A downhill third-person 3D skateboarding arcade game with tricks, rail grinds and momentum-based scoring.",
+    "engine": "Unspecified",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator submission describes AI prompting for a Street Sesh-inspired game and repeated graphical refinement. Exact model and engine not independently established.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/114",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/114",
+      "kind": "reference",
+      "note": "A skater traveling down a city street with race position 5/5, remaining time 0:32, trick score and a boost meter. A downhill race frame distinct from MoxRiding free-steering combo sessions. The creator submission names reference games for inspiration; underlying code, asset and third-party rights not independently established. Author-posted game link https://www.moxride.com/ was not independently opened. No original capture date specified; source date is the issue-posting date. No audio or gameplay accessed."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/114",
+      "scope": "project-reference",
+      "note": "Creator-submitted actual gameplay screenshot; creator and any other rights holders retain rights. No general reuse implied. No confirmed source code, third-party asset rights or independent playable/download access."
+    },
+    "evidence": {
+      "label": "Creator submission and AI disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/114",
+      "note": "The creator submission describes AI prompting for a Street Sesh-inspired game and repeated graphical refinement. Exact model and engine not independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "moxride-moxazza",
+      "sourceDate": "2026-10-05",
+      "importedAt": "2027-01-02",
+      "sha256": "a7db10de64f7a9fc990951ebb90ff5341680e529fbbce767b5a6ae5af8d555c4",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/114"
+    }
+  },
+
+  {
+    "id": "moxriding-moxazza",
+    "title": "MoxRiding",
+    "description": "A free-steering urban 3D skateboarding arcade prototype focused on linking and banking timed trick combos.",
+    "engine": "Unspecified",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Submitter describes repeated graphical refinement with ChatGPT 6.1 and Street Sesh as inspiration; exact model designation and engine unconfirmed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/129",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/129",
+      "kind": "reference",
+      "note": "A skateboarder on a city rail with an active 1,510 × 6 combo, free-steering label, and 1:18 remaining. The author-submitted ordinary scored gameplay frame differs from MoxRide downhill racing. The creator submission names reference games for inspiration; underlying code, asset and third-party rights not independently established. Author-posted game link https://www.moxride.com/home/moxriding was not independently opened. No original capture date specified; source date is the issue-posting date. No audio or gameplay accessed."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/129",
+      "scope": "project-reference",
+      "note": "Creator-submitted actual gameplay screenshot; creator and any other rights holders retain rights. No general reuse implied. No confirmed source code, third-party asset rights or independent playable/download access."
+    },
+    "evidence": {
+      "label": "Creator submission and AI disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/129",
+      "note": "Submitter describes repeated graphical refinement with ChatGPT 6.1 and Street Sesh as inspiration; exact model designation and engine unconfirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "moxriding-moxazza",
+      "sourceDate": "2026-10-19",
+      "importedAt": "2027-01-02",
+      "sha256": "6a1986fda2755729a1b10dfdf3fe26362ff4d44e0da1449a570dde716b458469",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/129"
+    }
+  },
+
+  {
+    "id": "mystery-town-playableworld",
+    "title": "Mystery Town",
+    "description": "A compact 3D environmental puzzle game about understanding miniature worlds and manipulating objects in causal sequences.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator reports GPT-6 Astra as primary AI development agent for mechanics, Three.js scenes, Blender assets, visual review, regression testing and iterative levels, with human direction.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/80",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/80",
+      "kind": "reference",
+      "note": "A 3D glass conservatory with a hand pump, branching water channels, potted plants and a white lantern flower; on-screen puzzle instructions and object-list controls. Creator submission identifies the image as the Lantern Conservatory in the September 2026 public build. Posting date is 2026-09-13, exact original capture date not stated. Author states source code is private, not released. Hosted reference https://playableworld.itch.io/mystery-town was not independently opened. No independent gameplay or audio."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/80",
+      "scope": "project-reference",
+      "note": "Creator project reference; author says code is private. Creator screenshot rights remain with respective rights holders. No broader reuse permission or independent playable/download validation."
+    },
+    "evidence": {
+      "label": "Creator submission and AI disclosure",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/80",
+      "note": "Creator reports GPT-6 Astra as primary AI development agent for mechanics, Three.js scenes, Blender assets, visual review, regression testing and iterative levels, with human direction."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "mystery-town-playableworld",
+      "sourceDate": "2026-09-13",
+      "importedAt": "2027-01-02",
+      "sha256": "7c7455e4c50967e148f174859d3373c36c7b26e9307c3b5182be387a868d7f09",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/80"
+    }
+  },
+
+  {
+    "id": "sunjing-puzzles-martindelophy",
+    "title": "Sunjing Puzzles",
+    "description": "A 3D wooden puzzle workshop with a six-piece interlocking lock and two sliding-block layouts, featuring legal extraction, hints and undo.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator project records iterative Codex collaboration on Three.js procedural wood visuals, puzzle rules, solver, controls and tests; exact model identity is explicitly unconfirmed.",
+    "steps": [
+      "Read the creator's development record and original gameplay frame.",
+      "Inspect the creator-described lock and sliding-block rules; no independent play was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator development record",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/blob/main/works/sunjing-puzzles/CREATION.md",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/blob/main/works/sunjing-puzzles/README.md",
+      "kind": "reference",
+      "note": "Creator project validation identifies this as an actual in-browser capture from the submitted version on 2026-09-07. The creator's public Vercel deployment is referenced but not independently opened. Project-specific source license is not asserted; no independent runtime or third-party reuse claim."
+    },
+    "source": {
+      "label": "Creator project source and setup",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/blob/main/works/sunjing-puzzles/README.md",
+      "scope": "project-reference",
+      "note": "Project-specific source is published in the collection's works/sunjing-puzzles directory; separate game-source license not asserted. No execution or broader asset reuse implied."
+    },
+    "evidence": {
+      "label": "Creator-authored creation record",
+      "url": "https://github.com/MartinDelophy/awesome-gpt-6-astra/blob/main/works/sunjing-puzzles/CREATION.md",
+      "note": "Creator project records iterative Codex collaboration on Three.js procedural wood visuals, puzzle rules, solver, controls and tests; exact model identity is explicitly unconfirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "sunjing-puzzles-martindelophy",
+      "sourceDate": "2026-09-07",
+      "importedAt": "2027-01-02",
+      "sha256": "58386fce3b407028aedcd651a16b8aaf885440b92933c654a0856bbd9ff10734",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://github.com/MartinDelophy/awesome-gpt-6-astra/blob/main/works/sunjing-puzzles/README.md"
+    }
+  },
+
 ]

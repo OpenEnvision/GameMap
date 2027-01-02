@@ -706,6 +706,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | AssetForge (InFaNsO) | InFaNsO | creator | [Primary source](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) | No published project mark | Maintainer name only |
 | DCC Buddy for Blender | Long Hao | creator | [Primary source](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/LICENSE) | No published project mark | Maintainer name only |
 | Blender MCP Studio | Blender-MCP-Studio contributors | creator | [Primary source](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE) | No published project mark | Maintainer name only |
+| 3D Lab Skills | LumosLab-Innovation | creator | [Primary source](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1097,6 +1098,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Swallowtail | Regi Ellis | creator | [Primary source](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/LICENSE) | No published project mark | Maintainer name only |
 | Godot .NET MCP | LuoxuanLove | creator | [Primary source](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/LICENSE) | No published project mark | Maintainer name only |
 | GDLI (Godot Agent CLI) | Tibor | creator | [Primary source](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE) | No published project mark | Maintainer name only |
+| Godot AI | Godot AI contributors | creator | [Primary source](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/LICENSE) | No published project mark | Maintainer name only |
+| Open Godot MCP | Open Godot MCP Contributors | creator | [Primary source](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/LICENSE) | No published project mark | Maintainer name only |
+| godot-assistant | godot-assistant contributors | creator | [Primary source](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/LICENSE) | No published project mark | Maintainer name only |
+| Funplay MCP for Godot | FunplayAI | creator | [Primary source](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE) | No published project mark | Maintainer name only |
+| AI Game Jam Starter | AI Game Jam Starter contributors | creator | [Primary source](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -3988,6 +3994,10 @@ Public pinned maintainer attribution and MIT repository license; no logo, media,
 
 Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.
 
+### 3D Lab Skills
+
+Pinned GPL-3.0-only source and maintainer attribution; no logo or media. No installation, independent runtime or security verification.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5551,6 +5561,26 @@ Public pinned maintainer attribution and MIT repository license; no logo, media,
 ### GDLI (Godot Agent CLI)
 
 Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.
+
+### Godot AI
+
+Pinned MIT source attribution; maintainer name only, no logo or media. No installation, independent runtime or security verification.
+
+### Open Godot MCP
+
+Pinned MIT source attribution; maintainer name only, no logo or media. No installation, independent runtime or security verification.
+
+### godot-assistant
+
+Pinned MIT source attribution; maintainer name only, no logo or media. No installation, independent runtime or security verification.
+
+### Funplay MCP for Godot
+
+Pinned MIT source attribution; maintainer name only, no logo or media. No installation, independent runtime or security verification.
+
+### AI Game Jam Starter
+
+Pinned MIT source and maintainer attribution; no logo or media. No installation, independent runtime or security verification.
 
 ### SWE-Game
 

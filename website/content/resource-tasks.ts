@@ -354,6 +354,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "galatea-unified-source",
           "pennybuff-meshbrief",
           "dcc-mcp-blender-longhao",
+          "threejs-3d-lab-skills-lumoslab",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -692,6 +693,11 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "swallowtail-regiellis",
           "godot-dotnet-mcp-luoxuanlove",
           "gdli-tibormester",
+          "godot-ai-hi-godot",
+          "open-godot-mcp-onestep",
+          "godot-assistant-jmsansan",
+          "funplay-mcp-godot",
+          "ai-game-jam-starter-mkrn",
         ],
       },
       {
