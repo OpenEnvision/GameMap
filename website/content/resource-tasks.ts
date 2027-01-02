@@ -62,6 +62,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "ponko-engine",
           "collider-go-engine",
           "kaiju-engine",
+          "fitzel-mpue",
         ],
       },
       {
@@ -443,6 +444,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "mesh-wizard-millzach",
           "claude-blender-integration-rotembab",
           "human-lab-ndr3svt",
+          "mixamo-llm-mocap-squall01337",
+          "autotpose-4onstudios",
+          "blendcap-arcomade",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",

@@ -120,6 +120,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Ponko | Leon Mamić | creator | [Primary source](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/NOTICE) | No published project mark | Maintainer name only |
 | Collider | Lucas Almeida | creator | [Primary source](https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/LICENSE) | No published project mark | Maintainer name only |
 | Kaiju Engine | Brent Farris and Kaiju Engine authors | creator | [Primary source](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/LICENSE) | No published project mark | Maintainer name only |
+| Fitzel | mpue | creator | [Primary source](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -867,6 +868,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Mojulo | zombico | creator | [Primary source](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md) | No published project mark | Maintainer name only |
 | ToonLab | Hyperbond Studio PTE. LTD. | creator | [Primary source](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) | No published project mark | Maintainer name only |
 | Human Lab | ndr3svt / Andres Villa Torres (concept) | creator | [Primary source](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md) | No published project mark | Maintainer name only |
+| Mixamo LLM Mocap | squall01337 / mixamo-llm-mocap contributors | creator | [Primary source](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/LICENSE) | No published project mark | Maintainer name only |
+| AutoTPose | 4ON Studios | creator | [Primary source](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/LICENSE) | No published project mark | Maintainer name only |
+| BlendCap | Arcomade | creator | [Primary source](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/LICENSE) | No published project mark | Maintainer name only |
 | Tripo Model Generation API | Tripo AI / VAST | brand | [Primary source](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | [Original image](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
 | GameAtlas | AllSpark Team / GameAtlas | brand | [Primary source](https://github.com/AllSpark-Research/GameAtlas) | [Original image](https://allspark-research.github.io/GameAtlas/favicon.svg) | <code>logos/gameatlas-research-962ee7e4aec0.svg</code> |
 | Sprint3D | Alaya Lab | brand | [Primary source](https://github.com/AlayaLab/sprint3d) | [Original image](https://alayalab.ai/assets/brand/alaya-lab-icon-dark.svg) | <code>logos/alaya-lab-5a8322ca3e48.svg</code> |
@@ -1708,6 +1712,10 @@ Pinned MIT license identifies Lucas Almeida as copyright holder; maintainer name
 ### Kaiju Engine
 
 Pinned LICENSE lists Brent Farris and Kaiju Engine authors; name-only attribution. License is labeled MIT with added introductory text. No logo, media, installations or independent verification of third-party terms.
+
+### Fitzel
+
+Name-only maintainer credit; Unlicense root software license reviewed. No logo, media or execution.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -4696,6 +4704,18 @@ Name-only maintainer credit; pinned repository license notice retained. No logo,
 ### Human Lab
 
 Name-only maintainer and concept credit; exact pinned root license and separate third-party rights caveats retained. No logo, media or third-party reuse rights.
+
+### Mixamo LLM Mocap
+
+Name-only maintainer credit; MIT root software license and explicit separate third-party asset/model restrictions. No logo or media or execution.
+
+### AutoTPose
+
+Name-only maintainer credit; MIT root software license reviewed. No logo, media or execution.
+
+### BlendCap
+
+Name-only maintainer credit; GPL-3.0-or-later root software license reviewed. No logo, media or execution.
 
 ### Tripo Model Generation API
 

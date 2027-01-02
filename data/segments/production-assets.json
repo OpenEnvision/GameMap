@@ -1442,5 +1442,137 @@
     ],
     "year": 2026,
     "verified": "2027-01-02"
+  },
+  {
+    "id": "mixamo-llm-mocap-squall01337",
+    "name": "Mixamo LLM Mocap",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A scriptable motion capture and retargeting pipeline for applying estimated motion from a locked-camera video to Mixamo-compatible Blender rigs.",
+    "detail": "Pinned source includes a headless Blender path to export rest-bone matrices and bulk-key quaternion curves with root translation from an NPZ motion file. Missing bones are skipped with a warning, and non-root translations are zeroed. Documentation distinguishes the newer SMPL-X rotation workflow from the older landmark/MCP path. MIT covers repository software, not Adobe Mixamo characters, separately licensed GVHMR checkpoints, or the registration-gated SMPL-X model; verify terms and rig compatibility separately. No dependencies, media, models, native execution or runtime quality independently tested.",
+    "tags": [
+      "Blender",
+      "Animation retargeting",
+      "Motion capture",
+      "Mixamo",
+      "Agent workflow"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/squall01337/mixamo-llm-mocap",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/squall01337/mixamo-llm-mocap/tree/da5e7cc48557f0272832429a8df3fbf2b3c1273d"
+      },
+      {
+        "label": "Pinned documentation",
+        "url": "https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/docs/PIPELINE.md"
+      },
+      {
+        "label": "Pinned headless motion script",
+        "url": "https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/pipeline/bl_motion.py"
+      },
+      {
+        "label": "Pinned MIT and third-party notes",
+        "url": "https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/LICENSE"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "autotpose-4onstudios",
+    "name": "AutoTPose",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A Blender humanoid T-pose normalization utility with bone-name and hierarchy heuristics and a documented headless reporting workflow for animation preparation.",
+    "detail": "Pinned MIT repository code detects armatures, scores upper-arm names or geometry, and attempts to align arm and forearm chains relative to the shoulder axis. The script defaults to pose-only; baking a new rest pose is destructive and can alter existing animations. The standalone script does not rig an unrigged mesh, and palm roll is not guaranteed to match an engine-specific bind pose. README separately describes a project-local auto-rig backend, not independently verified. No model assets, external dependencies, execution or compatibility tests performed.",
+    "tags": [
+      "Blender",
+      "Character rigging",
+      "T-pose normalization",
+      "Animation retargeting",
+      "Pipeline automation"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/4onstudios/AutoTPose",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/4onstudios/AutoTPose/tree/572adcf4182ee1fe7927369e8be4e895d7ef362d"
+      },
+      {
+        "label": "Pinned documentation",
+        "url": "https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/README.md"
+      },
+      {
+        "label": "Pinned pose normalization script",
+        "url": "https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/auto_t_pose.py"
+      },
+      {
+        "label": "Pinned MIT license",
+        "url": "https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/LICENSE"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "blendcap-arcomade",
+    "name": "BlendCap",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A Blender video-to-animation performance capture add-on with public GPL source and a separately sold supported build.",
+    "detail": "Pinned capture code loads SAM 3D Body, person detection and field-of-view estimation, tracks people and interpolates sampled poses. The README describes BVH retargeting, face and hand capture, cleanup and multi-camera support. The public source build is unsupported; the paid build adds installer and model access. Author documents Blender 4.2+, Windows/Linux, roughly 32 GB storage and separate model/dependency licenses including AGPL YOLO11 and Meta model terms. macOS is not supported at the reviewed revision. No installation, media, weights or runtime tests; capture quality and compatibility remain author-reported.",
+    "tags": [
+      "Blender",
+      "Markerless motion capture",
+      "Animation retargeting",
+      "Video-to-motion",
+      "Production pipeline"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Arcomade/BlendCap",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Arcomade/BlendCap/tree/c25526f8e03aa515ffdfe40754557e8104938775"
+      },
+      {
+        "label": "Pinned documentation",
+        "url": "https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/README.md"
+      },
+      {
+        "label": "Pinned body capture script",
+        "url": "https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/save_mhr_data.py"
+      },
+      {
+        "label": "Pinned GPL-3.0-or-later license",
+        "url": "https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/LICENSE"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
   }
 ]

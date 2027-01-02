@@ -8649,4 +8649,17 @@ export const open3dRound5Media: Record<string, LearningMedia> = {
     width: 1280,
     height: 720,
   },
+  "open3d-under-the-cover-of-night": {
+    src: "media/learning/open3d-under-the-cover-of-night.webp",
+    alt: "A flashlight illuminates a dark low-poly forest path, with an E interaction prompt and battery indicator.",
+    caption:
+      "Creator-published gameplay screenshot. A flashlight illuminates a dark low-poly forest path, with an E interaction prompt and battery indicator. Image rights remain with the original creator.",
+    sourceUrl: "https://pashudzu.itch.io/under-the-cover-of-night",
+    origin: "creator-screenshot",
+    reviewedAt: "2027-01-02",
+    originalImageUrl:
+      "https://img.itch.zone/aW1hZ2UvMzQ4NTU0NC8yMDc5MzU3NS5wbmc=/original/KSBYKz.png",
+    width: 1280,
+    height: 720,
+  },
 };
