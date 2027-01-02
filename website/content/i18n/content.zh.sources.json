@@ -26839,5 +26839,146 @@
     "description": "fd9917053cd09d2a29065b4f88f3ae3c49efbce3c829bbbe36214eb8d9b03fd9",
     "aiUse": "80f5151b477659c12e064cfb065e4866172349a700d667aca18b1f040b25a668",
     "steps": "ba0e3b07005fc552bce99dd8cc6a5953ed0df50b981d34de4b97721691d0837e"
+  },
+  "paper:paper-arxiv-2611-40922": {
+    "description": "07a008b2007114cc0521e540a0ff215875b56cbca93a0fb68f0f4b27ea629f42",
+    "topics": "67385593bf440afb7692ff38389ea4d0d99cf6796c548c6b27aa529802f72113",
+    "classification": "5b8f39b197a282d7fe38e03a823a3a8157b5de7ba2fbe5929c1ea0e3940e1ebb"
+  },
+  "resource:claude-code-gamedev-pipeline-maimuzamilhu": {
+    "summary": "3b25085ee2a1d34f8c070bd4021b9619e9d3735c54cd2fad3e3fe32f9d157e94",
+    "detail": "b7320d60daacc0ba270defcc5eb1eeeb72b8a39f01ebae717a4fa5766be61bc4"
+  },
+  "resource:space3d-engine": {
+    "summary": "27f7b700b38a2d058ca5057d69d7b2225217d16f6e0df4aa245ab358191dbc47",
+    "detail": "463baf4b07f180f025f8dafdcff4648b1b8effc15ccdf39fdc6461702d9811eb"
+  },
+  "resource:ponko-engine": {
+    "summary": "925136e42fea96093f3a83fa4906f8366f7ac4f03fd7382622309cf59241a585",
+    "detail": "b2ea408911e683ea9d9ae14fa617efc569c768a827e0c14db226ca6a27c8a4d1"
+  },
+  "resource:collider-go-engine": {
+    "summary": "a50c9cacc772167732ec94ff816e16f7bed59115fc1a586dbf9abfe8e9b6ecdd",
+    "detail": "b893bc8db81a318de088295a4d0090378af6e554d9182a9840a241e51f8afad1"
+  },
+  "resource:kaiju-engine": {
+    "summary": "8610883feed380fca36d02eb9051280c7a27b019488d9c9bfcd135eb6a46ec1b",
+    "detail": "046041560be11938f94f09460096125599cdac6e9fed2668225def70fef92b0b"
+  },
+  "resource:wasd-engine-harness": {
+    "summary": "8bea370b454b9d05921bdce0847d677ead0e443d6b7099c5d9c01242e8a39ed9",
+    "detail": "2bf86ad39c31a7a81bf56f0e07420a0e0095967cb3ee81d759fdeb3648de7749"
+  },
+  "resource:ref2game-godot": {
+    "summary": "016a80c6ae9febe6841ffbc6a76e1700ca9bd58057a348c7035a8d0780be92fe",
+    "detail": "360229f1e1ec8b8ffe3eb6d8c7a2f049413b695f4bf1c99555e751e7b23ccc17"
+  },
+  "resource:vollkorn-godot-mcp": {
+    "summary": "eb9df5eb7f5f6f82751468431390763163b9518425cb90b679cad51ab7593dce",
+    "detail": "7a4e8dcd79ffbd8f5bb1a58885856fa4de46da68ca85aade3d20e724c307ac3f"
+  },
+  "resource:xthenyo-game-mcp": {
+    "summary": "82655f011b3393a5f20f7e9d5ea21d066d9716ee5aab22f962283938d3b598ab",
+    "detail": "f6b07e943c2d97875a1a5cee452d077bedef9260cbd4046b68170c69f16fb346"
+  },
+  "example:road-rogue-leebwj": {
+    "description": "afca50723aecebf3201935e6c16575dab57f24193d258255d940d1329f89a4c1",
+    "aiUse": "49e9c16c7e5af0a4732e863a505f653e98603490f0395fd3e792317956a57b08",
+    "steps": "894a0771d640441967fe998aaf33a116ebbaaa6ed887c460e4d26e51953e4615"
+  },
+  "example:bloomguard-mia-games": {
+    "description": "51e285c8566fc8de9ee7b804482122816130cb69a2aac402c81986506d7d4a61",
+    "aiUse": "4e5a9c79b3a7c7b295744140ba52cf4c5dfe84ea41f054ea5d976c4fb76b221a",
+    "steps": "7cfafa34ff51c68d36ce1a0f5ae48e4740594fd0f0378fa9ced4056a80bc2c80"
+  },
+  "example:neon-borough-sigamegen-studio": {
+    "description": "7a89c33d0828aa4c707d98029c76f3529227512b1906f39a276ee86868d94aab",
+    "aiUse": "2c87b87336857c11e9aa10f59050ddb0d8ffd360065bb6b313ce05c0e6600c7a",
+    "steps": "7cfafa34ff51c68d36ce1a0f5ae48e4740594fd0f0378fa9ced4056a80bc2c80"
+  },
+  "example:bomb-arena-mia-games": {
+    "description": "f3f14c043c6ed62eccdec3ef606bd01728c744db6806cb42397fe152a438ccff",
+    "aiUse": "5693443b22184c52eeb3249858c9e6549b53bb015e4a36d9c590d2639b7c1d47",
+    "steps": "7cfafa34ff51c68d36ce1a0f5ae48e4740594fd0f0378fa9ced4056a80bc2c80"
+  },
+  "example:thorntide-mia-games": {
+    "description": "46f2373227afed7f789205f3cccff16b5bb0a573a290177f0d2dccb9b95c68a0",
+    "aiUse": "5a521692f93686023ed6691c47a01c3a42d156283d224f2d840f05a5f5aa5ef2",
+    "steps": "7cfafa34ff51c68d36ce1a0f5ae48e4740594fd0f0378fa9ced4056a80bc2c80"
+  },
+  "example:palm-kart-sigamegen-studio": {
+    "description": "fb9c1cdcdf81159c67ea9623bacf715383af8900444ff4368402939abd331752",
+    "aiUse": "7e91ba66daf635c214b96280046bdce141a04bdfb6ff55e023d7025fd46c0789",
+    "steps": "7cfafa34ff51c68d36ce1a0f5ae48e4740594fd0f0378fa9ced4056a80bc2c80"
+  },
+  "example:coastal-cruise-sigamegen-studio": {
+    "description": "6df41981141acd2775696c70d58fc846869d19944d2bdf2c6c22150fcc9ee6e5",
+    "aiUse": "7e91ba66daf635c214b96280046bdce141a04bdfb6ff55e023d7025fd46c0789",
+    "steps": "7cfafa34ff51c68d36ce1a0f5ae48e4740594fd0f0378fa9ced4056a80bc2c80"
+  },
+  "example:moonlit-courier-sigamegen-studio": {
+    "description": "161d1321b4ef5501c3352f1613847874d8aa7a6121bd66448fa09197a86f85b9",
+    "aiUse": "7e91ba66daf635c214b96280046bdce141a04bdfb6ff55e023d7025fd46c0789",
+    "steps": "7cfafa34ff51c68d36ce1a0f5ae48e4740594fd0f0378fa9ced4056a80bc2c80"
+  },
+  "example:tide-table-alongtrack-games": {
+    "description": "796153dcad1c085692138842eb6dcfa54e9becad14e60fa2fb87c9fb031bdb0a",
+    "aiUse": "246f712149408b292ab2cafe6e70d5175efc7d9a742a225d0a436df93ecdb465",
+    "steps": "e61d1533fb1a7a737908942893dae2958e49c49a7365279137d58092784d42b2"
+  },
+  "example:resortful-brly-llc": {
+    "description": "66d69a5065aee24b963d75c1f9cc8702e5469e28b298d76d41b473fc142fb4cb",
+    "aiUse": "658fda22abefae08699647bea4ca0b1c2bf3a2db8d5a842c33d8ecc9364d0bb9",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:crystalcanvas-coznssoft": {
+    "description": "6f8dbbccf61e8f2cf4ba3c9dba60a8a2e42a7ee477df1904b5cfc76c0c983ed7",
+    "aiUse": "fcba8f8c0e589a33515d7f897308e9b67583240ab8ab0a341a23efc11dd879f0",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:until-we-fly-firearlydev": {
+    "description": "2b4dc40f341d7787326bf966b497d49276ed2ee4a7c3ecc3f7957405495071ba",
+    "aiUse": "305e8bce2a623d11ec300102f0a2cd986138852716672b7dbb6a84b64505bd3a",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:splorbit-demo-masala-games": {
+    "description": "369fa35a0967bacadbb598092a2fc1cbd2119e528b02e2d0f2f8d26e7148d652",
+    "aiUse": "a7fd55f33dc0ecbb55b7527193c141015615af31a293759fd0f101e8b222f55f",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:crazy-chess-sau4city-games": {
+    "description": "9a9988c841ebd6f8f035e896d442b7038536716877d394e46180579e6e44406d",
+    "aiUse": "40d5c5ea2ad8f845fd35a7fd1edeff9b504c59740184fab04d099a1fd5574a7e",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:eclipse-works-demo-stoneforge-labs": {
+    "description": "7df5da0f969f5b9541044ce125634f9e5c55da147a04f186d80043330a661984",
+    "aiUse": "bd9c29018f87af6a4c00ae317d197e572ed6037035298a960fbe5f49bc28ae7a",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:magnet-salvage-demo-rspepe": {
+    "description": "e7837bb7bcde8a53364dfd0844f4312fd548c8aa4ca5bfa3c946aa726a32cb19",
+    "aiUse": "7ebcdc359ef41d73079aaad31bc42ed85e32c1ac37048fb51d8d488f3a4d8b1b",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:saltwind-idle-island-tycoon-sobhi-arood": {
+    "description": "1ccf3a05b3d4fc8113d990972f59f6c22775ef703ae6d60cc16d3bdca2ad19b3",
+    "aiUse": "f15d5e988489f077a79215ade61f48541774e4c5ae867328a3f1049e65107351",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:geargrave-rigrunners-e-ntegration": {
+    "description": "466ad8d537e449af057e8fb691840358752ca09c87d78cc18c48340ed4ebf07b",
+    "aiUse": "8b4d936f8fb91b6097319ce7293e52d053987a4d0a465193bbe10b4db15a8039",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:gods-to-dust-tamer-designs": {
+    "description": "c00bb1ec2f3fcadaedc177c191c6597d6d471212cf3b80b9c05c22da72add2a5",
+    "aiUse": "df41216d94d4df14d6f1ac55eea46ae5d96d3ee4bb169cc86d1a99ab58e237a3",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:the-ninth-lantern-loveveryb": {
+    "description": "010588a5c4e1c0bd9dbf108722b3457f0d8973d0dcfad14fa43f5a9bc04100cb",
+    "aiUse": "be272bb6b1fb37e2611fc8d41872227909621b1f250eac8ee5eeb4c4ee676e84",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
   }
 }

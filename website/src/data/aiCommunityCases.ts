@@ -77227,4 +77227,924 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "road-rogue-leebwj",
+    "title": "Road Rogue",
+    "description": "A small 3D arcade driving prototype set in a procedurally assembled low-poly city, with a survival score and fictional pursuit vehicles.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Brian Wonjun Lee credits Codex with scaffolding and debugging game systems, Meshy with generating vehicle and environment models, and human direction and iteration for the game design.",
+    "steps": [
+      "Review the creator's project write-up and original gameplay image.",
+      "Read the repository overview for the game systems; no independent play or execution was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator's development write-up",
+      "url": "https://leebwj.github.io/work/road-rogue.html",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View source project",
+      "url": "https://github.com/leebwj/RodeRogue",
+      "kind": "source",
+      "note": "Creator portfolio identifies the image as a gameplay screenshot from the November 2025 design course project; exact screenshot date not given. No visible score HUD in this frame. Author repository and portfolio link the same hosted game; it was not independently opened, and code and asset license terms remain unverified. Intake source date records the date of source review, not the original publication or capture date."
+    },
+    "source": {
+      "label": "Creator repository",
+      "url": "https://github.com/leebwj/RodeRogue",
+      "scope": "unverified-project",
+      "note": "Public author repository listing and README reviewed; exact source version, implementation and code or asset licenses not verified. No runtime claim."
+    },
+    "evidence": {
+      "label": "Creator portfolio disclosure",
+      "url": "https://leebwj.github.io/work/road-rogue.html",
+      "note": "Brian Wonjun Lee credits Codex with scaffolding and debugging game systems, Meshy with generating vehicle and environment models, and human direction and iteration for the game design."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "road-rogue-leebwj",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "87871bf5e1321ea1e7f7b65a0fe2b460f98788e12e40208bccfaa7dff9a6e830",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://leebwj.github.io/0020/Final/index.html"
+    }
+  },
+
+  {
+    "id": "bloomguard-mia-games",
+    "title": "Bloomguard",
+    "description": "A colorful 3D survival roguelite with an eight-minute run, leaping and stomp chains, blessings and a final boss.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator page identifies Claude as the Godot development model; an indexed earlier creator write-up attributes four iterations to Claude Opus 5.5 through Claude Code, with human playtest feedback.",
+    "steps": [
+      "Read the creator project disclosure and inspect the original gameplay screenshot.",
+      "Observe the creator-described ordinary game state; no independent runtime was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator project disclosure",
+      "url": "https://miaainow.com/en/games/bloomguard/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://miaainow.com/en/games/bloomguard/",
+      "kind": "reference",
+      "note": "Creator labels this as gameplay from version 1.0; exact capture date not given. Current creator page title credits Claude and Godot; earlier indexed creator text describes four iterations. The hosted game is linked but not independently opened. Source release and game asset licenses not established. Intake date is source review, not original publication or capture."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://miaainow.com/en/games/bloomguard/",
+      "scope": "project-reference",
+      "note": "Creator project page only; no independent verification of downloadable source or reuse permissions."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://miaainow.com/en/games/bloomguard/",
+      "note": "The creator page identifies Claude as the Godot development model; an indexed earlier creator write-up attributes four iterations to Claude Opus 5.5 through Claude Code, with human playtest feedback."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "bloomguard-mia-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "8b486e3801bab90b8c26275203297b3c898f18baf7b4df60fd593f20eed662b9",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://miaainow.com/en/games/bloomguard/"
+    }
+  },
+
+  {
+    "id": "neon-borough-sigamegen-studio",
+    "title": "Neon Borough",
+    "description": "A stylized third-person 3D team arcade game with computer-controlled characters, case delivery and rescue objectives across two compact districts.",
+    "engine": "Web game (engine not specified)",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The studio creator page explicitly reports that Codex authored the game and Blender produced the raccoon, robot and environment meshes.",
+    "steps": [
+      "Read the creator project disclosure and inspect the original gameplay screenshot.",
+      "Observe the creator-described ordinary game state; no independent runtime was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator project disclosure",
+      "url": "https://sigamegen.com/games/neon-borough",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://sigamegen.com/games/neon-borough",
+      "kind": "reference",
+      "note": "Studio-published ordinary practice gameplay image, not a title screen or an independent playtest. Page advertises separate standalone and source archives, but none were downloaded or run; exact code and asset licenses not independently established. No account, challenge or creation credits accessed. Exact capture date unknown; intake date is source review."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://sigamegen.com/games/neon-borough",
+      "scope": "project-reference",
+      "note": "Creator project page only; no independent verification of downloadable source or reuse permissions."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://sigamegen.com/games/neon-borough",
+      "note": "The studio creator page explicitly reports that Codex authored the game and Blender produced the raccoon, robot and environment meshes."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "neon-borough-sigamegen-studio",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "bc5042dfdf7f67c3b3019c2257c072d709f30a468571bf4778bc3689ebbd9f56",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://sigamegen.com/games/neon-borough"
+    }
+  },
+
+  {
+    "id": "bomb-arena-mia-games",
+    "title": "Bomb Arena",
+    "description": "A grid-based arcade elimination game presented in a rendered 3D arena, featuring several AI-coded opponents and optional spectator mode.",
+    "engine": "Web game (engine not specified)",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Mia reports using Claude Code to build the arena and Claude Fable 5.2 to produce five distinct game-playing bots under varied reasoning settings. Current game page confirms the bot attribution; earlier indexed creator write-up documents the arena workflow.",
+    "steps": [
+      "Read the creator project disclosure and inspect the original gameplay screenshot.",
+      "Observe the creator-described ordinary game state; no independent runtime was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator project disclosure",
+      "url": "https://miaainow.com/en/games/bomber-arena/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://miaainow.com/en/games/bomber-arena/",
+      "kind": "reference",
+      "note": "The creator labels this as gameplay against four bots. The 3D presentation uses grid-based game rules; no real-world devices, tactics or independent test claim. Exact screenshot capture date unknown; the creator links a browser version, not independently opened. Source and asset licenses not established. Intake source date records the review date, not the original capture."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://miaainow.com/en/games/bomber-arena/",
+      "scope": "project-reference",
+      "note": "Creator project page only; no independent verification of downloadable source or reuse permissions."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://miaainow.com/en/games/bomber-arena/",
+      "note": "Creator Mia reports using Claude Code to build the arena and Claude Fable 5.2 to produce five distinct game-playing bots under varied reasoning settings. Current game page confirms the bot attribution; earlier indexed creator write-up documents the arena workflow."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "bomb-arena-mia-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "143f0481b0e8049f6f875619847bc1b5d4cd0d71519554b7e31030603433ca90",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://miaainow.com/en/games/bomber-arena/"
+    }
+  },
+
+  {
+    "id": "thorntide-mia-games",
+    "title": "Thorntide",
+    "description": "A 2D hybrid tower-defense and arcade flight game that combines two existing web games through an integration bridge.",
+    "engine": "Web game (engine not specified)",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Mia's development article credits Claude Code with Opus 5.5 for the bridge linking two previously AI-made web games; subsequent human playtest feedback guided refinement and memory optimization.",
+    "steps": [
+      "Read the creator project disclosure and inspect the original gameplay screenshot.",
+      "Observe the creator-described ordinary game state; no independent runtime was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator project disclosure",
+      "url": "https://miaainow.com/en/ai-game-mashup/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://miaainow.com/en/games/thorntide/",
+      "kind": "reference",
+      "note": "The creator's gallery labels this as wave seven of the merged game, and the separate development article describes keeping both source games unchanged while writing an integration bridge. No independent execution, proof of byte identity, packages or license verified. Exact capture date unknown; hosted game reference was not opened. Intake source date records the review date, not the original capture."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://miaainow.com/en/games/thorntide/",
+      "scope": "project-reference",
+      "note": "Creator project page only; no independent verification of downloadable source or reuse permissions."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://miaainow.com/en/ai-game-mashup/",
+      "note": "Creator Mia's development article credits Claude Code with Opus 5.5 for the bridge linking two previously AI-made web games; subsequent human playtest feedback guided refinement and memory optimization."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "thorntide-mia-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "dc9df9b295e1d273ae579be0718f948477f7f4ef8fbc3947e0a3c0ac9fcc0303",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://miaainow.com/en/games/thorntide/"
+    }
+  },
+
+  {
+    "id": "palm-kart-sigamegen-studio",
+    "title": "Palm Kart",
+    "description": "A stylized 3D tropical kart championship featuring three circuits, computer racers, distinct handling styles and time trials.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "SiGameGen Studio explicitly credits local Claude Code with Opus 5.5, Three.js and procedural art and sound. Author reports browser testing; not independently reproduced.",
+    "steps": [
+      "Read the creator project disclosure and inspect the original gameplay screenshot.",
+      "Observe the creator-described ordinary game state; no independent runtime was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator project disclosure",
+      "url": "https://sigamegen.com/games/palm-kart",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://sigamegen.com/games/palm-kart",
+      "kind": "reference",
+      "note": "The creator page identifies this image's matching smaller derivative as an actual gameplay screenshot. Four karts and boost trails are visible; no race HUD is visible, and this is not a verified runtime. Exact capture date unknown. Game and asset licenses not established; MIT engine license is not a game-license grant. Intake source date is the source review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://sigamegen.com/games/palm-kart",
+      "scope": "project-reference",
+      "note": "Creator project page only; no independent verification of downloadable source or reuse permissions."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://sigamegen.com/games/palm-kart",
+      "note": "SiGameGen Studio explicitly credits local Claude Code with Opus 5.5, Three.js and procedural art and sound. Author reports browser testing; not independently reproduced."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "palm-kart-sigamegen-studio",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "c1003a08e09b7be3c69ff9c83fa49e3aa0ce15829572a1438fe0ddcf573d2f52",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://sigamegen.com/games/palm-kart"
+    }
+  },
+
+  {
+    "id": "coastal-cruise-sigamegen-studio",
+    "title": "Coastal Cruise",
+    "description": "A 3D seaside scooter delivery campaign with three routes, parcel quotas, timed checkpoints, mailbox deliveries and upgrades.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "SiGameGen Studio explicitly credits local Claude Code with Opus 5.5, Three.js and procedural art and sound. Author reports browser testing; not independently reproduced.",
+    "steps": [
+      "Read the creator project disclosure and inspect the original gameplay screenshot.",
+      "Observe the creator-described ordinary game state; no independent runtime was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator project disclosure",
+      "url": "https://sigamegen.com/games/coastal-cruise",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://sigamegen.com/games/coastal-cruise",
+      "kind": "reference",
+      "note": "The creator page identifies this image’s matching smaller derivative as an actual gameplay screenshot; no gameplay HUD is visible. Exact capture date unknown. Linked game not independently opened and game asset/license terms not established; MIT engine license is not a game-license grant. Intake date is source review, not capture or release."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://sigamegen.com/games/coastal-cruise",
+      "scope": "project-reference",
+      "note": "Creator project page only; no independent verification of downloadable source or reuse permissions."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://sigamegen.com/games/coastal-cruise",
+      "note": "SiGameGen Studio explicitly credits local Claude Code with Opus 5.5, Three.js and procedural art and sound. Author reports browser testing; not independently reproduced."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "coastal-cruise-sigamegen-studio",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "5e815ba67f45965fd2080ed2c9a32f1032f0f4d44d5f69c49ed655635b793c4e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://sigamegen.com/games/coastal-cruise"
+    }
+  },
+
+  {
+    "id": "moonlit-courier-sigamegen-studio",
+    "title": "Moonlit Courier",
+    "description": "A cozy 3D rooftop runner in which a cat collects letters and delivers them to a mailbox across three connected scenes.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "SiGameGen Studio explicitly credits local Claude Code with Opus 5.5, Three.js and procedural art and sound. Author reports browser testing; not independently reproduced.",
+    "steps": [
+      "Read the creator project disclosure and inspect the original gameplay screenshot.",
+      "Observe the creator-described ordinary game state; no independent runtime was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator project disclosure",
+      "url": "https://sigamegen.com/games/moonlit-courier",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://sigamegen.com/games/moonlit-courier",
+      "kind": "reference",
+      "note": "The creator page identifies this image’s matching smaller derivative as an actual gameplay screenshot; no gameplay HUD is visible. Exact capture date unknown. Linked game not independently opened and game asset/license terms not established; MIT engine license is not a game-license grant. Intake date is source review, not capture or release."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://sigamegen.com/games/moonlit-courier",
+      "scope": "project-reference",
+      "note": "Creator project page only; no independent verification of downloadable source or reuse permissions."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://sigamegen.com/games/moonlit-courier",
+      "note": "SiGameGen Studio explicitly credits local Claude Code with Opus 5.5, Three.js and procedural art and sound. Author reports browser testing; not independently reproduced."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "moonlit-courier-sigamegen-studio",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "69a1acf7dadab36058ad706a98accaf54690dda884a739f915240aad919585d9",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://sigamegen.com/games/moonlit-courier"
+    }
+  },
+
+  {
+    "id": "tide-table-alongtrack-games",
+    "title": "Tide Table - A Coastal Sandbox",
+    "description": "A 3D coastal construction and simulation sandbox with deformable sand, changing tides, weather, buildings and interactive tools.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer explicitly describes using Claude Code to implement the Unity project, including Blender Python modeling scripts, under human direction. The official Steam disclosure corroborates AI-assisted code and models produced by scripts, with licensed art assets; no independent simulation accuracy or runtime verification.",
+    "steps": [
+      "Read the developer development account and official store AI disclosure.",
+      "Review a creator-published ordinary game frame with the live simulation interfaces; no independent runtime was performed."
+    ],
+    "tutorial": {
+      "label": "Read the developer development account",
+      "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yg4zit/i_built_a_coastal_sandbox_game_with_claude_code/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5634550/Tide_Table_A_Coastal_Sandbox/",
+      "kind": "reference",
+      "note": "The publisher-listed full-size Steam screenshot shows the rendered coast and active time, tide, sea and weather indicators above the in-game tool palette. Gallery #0 has no visible HUD and was not selected. The store describes a free desktop demo and planned Q1 2027 full release; the store URL is a project reference, not a verified executable or browser game. No installation, account, audio/video, runtime, source package or game-license check. Exact screenshot capture date and third-party asset permissions are not established. This is a game, not real coastal engineering advice."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5634550/Tide_Table_A_Coastal_Sandbox/",
+      "scope": "project-reference",
+      "note": "Official store publisher and developer match; public source and project reuse rights not verified."
+    },
+    "evidence": {
+      "label": "Creator store AI disclosure",
+      "url": "https://store.steampowered.com/app/5634550/Tide_Table_A_Coastal_Sandbox/",
+      "note": "The developer explicitly describes using Claude Code to implement the Unity project, including Blender Python modeling scripts, under human direction. The official Steam disclosure corroborates AI-assisted code and models produced by scripts, with licensed art assets; no independent simulation accuracy or runtime verification."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "tide-table-alongtrack-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "4b8f22aaf9d79b28636ce227c14b5e1d38b19eca55419d9654903047148c5885",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5634550/Tide_Table_A_Coastal_Sandbox/"
+    }
+  },
+
+  {
+    "id": "resortful-brly-llc",
+    "title": "Resortful",
+    "description": "A stylized 3D island management game in which guests visit a growing resort of lodging, cafés, leisure facilities and tropical paths.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official developer disclosure attributes code to Claude Code under the designer’s review, AI-assisted 3D models to Higgsfield and the economy and creative decisions to the developer. The engine is not confirmed from first-party evidence.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5485070/Resortful/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5485070/Resortful/",
+      "kind": "reference",
+      "note": "The selected author gallery frame displays a rendered island with buildings and visitors, a summer and sunny status bar, 10,036 currency, 237 guests, 4.2 rating and a restaurant visits-today panel of 40/40. The building menu and time controls demonstrate ordinary play rather than a title screen. The author’s Steam announcements report a free demo on December 2, 2026, and a planned 2027 full release. Full release and executable were not independently verified. The product has a general copyright notice, no broad media reuse grant claimed. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5485070/Resortful/",
+      "scope": "project-reference",
+      "note": "Official publisher and developer match; source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5485070/Resortful/",
+      "note": "The official developer disclosure attributes code to Claude Code under the designer’s review, AI-assisted 3D models to Higgsfield and the economy and creative decisions to the developer. The engine is not confirmed from first-party evidence."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "resortful-brly-llc",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "7c0def2dd6dfb1ed0fbce67b537b73fa0e22be1a2848e6134c9ce8d8693ab7fc",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5485070/Resortful/"
+    }
+  },
+
+  {
+    "id": "crystalcanvas-coznssoft",
+    "title": "CrystalCanvas",
+    "description": "A 3D voxel color-by-number puzzle game with layer-by-layer placement, a freely editable sandbox and puzzles made from creations.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official creator disclosure credits Claude Code for parts of voxel space management and rendering code and AI assistance for sound design. It states that voxel artwork and gameplay content are not generated by AI. The engine remains unconfirmed from first-party evidence.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4859770",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4859770",
+      "kind": "reference",
+      "note": "The publisher gallery frame shows ordinary color-by-number play: the partly assembled pumpkin, exposed numbered white blocks, placement dots and active color buttons 1, 2 and 3. Not the separate screenshot or promotional mode. The official store lists the November 11, 2026 release and describes a demo with selected stages and sandbox play, but the executable and demo availability were not independently verified. The developer explicitly welcomes screenshot posts; no broader reuse rights are implied. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4859770",
+      "scope": "project-reference",
+      "note": "Official publisher and developer match; source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4859770",
+      "note": "The official creator disclosure credits Claude Code for parts of voxel space management and rendering code and AI assistance for sound design. It states that voxel artwork and gameplay content are not generated by AI. The engine remains unconfirmed from first-party evidence."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "crystalcanvas-coznssoft",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "e7d1f4d6ae879f9f074a71b220bdae377966e2e50e38634ae4f0edb449d22668",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4859770"
+    }
+  },
+
+  {
+    "id": "until-we-fly-firearlydev",
+    "title": "Until We Fly",
+    "description": "A top-down 3D cooperative escape game with caterpillar characters, terrain challenges, shared stage progress, rescues and a map builder.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official creator Steam disclosure credits OpenAI Codex for writing, reviewing and debugging portions of the game code, under developer review. It reports no runtime generative AI; first-party engine identification is unavailable.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4980810/Until_We_Fly/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4980810/Until_We_Fly/",
+      "kind": "reference",
+      "note": "The author gallery frame shows a rendered green 3D caterpillar, ice and grassy platforms, a glowing obstacle and an active player panel. The displayed nickname is an author-published in-game label, not an identity claim. Gallery #0 is the separate map editor, not selected. The official store lists August 26, 2026 release and free-to-play game with optional cosmetic DLC. Desktop/network gameplay was not independently accessed. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4980810/Until_We_Fly/",
+      "scope": "project-reference",
+      "note": "Official publisher and developer match; source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4980810/Until_We_Fly/",
+      "note": "The official creator Steam disclosure credits OpenAI Codex for writing, reviewing and debugging portions of the game code, under developer review. It reports no runtime generative AI; first-party engine identification is unavailable."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "until-we-fly-firearlydev",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "1a4d04f2562de372500059e80d38e9f9c57db46bd62c15d5957203965c4dbab2",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4980810/Until_We_Fly/"
+    }
+  },
+
+  {
+    "id": "splorbit-demo-masala-games",
+    "title": "Splorbit Demo",
+    "description": "A colorful 2D physics-driven horde survival demo with bouncing balls, upgrades and local cooperative play, representing the first world.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The official developer disclosure states Claude Code was used to write game code and no AI image or asset generation tools were used. The engine is not confirmed from first-party evidence.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5105630",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5105630",
+      "kind": "reference",
+      "note": "The developer gallery frame depicts active in-game action with the central player surrounded by moving geometric entities, pickup gems, effect trails and an enemy status bar. No full run timer is visible; not a claim of completed play. The official store lists a free desktop demo released October 6, 2026, covering the first of five described worlds. No full game or local co-op run was independently verified. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5105630",
+      "scope": "project-reference",
+      "note": "Official publisher and developer match; source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5105630",
+      "note": "The official developer disclosure states Claude Code was used to write game code and no AI image or asset generation tools were used. The engine is not confirmed from first-party evidence."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "splorbit-demo-masala-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "67421885d945905cda35a9d64eccd9352cdd86514caf4c04c48af1ff45e0a3f3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5105630"
+    }
+  },
+
+  {
+    "id": "crazy-chess-sau4city-games",
+    "title": "Crazy Chess",
+    "description": "A turn-based chess-inspired puzzle game with 3D pieces on irregular boards, transformations, optional stars and a level editor.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official creator disclosure credits Claude Code for programming support under developer review. It says levels were made with deterministic level-design tools and hand-reviewed, with no runtime generative AI. First-party engine not confirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5338480/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5338480/",
+      "kind": "reference",
+      "note": "The selected publisher gallery screenshot shows the active grid puzzle, three-dimensional knight and pawn, collectibles, highlighted move tiles, a 1 tile/0 star counter and reset controls. Gallery #0/#1 were title and level-selection screens, excluded. The official store lists November 20, 2026 release as free to play with optional support packs; the 50-puzzle and level-editor descriptions are creator claims, not independent completion. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5338480/",
+      "scope": "project-reference",
+      "note": "Official Steam developer and publisher are identified as Sau4City_Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5338480/",
+      "note": "The official creator disclosure credits Claude Code for programming support under developer review. It says levels were made with deterministic level-design tools and hand-reviewed, with no runtime generative AI. First-party engine not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "crazy-chess-sau4city-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "2df1792f7f6b443ff17bbe03c354fcb95d8063eb8f9ee20059ae3becd62e9261",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5338480/"
+    }
+  },
+
+  {
+    "id": "eclipse-works-demo-stoneforge-labs",
+    "title": "Eclipse Works Demo",
+    "description": "A 3D asteroid factory automation demo with resource collection, production routing, cargo shipments and an eclipse-driven energy cycle.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official creator explicitly credits an unnamed AI coding assistant for code and in-game text, with the 3D models and interface built by code. The screenshot and store images are described as taken from the game. Provider and first-party engine not established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5855090/Eclipse_Works_Demo/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5855090/Eclipse_Works_Demo/",
+      "kind": "reference",
+      "note": "The selected gallery screenshot shows a lit 3D asteroid production grid, solar panels, conveyors, a 38 percent power display, cargo 60/60, ship departure 0:18 and building menu. The developer explicitly identifies store screenshots as from the game. This is a fictional game simulation. Official store lists December 20, 2026 free desktop demo; developer says full game design remains in progress. No runtime or completion claim. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5855090/Eclipse_Works_Demo/",
+      "scope": "project-reference",
+      "note": "Official Steam developer and publisher are identified as StoneForge Labs s.r.o.. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5855090/Eclipse_Works_Demo/",
+      "note": "The official creator explicitly credits an unnamed AI coding assistant for code and in-game text, with the 3D models and interface built by code. The screenshot and store images are described as taken from the game. Provider and first-party engine not established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "eclipse-works-demo-stoneforge-labs",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "a460683b13f3112180214efba319b464bc598f0c93426b403e6736ca310e8694",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5855090/Eclipse_Works_Demo/"
+    }
+  },
+
+  {
+    "id": "magnet-salvage-demo-rspepe",
+    "title": "Magnet Salvage: Road to Orbit Demo",
+    "description": "A stylized 3D salvage roguelite demo about recovering scattered spacecraft parts with an overhead magnet, collecting scrap and upgrading hardware.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official developer disclosure says most code was written with unspecified AI coding assistants, with 3D models and textures generated by code; store screenshots are explicitly game captures. Exact tools and first-party engine not confirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5361250",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5361250",
+      "kind": "reference",
+      "note": "The selected developer/publisher store gallery screenshot shows the rendered desert and magnet lifting a spacecraft part with a segmented status bar and visible collection zone. The ordinary game interface and explicit creator capture statement distinguish it from key art. Official demo released November 13, 2026, covering part of the described campaign; full title release date not announced at review. No game runtime or completion verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5361250",
+      "scope": "project-reference",
+      "note": "Official Steam developer and publisher are identified as rspepe (developer), Sakamo Productions (publisher). Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5361250",
+      "note": "The official developer disclosure says most code was written with unspecified AI coding assistants, with 3D models and textures generated by code; store screenshots are explicitly game captures. Exact tools and first-party engine not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "magnet-salvage-demo-rspepe",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "c150f2799dcbb1ede3966c1343495849962e21d1f7aaba450f76761242323760",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5361250"
+    }
+  },
+
+  {
+    "id": "saltwind-idle-island-tycoon-sobhi-arood",
+    "title": "Saltwind: Idle Island Tycoon",
+    "description": "A low-poly 3D island management and incremental trade game with hex-grid building placement, production chains, contracts and voyage progression.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official developer disclosure credits unnamed AI coding tools for code, procedural 3D models and in-game text under review and testing, with no runtime generation. The exact development agents and first-party engine are not known.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5529360",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5529360",
+      "kind": "reference",
+      "note": "The selected creator gallery screenshot has an active Placing Apiary instruction, reputation 27, two active contracts, resource-market rows and construction palette around the rendered 3D Timberholm island. This is a fictional in-game economy, not real investment advice. The official store lists a December 5, 2026 desktop release; the number of islands and progression features are creator descriptions, not independent completion. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5529360",
+      "scope": "project-reference",
+      "note": "Official Steam developer and publisher are identified as Sobhi Arood. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5529360",
+      "note": "The official developer disclosure credits unnamed AI coding tools for code, procedural 3D models and in-game text under review and testing, with no runtime generation. The exact development agents and first-party engine are not known."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "saltwind-idle-island-tycoon-sobhi-arood",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "b011e834ad8ab3f9d59c8ae2c137b8ac1b3ed780596651771a2ac98dd1d5beef",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5529360"
+    }
+  },
+
+  {
+    "id": "geargrave-rigrunners-e-ntegration",
+    "title": "Geargrave Rigrunners",
+    "description": "A single-player roguelike deckbuilder with turn-based card combat, a branching wasteland route and a convoy whose vehicles contribute cards; the combat presentation features 3D vehicles and a 2D interface.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official developer disclosure credits Claude Code for parts of the code under developer direction and review, and pre-generated visual assets from OpenAI image models. No runtime AI generation is claimed. First-party engine not confirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5617510/Geargrave_Rigrunners",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5617510/Geargrave_Rigrunners",
+      "kind": "reference",
+      "note": "The selected official gallery screenshot shows 3D-presented fictional vehicles, an active turn counter, guard, draw/discard and card interface. This is a turn-based deckbuilding game with 3D combat presentation and 2D interaction, not an independently tested 3D action game. Official store lists December 7, 2026 release. Developer announced a 3D combat update on December 15. Release and development statements are author claims, not independent play verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5617510/Geargrave_Rigrunners",
+      "scope": "project-reference",
+      "note": "Official Steam developer and publisher are identified as e-ntegration. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5617510/Geargrave_Rigrunners",
+      "note": "The official developer disclosure credits Claude Code for parts of the code under developer direction and review, and pre-generated visual assets from OpenAI image models. No runtime AI generation is claimed. First-party engine not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "geargrave-rigrunners-e-ntegration",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "e7a71c1d647ea8d9e466645bec439469eaf7bf859b47f87ae9360ac3d9d6fe2f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5617510/Geargrave_Rigrunners"
+    }
+  },
+
+  {
+    "id": "gods-to-dust-tamer-designs",
+    "title": "Gods to Dust",
+    "description": "A 3D isometric horde-survival action RPG in a mythological Egyptian underworld, with character progression, equipment, companions and spell combinations.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The official developer states that much of the code was written with unspecified AI assistance. Most 3D models, animation, effects and environments are from purchased asset packs; some models were made using Meshy and some visual assets with image models, with developer selection and editing. No runtime AI generation is claimed. First-party engine not confirmed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5139360/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5139360/",
+      "kind": "reference",
+      "note": "The selected creator store gallery still shows multiple rendered 3D fantasy characters and creatures on a desert surface, active health bars and overlapping spell and ground effects. No full player HUD is visible. It is a game scene, not a title card, but the build version is unknown. The official full-game store lists coming soon and describes a free Red Sands demo. The separate demo page was not independently accessible; this gallery is a full-project reference and does not establish the pictured build as the demo or prove release or runtime. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5139360/",
+      "scope": "project-reference",
+      "note": "Official Steam developer and publisher are identified as Tamer Designs. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5139360/",
+      "note": "The official developer states that much of the code was written with unspecified AI assistance. Most 3D models, animation, effects and environments are from purchased asset packs; some models were made using Meshy and some visual assets with image models, with developer selection and editing. No runtime AI generation is claimed. First-party engine not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "gods-to-dust-tamer-designs",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "6753ceca1a0773b042b02c10a5ac7bf5a1df623b5e4e0773855e470031db07f1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5139360/"
+    }
+  },
+
+  {
+    "id": "the-ninth-lantern-loveveryb",
+    "title": "The Ninth Lantern",
+    "description": "A side-view rules-horror game where a gatekeeper examines lantern-bearing visitors using environmental clues and changing rules; also includes the original side-scrolling action-exploration mode.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The official developer disclosure credits unspecified AI assistance for code, story text and English localization, under developer review. It says 3D models and environments are procedurally built by code and store gallery images are in-game screenshots. No runtime generative AI is claimed; provider and first-party engine not established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5668130/The_Ninth_Lantern/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5668130/The_Ninth_Lantern/",
+      "kind": "reference",
+      "note": "The chosen creator store gallery still shows Night 16, visitor 4/6, village lamp indicators, two stylized characters, wall shadows, reflections, dialogue and keyboard controls on a side-view game plane. 3D-rendered presentation, side-view gameplay, classified 2D conservatively. The developer identifies gallery images as game captures. Official store lists December 15, 2026 release and currently describes the gatekeeper mode as well as the original action mode. The gallery depicts the gatekeeper mode, not the original action mode; no independent play or build verification. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5668130/The_Ninth_Lantern/",
+      "scope": "project-reference",
+      "note": "Official Steam developer and publisher are identified as loveveryb. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5668130/The_Ninth_Lantern/",
+      "note": "The official developer disclosure credits unspecified AI assistance for code, story text and English localization, under developer review. It says 3D models and environments are procedurally built by code and store gallery images are in-game screenshots. No runtime generative AI is claimed; provider and first-party engine not established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "the-ninth-lantern-loveveryb",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "ee1c86992a7eb8405c1b83d2136d08bdd8c79d6bad630ce3333987e4adcb46e4",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5668130/The_Ninth_Lantern/"
+    }
+  },
+
 ]

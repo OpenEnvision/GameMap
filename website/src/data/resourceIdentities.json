@@ -11487,5 +11487,86 @@
     "logoSourceUrl": null,
     "notes": "Pinned GPL-3.0-only source and maintainer attribution; no logo or media. No installation, independent runtime or security verification.",
     "sha256": null
+  },
+  "claude-code-gamedev-pipeline-maimuzamilhu": {
+    "organization": "Muzzamil Khalid",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/blob/11e05d710dbbeb11e50cd87050ce61f9e1e269a5/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT software/documentation attribution; media explicitly excluded; maintainer name only, no logo or media. No execution or compatibility verification.",
+    "sha256": null
+  },
+  "space3d-engine": {
+    "organization": "SpaceCorps",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/NOTICE",
+    "logoSourceUrl": null,
+    "notes": "Pinned NOTICE identifies copyright holder SpaceCorps; Apache-2.0 source license, separate third-party code/assets. Maintainer name only; no media or logo, installation, runtime or benchmark verification.",
+    "sha256": null
+  },
+  "ponko-engine": {
+    "organization": "Leon Mamić",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/NOTICE",
+    "logoSourceUrl": null,
+    "notes": "Pinned NOTICE credits Leon Mamić and contributors; name-only attribution, no logo or media. MIT or Apache-2.0 source licensing; separate dependency and asset terms.",
+    "sha256": null
+  },
+  "collider-go-engine": {
+    "organization": "Lucas Almeida",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT license identifies Lucas Almeida as copyright holder; maintainer name only, no logo or example media, third-party dependency and asset rights not assessed.",
+    "sha256": null
+  },
+  "kaiju-engine": {
+    "organization": "Brent Farris and Kaiju Engine authors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned LICENSE lists Brent Farris and Kaiju Engine authors; name-only attribution. License is labeled MIT with added introductory text. No logo, media, installations or independent verification of third-party terms.",
+    "sha256": null
+  },
+  "wasd-engine-harness": {
+    "organization": "WASDEngine",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/wasdengine/FORK.md",
+    "logoSourceUrl": null,
+    "notes": "Pinned fork maintenance identifies WASDEngine fork of DeepSeek Harness; GPL-3.0-only fork and upstream MIT notice. Name-only maintainer credit; no media/logo or third-party reuse rights.",
+    "sha256": null
+  },
+  "ref2game-godot": {
+    "organization": "nik48rus",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/CHANGES.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "vollkorn-godot-mcp": {
+    "organization": "Vollkorn-Games",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "xthenyo-game-mcp": {
+    "organization": "xthenyo",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
   }
 }
