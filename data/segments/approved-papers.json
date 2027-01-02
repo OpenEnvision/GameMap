@@ -93202,5 +93202,717 @@
         "Pinned arXiv v3 manuscript reviewed. PubMed identifies IEEE TVCG DOI 10.1109/TVCG.2026.3712181; publisher DOI and author homepage were inaccessible in this review and not retried. No author implementation established from manuscript. Code, model and dataset rights unverified; no code, weights, data or media retrieved."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2102-04942",
+    "title": "Robust Motion In-betweening",
+    "description": "A learned transition generator for filling gaps between sparse animation keyframes, including variable-duration conditioning and stochastic motion variants.",
+    "authors": "Félix G. Harvey, Mike Yurick, Derek Nowrouzezahrai, Christopher Pal",
+    "year": 2020,
+    "publication": "ACM Transactions on Graphics / SIGGRAPH 2020 (arXiv v1 posted 2021)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion in-betweening",
+      "Motion capture",
+      "Keyframe animation"
+    ],
+    "url": "https://arxiv.org/abs/2102.04942v1",
+    "arxivId": "2102.04942",
+    "pdfUrl": "https://arxiv.org/pdf/2102.04942v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2102.04942v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2102.04942v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3386569.3392480"
+      },
+      {
+        "label": "Author-named dataset and baseline repository (not independently reverified)",
+        "url": "https://github.com/ubisoftinc/Ubisoft-LaForge-Animation-Dataset"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2102.04942v1"
+      }
+    ],
+    "classification": "Sections 3–4 introduce a recurrent adversarial transition model and duration/noise conditioning. On LaFAN1, Section 4.3 uses 2,232 test windows from held-out Subject 5; Table 3 evaluates 5, 15, 30 and 45-frame transitions after training with up to 30 frames. The authors report lower global position error than interpolation at those horizons. Section 6 notes poor extrapolation to unrealistic constraints and lack of explicit style control. MotionBuilder integration is author-reported, not independently reproduced.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2102.04942v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2102.04942v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3386569.3392480"
+        },
+        {
+          "label": "Author-named dataset and baseline repository (not independently reverified)",
+          "url": "https://github.com/ubisoftinc/Ubisoft-LaForge-Animation-Dataset"
+        }
+      ],
+      "notes": [
+        "The fixed manuscript names Ubisoft-LaForge-Animation-Dataset for dataset and baseline evaluation code, rather than establishing full trained transition generator or MotionBuilder plugin release. Repository access/license not verified in this review; no implementation, motion clips, media or model downloaded."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2203-04735",
+    "title": "A Survey on Reinforcement Learning Methods in Character Animation",
+    "description": "A survey mapping reinforcement-learning methods and implementation considerations to skeletal animation, reactive characters, crowd navigation and interaction.",
+    "authors": "Ariel Kwiatkowski, Eduardo Alvarado, Vicky Kalogeiton, C. Karen Liu, Julien Pettré, Michiel van de Panne, Marie-Paule Cani",
+    "year": 2022,
+    "publication": "Computer Graphics Forum, Eurographics STAR 2022",
+    "referenceType": "survey",
+    "primaryRole": "foundation",
+    "roles": [
+      "foundation",
+      "model"
+    ],
+    "topics": [
+      "Character animation",
+      "Reinforcement learning",
+      "Crowd simulation",
+      "Motion control"
+    ],
+    "url": "https://arxiv.org/abs/2203.04735v1",
+    "arxivId": "2203.04735",
+    "pdfUrl": "https://arxiv.org/pdf/2203.04735v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2203.04735v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2203.04735v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1111/cgf.14504"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Algorithm taxonomy, animation and frameworks",
+        "url": "https://arxiv.org/html/2203.04735v1"
+      }
+    ],
+    "classification": "Sections 3–5 organize RL algorithms; Sections 6–8 connect them to skeletal animation, crowd behavior and human interaction; Section 9 compares training frameworks and simulator considerations. This is a 2022 state-of-the-art survey, not a single controlled benchmark or new training system. Framework recommendations are historical and implementation tradeoffs depend on simulation, data and reward design. No benchmark or runtime independently executed.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2203.04735v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2203.04735v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1111/cgf.14504"
+        }
+      ],
+      "notes": [
+        "A survey rather than a new software artifact. No companion implementation identified in the reviewed author manuscript; cited third-party frameworks do not constitute its own code release. No code or media downloaded."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2406-04629",
+    "title": "STAR: Skeleton-aware Text-based 4D Avatar Generation with In-Network Motion Retargeting",
+    "description": "Jointly optimizes a human-shaped avatar’s geometry, texture and motion with skeleton-aware retargeting and multi-view and temporal diffusion supervision.",
+    "authors": "Zenghao Chai, Chen Tang, Yongkang Wong, Mohan Kankanhalli",
+    "year": 2024,
+    "publication": "2024 arXiv technical report (v1 reviewed)",
+    "referenceType": "technical-report",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D avatar generation",
+      "Motion retargeting",
+      "Character animation",
+      "Asset generation"
+    ],
+    "url": "https://arxiv.org/abs/2406.04629v1",
+    "arxivId": "2406.04629",
+    "pdfUrl": "https://arxiv.org/pdf/2406.04629v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2406.04629v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2406.04629v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.48550/arXiv.2406.04629"
+      },
+      {
+        "label": "Author project",
+        "url": "https://star-avatar.github.io/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/czh-98/STAR"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/czh-98/STAR/blob/390649678f5915e204242325fd6795c77554523d/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/czh-98/STAR/blob/390649678f5915e204242325fd6795c77554523d/LICENSE"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2406.04629v1"
+      }
+    ],
+    "classification": "Section III adapts motion during avatar optimization rather than transferring it only afterward. Section IV-B compares 26 prompts over eight canonical views and animated frame scores using CLIPScore and VQAScore. These assess text alignment, not rig fidelity, contact physics or playable-game behavior. Section V explicitly limits the SMPL-X-based method to human-like shapes and notes difficulty with fine hair and accessories. Outputs and engine integration were not independently verified.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "czh-98/STAR",
+          "url": "https://github.com/czh-98/STAR",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/czh-98/STAR/blob/390649678f5915e204242325fd6795c77554523d/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://star-avatar.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2406.04629v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2406.04629v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.48550/arXiv.2406.04629"
+        },
+        {
+          "label": "Author project",
+          "url": "https://star-avatar.github.io/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/czh-98/STAR"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/czh-98/STAR/blob/390649678f5915e204242325fd6795c77554523d/README.md"
+        },
+        {
+          "label": "Pinned repository license",
+          "url": "https://github.com/czh-98/STAR/blob/390649678f5915e204242325fd6795c77554523d/LICENSE"
+        }
+      ],
+      "notes": [
+        "Official repository czh-98/STAR pinned 390649678f5915e204242325fd6795c77554523d; Apache-2.0 repository license reviewed. README requires separately obtained third-party pretrained model and registered TADA/FLAME data; repository license does not establish data/model/commercial output rights. No model, data, media, package or code execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2509-25600",
+    "title": "MoReFlow: Motion Retargeting Learning through Unsupervised Flow Matching",
+    "description": "Unpaired motion retargeting through character-specific token representations and conditional flow-based latent correspondence.",
+    "authors": "Wontaek Kim, Tianyu Li, Sehoon Ha",
+    "year": 2025,
+    "publication": "2025 arXiv preprint, v2 reviewed",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Motion retargeting",
+      "Character animation",
+      "Flow matching",
+      "Motion capture"
+    ],
+    "url": "https://arxiv.org/abs/2509.25600v2",
+    "arxivId": "2509.25600",
+    "pdfUrl": "https://arxiv.org/pdf/2509.25600v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2509.25600v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2509.25600v2"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.48550/arXiv.2509.25600"
+      },
+      {
+        "label": "Author project",
+        "url": "https://dnjsxor999.github.io/projects/MoReFlow/MoReFlow.html"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2509.25600v2"
+      }
+    ],
+    "classification": "The method is an animation-relevant cross-morphology approach; Section 4.1 reports 482 AMASS clips and evaluation across four human/robot character representations. The reported experiments are not a game-engine or general animation production benchmark. Section 5 states a separate flow model is trained for each character pair; chaining mappings adds cost and errors, so arbitrary any-to-any retargeting is not established. No independent reproduction.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://dnjsxor999.github.io/projects/MoReFlow/MoReFlow.html"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2509.25600v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2509.25600v2"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.48550/arXiv.2509.25600"
+        },
+        {
+          "label": "Author project",
+          "url": "https://dnjsxor999.github.io/projects/MoReFlow/MoReFlow.html"
+        }
+      ],
+      "notes": [
+        "Indexed author project and fixed manuscript reviewed; no official implementation repository identified. The manuscript license is CC BY-NC-SA 4.0, not a model/data or commercial-output license. No code, models, datasets or media retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-02742",
+    "title": "Adaptive Interpolation-Synthesis for Motion In-Betweening on Keyframe-Based Animation",
+    "description": "A bidirectional recurrent in-betweening model blending learned interpolation with synthesis, aligned with production-style keypose schedules.",
+    "authors": "Anton Raël, Julien Boucher, Antoine Lhermitte",
+    "year": 2026,
+    "publication": "SIGGRAPH 2026 Conference Papers",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion in-betweening",
+      "Keyframe animation",
+      "Animation authoring"
+    ],
+    "url": "https://arxiv.org/abs/2605.02742v1",
+    "arxivId": "2605.02742",
+    "pdfUrl": "https://arxiv.org/pdf/2605.02742v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2605.02742v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2605.02742v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3799902.3811157"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/animaj-lab/mib-ais"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/animaj-lab/mib-ais/blob/1f699946342edf250e25e9e627af4cf87b3dc878/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/animaj-lab/mib-ais/blob/1f699946342edf250e25e9e627af4cf87b3dc878/LICENSE"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2605.02742v1"
+      }
+    ],
+    "classification": "Section 4.6 reports two external professional animators completing 70.2 seconds of animation in 289 minutes manually versus 83 minutes with model predictions and human retakes (about 3.5×). This is a small production workflow study, not a universal productivity claim. Section 5 reports schedule sensitivity, long-gap prediction limits and character-specific rig training. No independent replication.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "animaj-lab/mib-ais",
+          "url": "https://github.com/animaj-lab/mib-ais",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/animaj-lab/mib-ais/blob/1f699946342edf250e25e9e627af4cf87b3dc878/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2605.02742v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2605.02742v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3799902.3811157"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/animaj-lab/mib-ais"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/animaj-lab/mib-ais/blob/1f699946342edf250e25e9e627af4cf87b3dc878/README.md"
+        },
+        {
+          "label": "Pinned repository license",
+          "url": "https://github.com/animaj-lab/mib-ais/blob/1f699946342edf250e25e9e627af4cf87b3dc878/LICENSE"
+        }
+      ],
+      "notes": [
+        "Official animaj-lab/mib-ais repository pinned 1f699946342edf250e25e9e627af4cf87b3dc878, Apache-2.0 LICENSE and README reviewed. README documents training/evaluation and Maya plugin for its example rig; model, dataset, rig and output rights are separate from code license and not established in this review. No weights, data, media or software fetched or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2606-22131",
+    "title": "Feed-forward Motion In-betweening for Any 4D",
+    "description": "A keyframe-conditioned dynamic mesh generation framework using frame-aligned latent encodings and rectified flow.",
+    "authors": "Hiroki Nishizawa, Hubert P. H. Shum, Yoshihiro Fukuhara, Hirokatsu Kataoka, Shigeo Morishima",
+    "year": 2026,
+    "publication": "2026 arXiv preprint (v1 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "4D mesh animation",
+      "Motion in-betweening",
+      "Mesh generation",
+      "Keyframe animation"
+    ],
+    "url": "https://arxiv.org/abs/2606.22131v1",
+    "arxivId": "2606.22131",
+    "pdfUrl": "https://arxiv.org/pdf/2606.22131v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2606.22131v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2606.22131v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.48550/arXiv.2606.22131"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2606.22131v1"
+      }
+    ],
+    "classification": "CompletionAny4D is evaluated in DyMesh16 and a two-stage 31-frame beyond-training-horizon rollout. Appendix B clarifies that provided keyframes are substituted in the final sequence and motion metrics assess only generated frames; released AnimateAnyMesh has an undisclosed split, not a same-split ablation. Section 5 notes fixed-length single-pass generation and limits on topology changes and partial-region constraints. No independent engine or mesh export verification.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2606.22131v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2606.22131v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.48550/arXiv.2606.22131"
+        }
+      ],
+      "notes": [
+        "Fixed manuscript reviewed; no official implementation repository identified in sources reviewed. The paper links a video, not established code or asset license. No video, dataset, weights or code retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-12778",
+    "title": "Generative Motion In-betweening by Diffusion over Continuous Implicit Representations",
+    "description": "Motion completion from sparse keyframes via diffusion in a continuous motion implicit representation, with keyframe guidance.",
+    "authors": "Shiyu Fan, Paul Henderson, Edmond S. L. Ho",
+    "year": 2026,
+    "publication": "IEEE Transactions on Visualization and Computer Graphics, 2026 (fixed arXiv v1 reviewed)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion in-betweening",
+      "Diffusion models",
+      "Motion quality"
+    ],
+    "url": "https://arxiv.org/abs/2605.12778v1",
+    "arxivId": "2605.12778",
+    "pdfUrl": "https://arxiv.org/pdf/2605.12778v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2605.12778v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2605.12778v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1109/TVCG.2026.3693336"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2605.12778v1"
+      }
+    ],
+    "classification": "Section V-A uses Motion-X HumanML3D at 128 frames and 30 fps, assessing distributional fidelity, keyframe errors, foot sliding and jerk. Start/end experiments use 2 and 8 keyframes; authors report improved output quality under sparse conditioning. Section X still identifies keyframe error, trajectory diversity and lengthy guidance sampling as limitations. No real-time or engine-ready motion guarantee.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2605.12778v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2605.12778v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1109/TVCG.2026.3693336"
+        }
+      ],
+      "notes": [
+        "Fixed arXiv manuscript and journal bibliographic record reviewed. No official implementation identified in reviewed sources; data, model and commercial rights not established. No media or checkpoint access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2405-11126",
+    "title": "Flexible Motion In-betweening with Diffusion Models",
+    "description": "Conditional motion diffusion for varied sparse or dense keyframe patterns, partial joint conditioning and optional text.",
+    "authors": "Setareh Cohan, Guy Tevet, Daniele Reda, Xue Bin Peng, Michiel van de Panne",
+    "year": 2024,
+    "publication": "SIGGRAPH 2024 Conference Papers",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion in-betweening",
+      "Diffusion models",
+      "Motion control"
+    ],
+    "url": "https://arxiv.org/abs/2405.11126v2",
+    "arxivId": "2405.11126",
+    "pdfUrl": "https://arxiv.org/pdf/2405.11126v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2405.11126v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2405.11126v2"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3641519.3657414"
+      },
+      {
+        "label": "Author project",
+        "url": "https://setarehc.github.io/CondMDI/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/setarehc/diffusion-motion-inbetweening"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/setarehc/diffusion-motion-inbetweening/blob/0c58473066ef582b9464a66d5542e0d1b6ae66c8/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/setarehc/diffusion-motion-inbetweening/blob/0c58473066ef582b9464a66d5542e0d1b6ae66c8/LICENSE"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2405.11126v2"
+      }
+    ],
+    "classification": "Sections 5–6 evaluate CondMDI on HumanML3D, with a dataset of 14,646 annotated sequences (not the test-set count), sparse and partial-joint conditioning and inference-time baselines. Partial observations require root joint information in the chosen representation. Section 7 notes footskate, motion jitter, random keyframe scheduling and uneven feature representations. No engine or independent runtime validation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "setarehc/diffusion-motion-inbetweening",
+          "url": "https://github.com/setarehc/diffusion-motion-inbetweening",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/setarehc/diffusion-motion-inbetweening/blob/0c58473066ef582b9464a66d5542e0d1b6ae66c8/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://setarehc.github.io/CondMDI/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2405.11126v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2405.11126v2"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3641519.3657414"
+        },
+        {
+          "label": "Author project",
+          "url": "https://setarehc.github.io/CondMDI/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/setarehc/diffusion-motion-inbetweening"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/setarehc/diffusion-motion-inbetweening/blob/0c58473066ef582b9464a66d5542e0d1b6ae66c8/README.md"
+        },
+        {
+          "label": "Pinned repository license",
+          "url": "https://github.com/setarehc/diffusion-motion-inbetweening/blob/0c58473066ef582b9464a66d5542e0d1b6ae66c8/LICENSE"
+        }
+      ],
+      "notes": [
+        "Official repository setarehc/diffusion-motion-inbetweening pin0c58473066ef582b9464a66d5542e0d1b6ae66c8. Pinned LICENSE text is MIT, with prior authors credited, although API metadata reports NOASSERTION. README explicitly distinguishes upstream libraries and datasets with separate licenses. No weights, datasets, media, install or execution."
+      ]
+    }
   }
 ]

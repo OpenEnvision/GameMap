@@ -5043,5 +5043,33 @@
   "resource:godot-mcp-toolkit-gerhardbotha97": {
     "summary": "连接 Godot 4 编辑器与运行时的 MCP 工具，用于场景制作、检查、断言与性能监控。",
     "detail": "固定 MIT 变更日志记录 0.3.0、结果大小限制、运行监控及断言。作者报告 24 类 179 个工具及实际项目分类测试，曾修复信号监控缺陷。README 明确某些修改不能撤销，存在任意脚本能力，逐工具权限注解尚未实现。作者测试不代表独立验证或安全保证。未安装、运行或访问凭据。"
+  },
+  "resource:codex-game-studios-webwork-rrs": {
+    "summary": "Claude Code Game Studios 的独立 Codex 改编，提供面向 Godot、Unity 和 Unreal 项目的角色、流程技能及兼容工具。",
+    "detail": "固定 MIT 源码及署名明确 Donchitos 是原框架作者，WebWork-rrs 维护 Codex 改编。转换器源码将上游命令与角色约定映射到 Codex 项目技能，保留来源和生成副本关系。属于可复用流程模板，不是完整游戏；兼容性、自动化及引擎支持未独立测试，未执行脚本或使用凭据。"
+  },
+  "resource:threejs-editor-mcp-creativedswork": {
+    "summary": "面向 Three.js 的版本感知本地 MCP 编辑应用，关联源码、场景检查、参数与运行预览。",
+    "detail": "固定 MIT 文档描述 0.2.0 的 DeepSeek Harness 工作区和版本感知隔离 iframe；威胁模型假定本地服务及操作系统用户可信。文档中的路径校验与 CSP 限制不代表独立安全认证。未执行代码或项目。"
+  },
+  "resource:gameassettools-z1rkti3": {
+    "summary": "可复用 Blender 资产制作工具，集合程序化配方、CLI 操作及 Blender 界面。",
+    "detail": "固定 MIT 0.4.0 文档记录组件锁、静态网格导出、精灵取景及共享配方校验。作者报告 2026 年 9 月 14 日 Windows / Blender 5.2 LTS 下 141 项测试，包含 Python 与 Blender 测试组；未独立复现。README 说明尚未实现骨骼动画流程、LOD 和碰撞生成。未执行包或脚本。"
+  },
+  "resource:kimodo-mcp-jon-jc": {
+    "summary": "独立本地动画工作台，将 Kimodo 和 FreeMoCap 流程连接 MCP 客户端及编辑器交接。",
+    "detail": "固定 MIT 包清单标注 0.1.0，具有独立 MCP、worker 和 studio 入口。README 描述任务记录、候选检查、动作诊断和 Blender/Unreal 交接。需另行配置模型、资产和编辑器；未独立验证动作保真、集成、权利或运行。演示角色未随仓库重新分发。未获取权重、视频或安装包。"
+  },
+  "resource:open-game-studio-grinzero": {
+    "summary": "面向 Codex 的本地游戏制作工作台，用于组织参考资料、资产版本、画布及可追溯导出。",
+    "detail": "固定 Alpha README 区分已有工作流与尚未完成的内建服务、自动扫描和引擎验证 worker。根许可证明确工作台为 MIT，Monster 模块及生成技能为 AGPL-3.0-only，上游权利另行适用。并非整个仓库均为 MIT，亦非已认证端到端制作系统。未安装、登录或生成资产。"
+  },
+  "resource:mojulo-zombico": {
+    "summary": "可通过 MCP 使用的本地配方式 3D 资产和世界制作系统，提供引擎导出路径。",
+    "detail": "固定 Apache-2.0 README 描述参数化程序世界、角色资产与导出边界。安全政策注明仅当前 3.x 次版本获得修复，旧版本不维护且有已知问题。未独立验证导出及可复现性声明，未安装、运行或生成内容。"
+  },
+  "resource:toonlab-call-me-sensei": {
+    "summary": "面向 Three.js 的动漫风渲染与内容集成工具库，包含可复用材质、环境及风格预设。",
+    "detail": "固定 MIT npm 指南针对 0.5.1，描述 WebGPU 优先、WebGL2 回退及公开着色器与资产 API。README 明确单次提示词无法可靠生成完整精致世界，并区分本地开源与远程 Pro 流程。随包 CC0 声明不覆盖用户或第三方资产；未获取包、资产、远程服务或运行。"
   }
 }

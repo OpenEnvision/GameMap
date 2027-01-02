@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1164 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1171 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 174 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 275 项资源
+- [5. 3D 资产与动画](#3d) — 279 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 251 项资源
+- [7. 游戏生成与设计](#production) — 254 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -5814,6 +5814,10 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [MeshLab](https://www.meshlab.net/) | 清理扫描或生成的几何模型，减面后交付到游戏项目。 | 工具与平台 | 美术资产 / 发布 |
 | [Adobe Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) | 为游戏道具或角色烘焙网格贴图，直接在模型表面绘制 PBR 纹理。 | 工具与平台 | 美术资产 |
 | [JustRigIt](https://github.com/SuddleMercury/justrigit) · 2026 | 面向游戏资产制作的本地自动绑骨和动作重定向工具，支持 GLB 导出。 | 工具与平台 | 美术资产 / 场景 |
+| [GameAssetTools](https://github.com/Z1rkTi3/GameAssetTools) · 2026 | 可复用 Blender 资产制作工具，集合程序化配方、CLI 操作及 Blender 界面。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Kimodo MCP & Motion Studio](https://github.com/jon-jc/kimodo-mcp) · 2026 | 独立本地动画工作台，将 Kimodo 和 FreeMoCap 流程连接 MCP 客户端及编辑器交接。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Mojulo](https://github.com/zombico/mojulo) · 2026 | 可通过 MCP 使用的本地配方式 3D 资产和世界制作系统，提供引擎导出路径。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
+| [ToonLab](https://github.com/call-me-sensei-app/toonlab) · 2026 | 面向 Three.js 的动漫风渲染与内容集成工具库，包含可复用材质、环境及风格预设。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | 按版本提供文生模型能力，分别控制几何和纹理随机种子。 | 工具与平台 | 美术资产 |
 | [Adobe Mixamo](https://www.mixamo.com/) | 为人形角色自动绑定骨骼，并将动作库中的动画适配到模型，接入游戏资产制作流程。 | 工具与平台 | 美术资产 |
 | [Blockbench](https://blockbench.net/) | 用桌面或网页编辑器制作低多边形 3D 道具和角色，绘制贴图并添加动画。 | 工具与平台 | 美术资产 |
@@ -7652,6 +7656,30 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 
 标签: `Rigging` · `Retargeting` · `Animation` · `GLB`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/SuddleMercury/justrigit/tree/144ff20a1f6163812c6cc2cd7042a8b1eebdc732) · [Pinned project documentation](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/README.md) · [Pinned repository license](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/LICENSE) · [固定版本的包清单](https://github.com/SuddleMercury/justrigit/blob/144ff20a1f6163812c6cc2cd7042a8b1eebdc732/package.json)
 
+**[GameAssetTools](https://github.com/Z1rkTi3/GameAssetTools)**
+
+固定 MIT 0.4.0 文档记录组件锁、静态网格导出、精灵取景及共享配方校验。作者报告 2026 年 9 月 14 日 Windows / Blender 5.2 LTS 下 141 项测试，包含 Python 与 Blender 测试组；未独立复现。README 说明尚未实现骨骼动画流程、LOD 和碰撞生成。未执行包或脚本。
+
+标签: `Blender` · `Procedural assets` · `GLB` · `Sprite export`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/Z1rkTi3/GameAssetTools/tree/80a6e8f2092f269f83ad83549c8b34e78b8feaab) · [Pinned project documentation](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/README.md) · [Pinned repository license](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/LICENSE) · [Pinned implementation](https://github.com/Z1rkTi3/GameAssetTools/blob/80a6e8f2092f269f83ad83549c8b34e78b8feaab/docs/verification.md)
+
+**[Kimodo MCP & Motion Studio](https://github.com/jon-jc/kimodo-mcp)**
+
+固定 MIT 包清单标注 0.1.0，具有独立 MCP、worker 和 studio 入口。README 描述任务记录、候选检查、动作诊断和 Blender/Unreal 交接。需另行配置模型、资产和编辑器；未独立验证动作保真、集成、权利或运行。演示角色未随仓库重新分发。未获取权重、视频或安装包。
+
+标签: `Motion generation` · `Animation QA` · `MCP` · `Blender` · `Unreal Engine`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/jon-jc/kimodo-mcp/tree/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3) · [Pinned project documentation](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/README.md) · [Pinned repository license](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/LICENSE) · [Pinned implementation](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/pyproject.toml)
+
+**[Mojulo](https://github.com/zombico/mojulo)**
+
+固定 Apache-2.0 README 描述参数化程序世界、角色资产与导出边界。安全政策注明仅当前 3.x 次版本获得修复，旧版本不维护且有已知问题。未独立验证导出及可复现性声明，未安装、运行或生成内容。
+
+标签: `Procedural generation` · `3D worlds` · `MCP` · `Engine export`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/zombico/mojulo/tree/33bfcca60649096c29784ab57d3e294a92470556) · [Pinned project documentation](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md) · [Pinned repository license](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/LICENSE) · [Pinned implementation](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/SECURITY.md)
+
+**[ToonLab](https://github.com/call-me-sensei-app/toonlab)**
+
+固定 MIT npm 指南针对 0.5.1，描述 WebGPU 优先、WebGL2 回退及公开着色器与资产 API。README 明确单次提示词无法可靠生成完整精致世界，并区分本地开源与远程 Pro 流程。随包 CC0 声明不覆盖用户或第三方资产；未获取包、资产、远程服务或运行。
+
+标签: `Three.js` · `Toon shading` · `WebGPU` · `Materials` · `Style presets`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/call-me-sensei-app/toonlab/tree/0a62e2e7a5c15669b902fb00731a84d7ac617afb) · [Pinned project documentation](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) · [Pinned repository license](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/LICENSE) · [Pinned implementation](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/NPM-LIBRARY.md)
+
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 
 H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹理种子及 PBR 控制。保存 model_version 与任务 ID，使用提交请求的 API Key 查询，并及时下载成功输出：文件 URL 默认五分钟过期。复杂输入可能导致低多边形生成失败；跨版本复现、输出权利、取消端点和重试费用仍需确认。
@@ -8953,6 +8981,9 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [AnvilMcp](https://github.com/dannroda/anvil-mcp) · 2026 | 面向 Godot 编辑器的 MCP 插件，用于场景制作、检查、回归测试流程和项目导出。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Conduit MCP](https://github.com/Advik-B/ConduitMCP) · 2026 | 原生 Godot MCP 集成，通过引擎内 Rust 桥接及本地代理支持场景制作与运行观察。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Godot MCP Toolkit](https://github.com/GerhardBotha97/godot-mcp-toolkit) · 2026 | 连接 Godot 4 编辑器与运行时的 MCP 工具，用于场景制作、检查、断言与性能监控。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Codex Game Studios](https://github.com/WebWork-rrs/Codex-Game-Studios) · 2026 | Claude Code Game Studios 的独立 Codex 改编，提供面向 Godot、Unity 和 Unreal 项目的角色、流程技能及兼容工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Three.js Editor MCP](https://github.com/creativedswork/threejs-editor-mcp) · 2026 | 面向 Three.js 的版本感知本地 MCP 编辑应用，关联源码、场景检查、参数与运行预览。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Open Game Studio](https://github.com/GrinZero/open-game-studio) · 2026 | 面向 Codex 的本地游戏制作工作台，用于组织参考资料、资产版本、画布及可追溯导出。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9731,6 +9762,24 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定 MIT 变更日志记录 0.3.0、结果大小限制、运行监控及断言。作者报告 24 类 179 个工具及实际项目分类测试，曾修复信号监控缺陷。README 明确某些修改不能撤销，存在任意脚本能力，逐工具权限注解尚未实现。作者测试不代表独立验证或安全保证。未安装、运行或访问凭据。
 
 标签: `Godot` · `MCP` · `Runtime inspection` · `Game QA` · `Profiling`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/GerhardBotha97/godot-mcp-toolkit/tree/763b6fd56aa77283c1ba9ace69193605dda31b62) · [Pinned project documentation](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/README.md) · [Pinned repository license](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/LICENSE) · [Pinned implementation](https://github.com/GerhardBotha97/godot-mcp-toolkit/blob/763b6fd56aa77283c1ba9ace69193605dda31b62/CHANGELOG.md)
+
+**[Codex Game Studios](https://github.com/WebWork-rrs/Codex-Game-Studios)**
+
+固定 MIT 源码及署名明确 Donchitos 是原框架作者，WebWork-rrs 维护 Codex 改编。转换器源码将上游命令与角色约定映射到 Codex 项目技能，保留来源和生成副本关系。属于可复用流程模板，不是完整游戏；兼容性、自动化及引擎支持未独立测试，未执行脚本或使用凭据。
+
+标签: `Codex` · `Game development workflow` · `Godot` · `Unity` · `Unreal Engine`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/WebWork-rrs/Codex-Game-Studios/tree/8d1a915d1d230bfb687f38cabfa48374e369a51b) · [Pinned project documentation](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/README.md) · [Pinned implementation](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CODEX.md) · [Pinned implementation](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md) · [Pinned repository license](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/LICENSE) · [Pinned implementation](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/tools/codex/convert.py)
+
+**[Three.js Editor MCP](https://github.com/creativedswork/threejs-editor-mcp)**
+
+固定 MIT 文档描述 0.2.0 的 DeepSeek Harness 工作区和版本感知隔离 iframe；威胁模型假定本地服务及操作系统用户可信。文档中的路径校验与 CSP 限制不代表独立安全认证。未执行代码或项目。
+
+标签: `Three.js` · `MCP` · `Editor` · `Runtime inspection`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/creativedswork/threejs-editor-mcp/tree/f88366cd6d4fde5b475b74a3f4933657f845159f) · [Pinned project documentation](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md) · [Pinned repository license](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/LICENSE) · [Pinned implementation](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/SECURITY.md)
+
+**[Open Game Studio](https://github.com/GrinZero/open-game-studio)**
+
+固定 Alpha README 区分已有工作流与尚未完成的内建服务、自动扫描和引擎验证 worker。根许可证明确工作台为 MIT，Monster 模块及生成技能为 AGPL-3.0-only，上游权利另行适用。并非整个仓库均为 MIT，亦非已认证端到端制作系统。未安装、登录或生成资产。
+
+标签: `Codex` · `Asset provenance` · `Production workflow` · `Versioning`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/GrinZero/open-game-studio/tree/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3) · [Pinned project documentation](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md) · [Pinned repository license](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/LICENSE) · [Pinned implementation](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/packages/monster/LICENSING.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 
