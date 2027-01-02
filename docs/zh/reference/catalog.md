@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1137 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1143 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 170 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 273 项资源
+- [5. 3D 资产与动画](#3d) — 274 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 230 项资源
+- [7. 游戏生成与设计](#production) — 235 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -5669,6 +5669,7 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [AssetForge (InFaNsO)](https://github.com/InFaNsO/AssetForge) · 2026 | 早期模块化 Blender 资产流水线核心，支持后端选择、阶段出处和校验钩子。 | 工具与平台 | 美术资产 / 测试验证 / 发布 |
 | [DCC Buddy for Blender](https://github.com/dcc-mcp/dcc-mcp-blender) · 2026 | Blender 内嵌 MCP 适配器，支持网格、材质及渲染流程。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender MCP Studio](https://github.com/LeonardoMeng/Blender-MCP-Studio) · 2026 | 角色资产制作 Alpha 流程，含动作预览与导出检查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
+| [3D Lab Skills](https://github.com/LumosLab-Innovation/3D-lab-skills) · 2026 | 面向编程智能体的本地模型审阅流程及 Three.js 动画契约。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6499,6 +6500,12 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定 Alpha 0.3.0a38 包注册 FastMCP 适配器及读、写、联网操作注解，含资产检查、规划和角色流程。作者描述 GLB/VRM 回读验证及独立后台 Blender；平台测试范围有限，上游骨骼、动作、在线资产和依赖条款独立。未渲染、下载模型或执行导出。
 
 标签: `Blender` · `MCP` · `Character animation` · `GLB`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/LeonardoMeng/Blender-MCP-Studio/tree/8f763dbb068a780620a59d61d6681ec13eecb500) · [Pinned README.md](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/README.md) · [Pinned LICENSE](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE) · [Pinned pyproject.toml](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/pyproject.toml) · [Pinned server.py](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/src/blender_mcp_studio/server.py)
+
+**[3D Lab Skills](https://github.com/LumosLab-Innovation/3D-lab-skills)**
+
+固定 0.3.0 包声明 GPL-3.0-only。程序化示例要求指定名称的 morph target；独立行为模块对同一目标提供参数变化、更新、拾取与重置。源码校验及渲染源码启发式检查不等于模型质量或运行测试。作者描述 Blender GLB 互操作，但实时 Blender 连接未验证；示例是机械形变夹具，不是生理学实证。未获取模型、媒体，未安装、启动 Blender 或运行浏览器。
+
+标签: `Three.js` · `Blender` · `Agent Skills` · `Morph targets`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/LumosLab-Innovation/3D-lab-skills/tree/6b76a58023842dfdea9b255b2d8fa4cd4184646b) · [Pinned project documentation](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/README.md) · [Pinned LICENSE](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/LICENSE) · [Pinned package.json](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json) · [Pinned validate.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/validate.mjs) · [Pinned check-threejs-lab.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/check-threejs-lab.mjs) · [Pinned pulse-model.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-model.mjs) · [Pinned pulse-behavior.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-behavior.mjs)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8890,6 +8897,11 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Swallowtail](https://github.com/regiellis/godot-mcp-go) · 2026 | Godot 命令行优先自动化，可选 MCP，连接编辑器与运行中的游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Godot .NET MCP](https://github.com/LuoxuanLove/godot-dotnet-mcp) · 2026 | Godot 4.6+ .NET 项目的编辑器内置 MCP 插件。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [GDLI (Godot Agent CLI)](https://github.com/tibormester/godot-agent-cli) · 2026 | 通过 CLI 观察 Godot 编辑器与游戏，结合节点引用、输入和视觉证据。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot AI](https://github.com/hi-godot/godot-ai) · 2026 | Godot 编辑器集成 MCP 与 AI 工具，按领域组织项目和场景操作。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Open Godot MCP](https://github.com/OneStepAt4time/open-godot-mcp) · 2026 | Rust MCP 服务与 Godot WebSocket 桥接器，支持编辑器和项目操作。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [godot-assistant](https://github.com/jmsansan/godot-assistant) · 2026 | TypeScript MCP 助手，用于 Godot 项目离线检查与可选实时编辑器、游戏证据。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Funplay MCP for Godot](https://github.com/FunplayAI/funplay-godot-mcp) · 2026 | Godot 编辑器内嵌 MCP 服务，覆盖场景、脚本与运行模式流程。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [AI Game Jam Starter](https://github.com/mkrn/ai-game-jam-starter) · 2026 | Three.js 与 Rapier 游戏模板，含小游戏引擎辅助模块及面向智能体的诊断。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9542,6 +9554,36 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定 0.6.1 插件及 JavaScript CLI 路由编辑器和运行命令，记录运行版本、会话元数据及跟踪隐私选项。作者描述独立启用的 Evolution 插件、冻结验收标准及本地基准夹具。仅审阅源码，未连接编辑器、访问跟踪数据、自主修改、安装二进制或运行基准。
 
 标签: `Godot` · `CLI` · `MCP` · `Playtesting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/tibormester/godot-agent-cli/tree/638dd7f2a9b82e8c60e048c74a5b85f54910216c) · [Pinned README.md](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/README.md) · [Pinned LICENSE](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE) · [Pinned gdli.js](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/cli/bin/gdli.js) · [Pinned plugin.cfg](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/plugin.cfg)
+
+**[Godot AI](https://github.com/hi-godot/godot-ai)**
+
+固定 Python 4.6.8 与编辑器插件配置一致。FastMCP 服务注册领域工具与项目、会话资源，提供带工具目录摘要的能力认证状态探针，并包含遥测逻辑。作者描述安装及测试；未下载运行依赖、连接编辑器、启用遥测或独立验证安全兼容性。
+
+标签: `Godot` · `MCP` · `Editor tooling` · `Python`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/hi-godot/godot-ai/tree/584e646cd614df0a50e2e69e4bae757d0951438f) · [Pinned project documentation](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/docs/README.md) · [Pinned LICENSE](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/LICENSE) · [Pinned pyproject.toml](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/pyproject.toml) · [Pinned server.py](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/src/godot_ai/server.py) · [Pinned plugin.cfg](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/plugin/addons/godot_ai/plugin.cfg)
+
+**[Open Godot MCP](https://github.com/OneStepAt4time/open-godot-mcp)**
+
+固定 Rust workspace 0.1.2 含到 Godot 的 JSON-RPC 请求路由及事件转发；GDScript WebSocket 服务处理请求。作者描述撤销重做和试玩功能。源码审阅不证明运行、安全或兼容性；未下载或运行可执行文件。
+
+标签: `Godot` · `MCP` · `Rust` · `Editor tooling`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/OneStepAt4time/open-godot-mcp/tree/afbf1ed18efc268dca003c692bc3331e98125ba2) · [Pinned project documentation](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/README.md) · [Pinned LICENSE](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/LICENSE) · [Pinned Cargo.toml](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/Cargo.toml) · [Pinned main.rs](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/crates/mcp-server/src/main.rs) · [Pinned websocket_server.gd](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/godot_plugin/addons/open_godot_mcp/websocket_server.gd)
+
+**[godot-assistant](https://github.com/jmsansan/godot-assistant)**
+
+固定 1.0.0 服务注册项目、场景、脚本、API、运行、视觉、资源及编辑器工具组。项目区分本地引擎或文件操作与依赖可选实时桥接的检查、截图。作者披露不等于独立运行结果；未安装、运行游戏或修改编辑器。
+
+标签: `Godot` · `MCP` · `TypeScript` · `QA`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/jmsansan/godot-assistant/tree/f753ed17cefb6e305c7937979a1df3c026dd72bc) · [Pinned project documentation](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/README.md) · [Pinned LICENSE](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/LICENSE) · [Pinned package.json](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/package.json) · [Pinned server.ts](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/src/server.ts) · [Pinned index.ts](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/src/index.ts)
+
+**[Funplay MCP for Godot](https://github.com/FunplayAI/funplay-godot-mcp)**
+
+固定 0.10.1 插件连接内嵌服务；GDScript HTTP 处理包含项目实例匹配、请求来源检查及身份认证函数。项目包括脚本执行能力，这不意味着安全有保证。作者描述场景自动化及视口捕获；未安装、启动服务、执行代码或独立测试安全性。
+
+标签: `Godot` · `MCP` · `GDScript` · `Editor tooling`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/FunplayAI/funplay-godot-mcp/tree/ec595d2d9b3e664bf7d15064f140f121c07e7d97) · [Pinned project documentation](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/README.md) · [Pinned LICENSE](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE) · [Pinned plugin.cfg](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/plugin.cfg) · [Pinned funplay_mcp_server.gd](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/core/funplay_mcp_server.gd) · [Pinned plugin.gd](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/plugin.gd)
+
+**[AI Game Jam Starter](https://github.com/mkrn/ai-game-jam-starter)**
+
+固定 1.0.0 私有项目模板导出相机、输入、物理与动画工具及 setup/update 循环。check 脚本解析参数、尝试临时 Vite 构建、检查资产路径并启发式检查未导入的引擎标识符；并非完整玩法验证器。作者另描述浏览器快照工具及教学流程。未安装模板、获取资产、媒体或运行游戏。
+
+标签: `Three.js` · `Rapier` · `Template` · `QA`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/mkrn/ai-game-jam-starter/tree/73c08f1ee4cb56ca602751090a1e09cf70df88b2) · [Pinned project documentation](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/README.md) · [Pinned LICENSE](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE) · [Pinned package.json](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/package.json) · [Pinned check.mjs](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/scripts/check.mjs) · [Pinned index.js](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/src/engine/index.js)
 
 **[Tiled](https://www.mapeditor.org/)**
 

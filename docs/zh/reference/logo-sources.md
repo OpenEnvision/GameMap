@@ -759,6 +759,12 @@
 | DCC Buddy for Blender | Long Hao | 维护者 | [一手来源](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Blender MCP Studio | Blender-MCP-Studio contributors | 维护者 | [一手来源](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | GDLI (Godot Agent CLI) | Tibor | 维护者 | [一手来源](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot AI | Godot AI contributors | 维护者 | [一手来源](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Open Godot MCP | Open Godot MCP Contributors | 维护者 | [一手来源](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| godot-assistant | godot-assistant contributors | 维护者 | [一手来源](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Funplay MCP for Godot | FunplayAI | 维护者 | [一手来源](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AI Game Jam Starter | AI Game Jam Starter contributors | 维护者 | [一手来源](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| 3D Lab Skills | LumosLab-Innovation | 维护者 | [一手来源](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3765,3 +3771,27 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### GDLI (Godot Agent CLI)
 
 维护者：Tibor。固定仓库提交：[638dd7f2a9b8](https://github.com/tibormester/godot-agent-cli/tree/638dd7f2a9b82e8c60e048c74a5b85f54910216c)；[MIT 代码许可](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot AI
+
+维护者：Godot AI contributors。固定仓库提交：[584e646cd614](https://github.com/hi-godot/godot-ai/tree/584e646cd614df0a50e2e69e4bae757d0951438f)；[MIT 代码许可](https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Open Godot MCP
+
+维护者：Open Godot MCP Contributors。固定仓库提交：[afbf1ed18efc](https://github.com/OneStepAt4time/open-godot-mcp/tree/afbf1ed18efc268dca003c692bc3331e98125ba2)；[MIT 代码许可](https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### godot-assistant
+
+维护者：godot-assistant contributors。固定仓库提交：[f753ed17cefb](https://github.com/jmsansan/godot-assistant/tree/f753ed17cefb6e305c7937979a1df3c026dd72bc)；[MIT 代码许可](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Funplay MCP for Godot
+
+维护者：FunplayAI。固定仓库提交：[ec595d2d9b3e](https://github.com/FunplayAI/funplay-godot-mcp/tree/ec595d2d9b3e664bf7d15064f140f121c07e7d97)；[MIT 代码许可](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### AI Game Jam Starter
+
+维护者：AI Game Jam Starter contributors。固定仓库提交：[73c08f1ee4cb](https://github.com/mkrn/ai-game-jam-starter/tree/73c08f1ee4cb56ca602751090a1e09cf70df88b2)；[MIT 代码许可](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### 3D Lab Skills
+
+维护者：LumosLab-Innovation。固定仓库提交：[6b76a5802384](https://github.com/LumosLab-Innovation/3D-lab-skills/tree/6b76a58023842dfdea9b255b2d8fa4cd4184646b)；[GPL-3.0-only 代码许可](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。

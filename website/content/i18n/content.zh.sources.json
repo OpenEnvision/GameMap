@@ -26695,5 +26695,149 @@
     "description": "1761009babdd13395b2d7f77fef5a83be0e912589ce1df5a27d0aaacdf7d5317",
     "aiUse": "a58800840fcc16d6e591b2412b37d3f0e41a4dd5121abc74f3ec3a22df1a46b1",
     "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "paper:paper-arxiv-2608-12175": {
+    "description": "fa935fe46076ddd7df56e2435cfde0e4e043898fe7e53af658444eca60eec47d",
+    "topics": "dcef8b51029db2bbb539f7f1185832db0bb23797fef96b123dff353afadd2d4f",
+    "classification": "757461dd8e2901bd72ab4299f7f071a9f5f00082a0bc55dbc34f2c18b94bb022"
+  },
+  "paper:paper-arxiv-2601-01847": {
+    "description": "da379b43faf89654c1eae0bf96df3983d7b8359650f810501fb6eec4c0663f71",
+    "topics": "812e472f7769ef469105d4f3ad520247ab2f39e570f70849b09448041f9f28e6",
+    "classification": "2bf6c2739657ffe6f704ed6978e73d1701c45d1ef1a3197e7cdee2b971fce181"
+  },
+  "paper:paper-arxiv-2607-10408": {
+    "description": "42450ad1a422da254d25acb3101305e58e5bc98fe7c75c2f2c7e5e3362ed0785",
+    "topics": "1203cf7a30a6709301329f2aacbaf703ec54060699c3b5c14642d21a2a6e84b1",
+    "classification": "f1fa1d3c98e805c525574d5b98626834d12216a5796c189f6e95785d6b133275"
+  },
+  "paper:paper-arxiv-2103-10602": {
+    "description": "6b211ad7b4b47ac5b2c68f0e173f9bd386777419ea853647e08b92a6fe8761ca",
+    "topics": "9e4c42bc1040f189748493aa9df67e9ccef4d74dfff59ee7266b44ad47424bce",
+    "classification": "ccf4827cc7d3ad36858943ebccdfe334d923c451ac4cab11ef1827968fd5cd5b"
+  },
+  "paper:paper-arxiv-2006-01746": {
+    "description": "9a0e906e228398168ce2cac30edbe952f4b2b3008ec32402f2ef185395678962",
+    "topics": "8075cf8242e1a78f986ba4699fc4791e81697732759894d95da5be04404b1b43",
+    "classification": "60ba804b5fbb858833fc6766c448694c7260889666cf633151b375a6c31e98a3"
+  },
+  "paper:paper-arxiv-2503-12052": {
+    "description": "6846261e075c37b0b2e6da30462179dcc0b10d3b2f8926bb800bc6efcd28dc29",
+    "topics": "84f9f95e36af36f6c2b7e50b080ae27595252a6853148bb4e558e1bc9d1ebc55",
+    "classification": "7a8b5db283c0db3f70d42a6ce9d1762db941ac9030ad639311005808c93e0c26"
+  },
+  "paper:paper-arxiv-2607-04540": {
+    "description": "c5503ecb53509cd965a9dafd722e709af940a5ce84b492f468b318eac2869b6e",
+    "topics": "5b6631b15cdbdec1d2578176410899cd092a89d6b2651032b5105487f5e89480",
+    "classification": "2ac2f3a7ca134b7f519ccd6146dfaa05123f6015378251304a36f7c2e351535b"
+  },
+  "paper:paper-arxiv-2610-10539": {
+    "description": "6fd85d61e4aa94dbea04e3095b0dc498e02e3d46daf51c0a0e80044f366b1aec",
+    "topics": "00da31747ee42d68b86012e3438529e4dc37f3dbbcd7067a58766f50fa25740f",
+    "classification": "70be385c6f7cb4315844cb7df0c00ab7aadc722717322fc1c6e6167fe5fba5c0"
+  },
+  "paper:paper-arxiv-2607-03819": {
+    "description": "a460cd114848bbe7e0d140511123bbadc0d61660246c2302ee6f92e70d237f8e",
+    "topics": "952b792467bf279318318563edeca1bd238edb2e75fff81f9d0314b65e53a415",
+    "classification": "e34e1c7037278c2b54cfa50a81878764051779d23430389701175b0424433b1e"
+  },
+  "paper:paper-arxiv-2602-09713": {
+    "description": "3c9384eb8494d73ba42a4fa5d3675366c86d59aab1394042d0ec035fcd29d7b2",
+    "topics": "ceb424b4abccee7bf232f52c0e9f7945be25fd5b61b667f019c6f8e2e256b45a",
+    "classification": "b144a81897fee6da23500441585f561f7681db84dcadf827fde1148fee894276"
+  },
+  "paper:paper-arxiv-2605-14594": {
+    "description": "82c4865614284596942abccf1ccdd34de2bb257cded98146e13aa5368aa335dd",
+    "topics": "45e14a5a0ca3798c34750b0b5e257ba86532d418c3e6a0048061f051620352b5",
+    "classification": "9a9541224dd6fb8519076dd533bfebaf018c04d9922c894afefaf296e07f5d6e"
+  },
+  "paper:paper-arxiv-2609-38578": {
+    "description": "0565a71c6a16e73b3e4a7e7925204a952b3fe880d50c66e786d114e0b8b0a78e",
+    "topics": "3eec37ceda2f6a1c02f47045a41b843315b775f42da679a42aaa22137af09c97",
+    "classification": "2cd0373fd2aabd1452b6f646fe08f38754857e040c1529d6973ccca61a7f454a"
+  },
+  "paper:paper-arxiv-2011-04764": {
+    "description": "78e2aa6124bbca059c2325cf116ed224ed6cd534145627f385acbc792c9b2cf2",
+    "topics": "f830ec1fd98c6ae0ff156fea33142f7d65091e4e36d705ed658ce3b1a93a112f",
+    "classification": "8b87d0e5a4d089dad8f4a0067cefd222c0ae6a9ee1416a29c65260e87c35a359"
+  },
+  "paper:paper-arxiv-2503-11801": {
+    "description": "976ea1ad3c864f70bdd5c2c4e767917240f58de7d92a35d7461075bcab394bc4",
+    "topics": "72724be7286a9203bcc295cd935d0519a5e353d49b1af7a74f42f9bcf06d5947",
+    "classification": "6ee052c5641e3e0b9e0b65b10ec50afd4e5f888d2563b169d619200d829cc16b"
+  },
+  "resource:godot-ai-hi-godot": {
+    "summary": "8ab7de1145fa4898be859802947b60388c5225042eb86f67dca9c876b35e2ee8",
+    "detail": "b43f22c9e329e0de3d773c5595a09c1768b92b1113ced469e50a0f4563b572cb"
+  },
+  "resource:open-godot-mcp-onestep": {
+    "summary": "48d181382e32c1142eee21a5af20937eb4f390a08f9f750086f5b7b9efe9e7af",
+    "detail": "7ddd69573f912f6d5d8696f66894a8af051f12390f7e39be9d7c3b65ee17881d"
+  },
+  "resource:godot-assistant-jmsansan": {
+    "summary": "579b908ad357476cedd65f3222d6e12fdb72d3f593f3aa4c529a69da98a5302c",
+    "detail": "529fa4337cc3ff1f8e8051f09525a0efe4b1d7616f1e74d09ed3417ee23d9d15"
+  },
+  "resource:funplay-mcp-godot": {
+    "summary": "f2ba446463f0d28b01ee506902d75af444f88593b5471e4222bb8a051f65257d",
+    "detail": "94707fe087d3103604180be797119a1c684138dbfa02a2de85e48d5d1e0e81b1"
+  },
+  "resource:ai-game-jam-starter-mkrn": {
+    "summary": "04d3c34f1e9bef04aae86e1ab6b8c972f0cf84ec63da0c37d01188c0155e2855",
+    "detail": "200ff4bf5d9ad45f4cbcc568a0febc0e57d1a56fede98d1ae1b107a8c82a8c3d"
+  },
+  "resource:threejs-3d-lab-skills-lumoslab": {
+    "summary": "d30f3b93d6fabb66279b884ecf2d9d378d764e08fcba077e6bafdbe161b4bfd4",
+    "detail": "346d3c5ab0a39a1d09ea4ae2580a0be980918ea7cd9ba61d6529f5a0b0793c62"
+  },
+  "example:coinfall-pinball-darkskysnow": {
+    "description": "be24d93cc29ba1da092a1f108b3020de9e1000ac15cd86f4eb8b474e6660be40",
+    "aiUse": "4df4608078002302e176b1910fcaa07e2b3004d262fc4bd7854723a5d096742b",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:kips-pads-activeplay": {
+    "description": "b0f9e62f3e208f5c6b6ee1410a685b4044cffad0742cdf5b3b83944f2844368b",
+    "aiUse": "7931ada8008a9cd2e622fd2b41632de5853fea9978311f829ede6172e5b66fbe",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:korean-spinning-top-battle-ssjokelife": {
+    "description": "4972b76fc65ea4ccc997e5e89c39b3125ce663514bb82d50f9d97f240b5ab0b7",
+    "aiUse": "1ffec70d44ba0c744fd8671d61637c99911eee414cbd34db30a1e42f9f2c1327",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:tetherfall-steelboundstudio": {
+    "description": "cff9a8f23d20470e4025476a8bcf3e9603fee8f71a5ddaa33c236fc183180201",
+    "aiUse": "1803fdc9e293955ea7ef7faf954f7058a0e6cf6b7bec78faddaed7882e384bb8",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:snowball-arena-bpckeeeeeep-on": {
+    "description": "fe0cf773bf1da2b815637d11b40a1bb3895feb05dba15409d3765f59956f2c56",
+    "aiUse": "02c6535923c5d778483336b897437c5a71983d38eafe61c9ebb8a45d57ab0220",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:play-badminton-online-dkuang1980": {
+    "description": "fb0fb1e32d63896e5a4491b08b349184bca70bb6424bd4601c28f0aef0d79d5e",
+    "aiUse": "66b1004840a524bceafc9bcea9a7b97f2346dbb87bbefd6eae1ab6adb5543fb0",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:moxride-moxazza": {
+    "description": "3df7fbd7475c45cff407a45d3e4b326e11f20eb1679b9ffb17ade4205e0858af",
+    "aiUse": "0cf06268e30afb50ddfab2e58eee4e01eb42bca09db2f09f662a6166d4fd066f",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:moxriding-moxazza": {
+    "description": "90d9a6cae955cb3d963730ca388a3a9ad14bf89a708c8458f004b618249c01cd",
+    "aiUse": "05d1bd3df7b74d9307b908a7cda68d40e97b6353160f34f8a1a286a252cd7fb5",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:mystery-town-playableworld": {
+    "description": "8368e7a0ff91d02069a1dab373e11baea416bed1870f53780b37adaa4e1677c5",
+    "aiUse": "59408f5d113783e14540a95949c92b693a28887a4a361e0643a2d975bdb8a0fd",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:sunjing-puzzles-martindelophy": {
+    "description": "fd9917053cd09d2a29065b4f88f3ae3c49efbce3c829bbbe36214eb8d9b03fd9",
+    "aiUse": "80f5151b477659c12e064cfb065e4866172349a700d667aca18b1f040b25a668",
+    "steps": "ba0e3b07005fc552bce99dd8cc6a5953ed0df50b981d34de4b97721691d0837e"
   }
 }

@@ -16050,5 +16050,85 @@
       "查阅作者披露与原始游戏截图。",
       "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
     ]
+  },
+  "example:coinfall-pinball-darkskysnow": {
+    "description": "增量弹珠台游戏，布置装置、连锁获得虚拟金币并升级球台。",
+    "aiUse": "作者署名 Claude 协助代码、程序化 3D 模型、视觉效果及文本，由人类设计和指导。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:kips-pads-activeplay": {
+    "description": "体感 3D 街机健身游戏，在屋顶拳台内使用发光目标垫。",
+    "aiUse": "作者署名 Claude 协助代码、文字、程序化 3D 世界及声音，使用 Three.js 和 MediaPipe，作者说明这是新建 3D 版本。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:korean-spinning-top-battle-ssjokelife": {
+    "description": "受韩国传统陀螺启发的俯视街机游戏，在虚拟冰面上进行对抗。",
+    "aiUse": "作者署名 Claude 协助代码、程序绘图和合成声音，并使用 AI 测试者调优；人类指导，未独立试玩。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:tetherfall-steelboundstudio": {
+    "description": "单键太空街机解谜游戏，让猫通过纱线在行星之间摆荡，完成短关卡。",
+    "aiUse": "作者披露 AI 协助代码、图像、声音及文本，具体编程模型未确认。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:snowball-arena-bpckeeeeeep-on": {
+    "description": "Three.js 雪球淘汰街机游戏，在逐渐崩塌的六边形浮冰上展开。",
+    "aiUse": "作者说明 GPT-6 Astra 协助实现和迭代 3D 浏览器原型，包括浮冰淘汰玩法。作者列出 Three.js、原生 JavaScript 与 Web Audio。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:play-badminton-online-dkuang1980": {
+    "description": "浏览器 3D 羽毛球单打游戏，对抗 AI，作者描述有训练和锦标赛模式。",
+    "aiUse": "作者说明 GPT-6 Astra（ChatGPT）编写大部分代码，采用 Three.js 与 WebGL。锦标赛及训练模式为作者描述。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:moxride-moxazza": {
+    "description": "第三人称 3D 下坡滑板街机游戏，包含特技、轨道滑行及动量评分。",
+    "aiUse": "作者投稿说明通过 AI 提示制作受 Street Sesh 启发的游戏，并多次迭代图形；具体模型和引擎未独立确认。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:moxriding-moxazza": {
+    "description": "城市自由转向 3D 滑板街机原型，侧重限时连招及结算分数。",
+    "aiUse": "投稿者说明使用 ChatGPT 6.1 多次迭代图形，并受到 Street Sesh 启发；具体模型版本和引擎未独立确认。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:mystery-town-playableworld": {
+    "description": "紧凑 3D 环境解谜游戏，观察微缩世界并按因果顺序操纵对象。",
+    "aiUse": "作者说明 GPT-6 Astra 为主要 AI 开发工具，协助玩法、Three.js 场景、Blender 资产、视觉审阅、回归测试及关卡迭代；由人类指导。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:sunjing-puzzles-martindelophy": {
+    "description": "3D 木制解谜工坊，包含六块互锁木件及两个滑块关卡，支持合法抽取、提示和撤销。",
+    "aiUse": "作者项目记录说明 Codex 迭代协助 Three.js 程序化木材视觉、解谜规则、求解器、操作及测试；明确未确认具体模型。",
+    "steps": [
+      "查阅作者开发记录及原始游戏截图。",
+      "观察作者记录的木锁和滑块规则；未独立试玩。"
+    ]
   }
 }

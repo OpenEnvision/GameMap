@@ -7501,5 +7501,65 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "threejs-3d-lab-skills-lumoslab",
+    "name": "3D Lab Skills",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A local model-approval workflow and Three.js animation contract for coding agents.",
+    "detail": "Pinned package 0.3.0 declares GPL-3.0-only. Its procedural example requires a named morph target; the separate behavior module provides parameter changes, updates, picking and reset for the same target. Source validation and render-source heuristics are distinct from actual model quality and runtime tests. Authors describe Blender GLB interoperability but live Blender setup is unverified. Example is a mechanical deformation fixture, not validated physiology. No models, media, install, Blender or browser execution.",
+    "tags": [
+      "Three.js",
+      "Blender",
+      "Agent Skills",
+      "Morph targets"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/LumosLab-Innovation/3D-lab-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/tree/6b76a58023842dfdea9b255b2d8fa4cd4184646b"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json"
+      },
+      {
+        "label": "Pinned validate.mjs",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/validate.mjs"
+      },
+      {
+        "label": "Pinned check-threejs-lab.mjs",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/check-threejs-lab.mjs"
+      },
+      {
+        "label": "Pinned pulse-model.mjs",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-model.mjs"
+      },
+      {
+        "label": "Pinned pulse-behavior.mjs",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-behavior.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

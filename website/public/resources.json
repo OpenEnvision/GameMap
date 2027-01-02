@@ -29914,6 +29914,66 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "threejs-3d-lab-skills-lumoslab",
+    "name": "3D Lab Skills",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A local model-approval workflow and Three.js animation contract for coding agents.",
+    "detail": "Pinned package 0.3.0 declares GPL-3.0-only. Its procedural example requires a named morph target; the separate behavior module provides parameter changes, updates, picking and reset for the same target. Source validation and render-source heuristics are distinct from actual model quality and runtime tests. Authors describe Blender GLB interoperability but live Blender setup is unverified. Example is a mechanical deformation fixture, not validated physiology. No models, media, install, Blender or browser execution.",
+    "tags": [
+      "Three.js",
+      "Blender",
+      "Agent Skills",
+      "Morph targets"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/LumosLab-Innovation/3D-lab-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/tree/6b76a58023842dfdea9b255b2d8fa4cd4184646b"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json"
+      },
+      {
+        "label": "Pinned validate.mjs",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/validate.mjs"
+      },
+      {
+        "label": "Pinned check-threejs-lab.mjs",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/check-threejs-lab.mjs"
+      },
+      {
+        "label": "Pinned pulse-model.mjs",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-model.mjs"
+      },
+      {
+        "label": "Pinned pulse-behavior.mjs",
+        "url": "https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-behavior.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -44302,6 +44362,270 @@
       {
         "label": "Pinned plugin.cfg",
         "url": "https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/plugin.cfg"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-ai-hi-godot",
+    "name": "Godot AI",
+    "category": "production",
+    "type": "tool",
+    "summary": "Editor-integrated Godot MCP and AI tooling with grouped project and scene operations.",
+    "detail": "Pinned Python 4.6.8 and editor plugin configurations match. The FastMCP server registers domain tools and project/session resources, provides a capability-authenticated status probe with a tool catalog digest, and contains telemetry instrumentation. The author describes setup and testing; no download of runtime dependencies, editor connection, telemetry, or independent security/compatibility verification.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor tooling",
+      "Python"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/hi-godot/godot-ai",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/hi-godot/godot-ai/tree/584e646cd614df0a50e2e69e4bae757d0951438f"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/docs/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/LICENSE"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/pyproject.toml"
+      },
+      {
+        "label": "Pinned server.py",
+        "url": "https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/src/godot_ai/server.py"
+      },
+      {
+        "label": "Pinned plugin.cfg",
+        "url": "https://github.com/hi-godot/godot-ai/blob/584e646cd614df0a50e2e69e4bae757d0951438f/plugin/addons/godot_ai/plugin.cfg"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "open-godot-mcp-onestep",
+    "name": "Open Godot MCP",
+    "category": "production",
+    "type": "tool",
+    "summary": "Rust MCP server and Godot WebSocket bridge for editor and project operations.",
+    "detail": "Pinned Rust workspace version 0.1.2 includes JSON-RPC request routing to Godot and event forwarding; the GDScript WebSocket server receives and processes requests. The author describes undo/redo and playtesting functionality. Source inspection does not establish runtime operation, security, or compatibility; no executable downloaded or run.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Rust",
+      "Editor tooling"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/OneStepAt4time/open-godot-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/OneStepAt4time/open-godot-mcp/tree/afbf1ed18efc268dca003c692bc3331e98125ba2"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/LICENSE"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/Cargo.toml"
+      },
+      {
+        "label": "Pinned main.rs",
+        "url": "https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/crates/mcp-server/src/main.rs"
+      },
+      {
+        "label": "Pinned websocket_server.gd",
+        "url": "https://github.com/OneStepAt4time/open-godot-mcp/blob/afbf1ed18efc268dca003c692bc3331e98125ba2/godot_plugin/addons/open_godot_mcp/websocket_server.gd"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-assistant-jmsansan",
+    "name": "godot-assistant",
+    "category": "production",
+    "type": "tool",
+    "summary": "TypeScript MCP assistant for offline Godot project inspection and optional live editor or game evidence.",
+    "detail": "Pinned 1.0.0 server registers project, scene, script, API, run, visual, resource and editor tool groups. The package distinguishes local engine/file operations from optional live bridge-dependent inspection and screenshots. Author claims are not an independent runtime result; no installation, game execution, or editor alteration.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "TypeScript",
+      "QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/jmsansan/godot-assistant",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jmsansan/godot-assistant/tree/f753ed17cefb6e305c7937979a1df3c026dd72bc"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/package.json"
+      },
+      {
+        "label": "Pinned server.ts",
+        "url": "https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/src/server.ts"
+      },
+      {
+        "label": "Pinned index.ts",
+        "url": "https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/src/index.ts"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "funplay-mcp-godot",
+    "name": "Funplay MCP for Godot",
+    "category": "production",
+    "type": "tool",
+    "summary": "Embedded Godot editor MCP server for scoped scene, scripting and play-mode workflows.",
+    "detail": "Pinned 0.10.1 plugin registers an embedded server; the GDScript HTTP handler includes project-instance matching, request-origin checks and authentication functions. The project includes script execution capabilities, which are not a security guarantee. Author describes scene automation and viewport capture; no install, server start, code execution or independent security testing.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "GDScript",
+      "Editor tooling"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/FunplayAI/funplay-godot-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/FunplayAI/funplay-godot-mcp/tree/ec595d2d9b3e664bf7d15064f140f121c07e7d97"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE"
+      },
+      {
+        "label": "Pinned plugin.cfg",
+        "url": "https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/plugin.cfg"
+      },
+      {
+        "label": "Pinned funplay_mcp_server.gd",
+        "url": "https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/core/funplay_mcp_server.gd"
+      },
+      {
+        "label": "Pinned plugin.gd",
+        "url": "https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/addons/funplay_mcp/plugin.gd"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "ai-game-jam-starter-mkrn",
+    "name": "AI Game Jam Starter",
+    "category": "production",
+    "type": "tool",
+    "summary": "Three.js and Rapier template with small-game engine helpers and agent-oriented diagnostics.",
+    "detail": "Pinned 1.0.0 private project template exports camera, input, physics and animation helpers and a setup/update game loop. Its check script parses tuning data, attempts a temporary Vite build, checks asset paths and heuristically checks unimported engine identifiers; this is not a full gameplay verifier. Author describes a separate browser snapshot tool and classroom workflows. No template installation, asset retrieval, media or game execution.",
+    "tags": [
+      "Three.js",
+      "Rapier",
+      "Template",
+      "QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/mkrn/ai-game-jam-starter",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/mkrn/ai-game-jam-starter/tree/73c08f1ee4cb56ca602751090a1e09cf70df88b2"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/package.json"
+      },
+      {
+        "label": "Pinned check.mjs",
+        "url": "https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/scripts/check.mjs"
+      },
+      {
+        "label": "Pinned index.js",
+        "url": "https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/src/engine/index.js"
       }
     ],
     "year": 2026,

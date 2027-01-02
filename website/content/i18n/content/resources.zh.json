@@ -4935,5 +4935,29 @@
   "resource:gdli-tibormester": {
     "summary": "通过 CLI 观察 Godot 编辑器与游戏，结合节点引用、输入和视觉证据。",
     "detail": "固定 0.6.1 插件及 JavaScript CLI 路由编辑器和运行命令，记录运行版本、会话元数据及跟踪隐私选项。作者描述独立启用的 Evolution 插件、冻结验收标准及本地基准夹具。仅审阅源码，未连接编辑器、访问跟踪数据、自主修改、安装二进制或运行基准。"
+  },
+  "resource:godot-ai-hi-godot": {
+    "summary": "Godot 编辑器集成 MCP 与 AI 工具，按领域组织项目和场景操作。",
+    "detail": "固定 Python 4.6.8 与编辑器插件配置一致。FastMCP 服务注册领域工具与项目、会话资源，提供带工具目录摘要的能力认证状态探针，并包含遥测逻辑。作者描述安装及测试；未下载运行依赖、连接编辑器、启用遥测或独立验证安全兼容性。"
+  },
+  "resource:open-godot-mcp-onestep": {
+    "summary": "Rust MCP 服务与 Godot WebSocket 桥接器，支持编辑器和项目操作。",
+    "detail": "固定 Rust workspace 0.1.2 含到 Godot 的 JSON-RPC 请求路由及事件转发；GDScript WebSocket 服务处理请求。作者描述撤销重做和试玩功能。源码审阅不证明运行、安全或兼容性；未下载或运行可执行文件。"
+  },
+  "resource:godot-assistant-jmsansan": {
+    "summary": "TypeScript MCP 助手，用于 Godot 项目离线检查与可选实时编辑器、游戏证据。",
+    "detail": "固定 1.0.0 服务注册项目、场景、脚本、API、运行、视觉、资源及编辑器工具组。项目区分本地引擎或文件操作与依赖可选实时桥接的检查、截图。作者披露不等于独立运行结果；未安装、运行游戏或修改编辑器。"
+  },
+  "resource:funplay-mcp-godot": {
+    "summary": "Godot 编辑器内嵌 MCP 服务，覆盖场景、脚本与运行模式流程。",
+    "detail": "固定 0.10.1 插件连接内嵌服务；GDScript HTTP 处理包含项目实例匹配、请求来源检查及身份认证函数。项目包括脚本执行能力，这不意味着安全有保证。作者描述场景自动化及视口捕获；未安装、启动服务、执行代码或独立测试安全性。"
+  },
+  "resource:ai-game-jam-starter-mkrn": {
+    "summary": "Three.js 与 Rapier 游戏模板，含小游戏引擎辅助模块及面向智能体的诊断。",
+    "detail": "固定 1.0.0 私有项目模板导出相机、输入、物理与动画工具及 setup/update 循环。check 脚本解析参数、尝试临时 Vite 构建、检查资产路径并启发式检查未导入的引擎标识符；并非完整玩法验证器。作者另描述浏览器快照工具及教学流程。未安装模板、获取资产、媒体或运行游戏。"
+  },
+  "resource:threejs-3d-lab-skills-lumoslab": {
+    "summary": "面向编程智能体的本地模型审阅流程及 Three.js 动画契约。",
+    "detail": "固定 0.3.0 包声明 GPL-3.0-only。程序化示例要求指定名称的 morph target；独立行为模块对同一目标提供参数变化、更新、拾取与重置。源码校验及渲染源码启发式检查不等于模型质量或运行测试。作者描述 Blender GLB 互操作，但实时 Blender 连接未验证；示例是机械形变夹具，不是生理学实证。未获取模型、媒体，未安装、启动 Blender 或运行浏览器。"
   }
 }

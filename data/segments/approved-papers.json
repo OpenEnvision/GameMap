@@ -91281,5 +91281,1083 @@
         "Fixed paper only. Public executable code or license not confirmed; authors’ archive analysis not independently repeated. Relevant paired reporting method for agent evaluations, not production game validation."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2608-12175",
+    "title": "TGRHuman: Text-Guided Realistic 3D Human Generation via Diffusion Renderer",
+    "description": "Text-conditioned generation of explicit textured human meshes with geometry and appearance optimized separately.",
+    "authors": "Muxin Zhang, Chaohui Yu, Yuanwang Yang, Min Wei, Zhuo Su, Kun Li",
+    "year": 2026,
+    "publication": "Fundamental Research (arXiv v1 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D character assets",
+      "Mesh generation",
+      "Texture synthesis",
+      "Character rigging"
+    ],
+    "url": "https://arxiv.org/abs/2608.12175v1",
+    "arxivId": "2608.12175",
+    "pdfUrl": "https://arxiv.org/pdf/2608.12175v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2608.12175v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2608.12175v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2608.12175v1"
+      }
+    ],
+    "classification": "The pipeline estimates multi-view normals, reconstructs a mesh and acquires a texture prior using SMPL UV mapping before diffusion-based texture integration. Section 4.5 describes auto-rigging and skeletal retargeting applications. Section 5 reports blended finger/hair detail, atypical-pose artifacts and multistage latency; not a verified game-ready rig, interchangeable topology, or engine import.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2608.12175v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2608.12175v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1016/j.fmre.2026.06.019"
+        }
+      ],
+      "notes": [
+        "Reviewed fixed arXiv v1 and publisher DOI. Public author repository/implementation and its license were not confirmed. No models, images, videos, rigs or export executed. Evidence limited to paper and author-reported results."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2601-01847",
+    "title": "ESGaussianFace: Emotional and Stylized Audio-Driven Facial Animation via 3D Gaussian Splatting",
+    "description": "3D Gaussian talking-head animation with separate speech, emotion and style conditioning.",
+    "authors": "Chuhang Ma, Shuai Tan, Ye Pan, Jiaolong Yang, Xin Tong",
+    "year": 2026,
+    "publication": "IEEE Transactions on Visualization and Computer Graphics (arXiv v1 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Facial animation",
+      "3D Gaussian splatting",
+      "Emotion control",
+      "Lip synchronization"
+    ],
+    "url": "https://arxiv.org/abs/2601.01847v1",
+    "arxivId": "2601.01847",
+    "pdfUrl": "https://arxiv.org/pdf/2601.01847v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2601.01847v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2601.01847v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2601.01847v1"
+      }
+    ],
+    "classification": "Canonical head Gaussians are deformed using spatial cross-attention to speech and expression features; additional style conditioning and staged training target lip motion, emotion and appearance. Section VI limits subtle expression variation and requires a separate trained Gaussian field per character. Author-reported renderer quality is not evidence of generalized mesh or blendshape animation, streaming latency or an engine-native avatar.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2601.01847v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2601.01847v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/TVCG.2026.3651640"
+        }
+      ],
+      "notes": [
+        "Fixed arXiv v1 and IEEE DOI reviewed. No verified author code, model license, speech, audio, video, weights or execution; paper method only."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-10408",
+    "title": "GNOCHI: Generative Neural mOdel for Close Human-Human Interactions",
+    "description": "Conditional generation of a second character’s static interaction pose with inter-body penetration reduction.",
+    "authors": "Gonzalo Gómez-Nogales, Marc Comino-Trinidad, Andrés Casado-Elvira, Dan Casas",
+    "year": 2026,
+    "publication": "Computer Graphics Forum / SCA 2026 (arXiv v1 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Pose generation",
+      "Multi-character interaction",
+      "Collision awareness"
+    ],
+    "url": "https://arxiv.org/abs/2607.10408v1",
+    "arxivId": "2607.10408",
+    "pdfUrl": "https://arxiv.org/pdf/2607.10408v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2607.10408v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2607.10408v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2607.10408v1"
+      }
+    ],
+    "classification": "A conditional VAE samples plausible partner poses from a posed avatar; training augments captured contacts and refinement uses volumetric capsule proxies. The authors evaluate held-out and unfamiliar conditioning poses; unfamiliar instances lack paired ground truth. The conclusion explicitly limits the model to static poses, with no continuous collision detection, full physics, gravity balance or separate self-contact refinement. Useful for artist keyframe proposals, not a continuous interaction controller.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Author inference code",
+          "url": "https://github.com/GonzaloGNogales/gnochi",
+          "kind": "partial",
+          "license": {
+            "status": "restricted",
+            "name": "CC BY-NC-ND 4.0",
+            "url": "https://github.com/GonzaloGNogales/gnochi/blob/efa74ea727c9841a9b0d0392be4862959a001b52/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2607.10408v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2607.10408v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1111/cgf.70561"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/GonzaloGNogales/gnochi/blob/efa74ea727c9841a9b0d0392be4862959a001b52/README.md"
+        },
+        {
+          "label": "Pinned inference entry",
+          "url": "https://github.com/GonzaloGNogales/gnochi/blob/efa74ea727c9841a9b0d0392be4862959a001b52/gnochi/infer.py"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/GonzaloGNogales/gnochi/blob/efa74ea727c9841a9b0d0392be4862959a001b52/LICENSE"
+        }
+      ],
+      "notes": [
+        "Pinned infer.py and LICENSE reviewed. Code and any released weights are CC BY-NC-ND 4.0, restrict commercial use and distribution of adaptations; SMPL assets separate and not included. CLI requires weights, with optional CapFix and SMPL mesh export. No code run, weights, licensed body assets, or media accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2103-10602",
+    "title": "HeterSkinNet: A Heterogeneous Network for Skin Weights Prediction",
+    "description": "Learn skinning weights from a supplied mesh and skeleton using vertex-bone graph relationships.",
+    "authors": "Xiaoyu Pan, Jiancong Huang, Jiaming Mai, He Wang, Honglin Li, Tongkui Su, Wenjun Wang, Xiaogang Jin",
+    "year": 2021,
+    "publication": "I3D 2021 (arXiv v1 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character rigging",
+      "Skin weights",
+      "Graph neural networks",
+      "Skeletal deformation"
+    ],
+    "url": "https://arxiv.org/abs/2103.10602v1",
+    "arxivId": "2103.10602",
+    "pdfUrl": "https://arxiv.org/pdf/2103.10602v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2103.10602v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2103.10602v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2103.10602v1"
+      }
+    ],
+    "classification": "The network exchanges features between mesh vertices and bones and uses a distance tailored to the geometry to handle disconnected components and external bones. Section 5 reports evaluation on meshes with 1K–5K vertices and 10–150 bones, distance preprocessing around a minute, a fixed nearest-bone candidate limit, and ambiguous distant-bone failures. No independent evidence of scaling to modern dense production rigs.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2103.10602v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2103.10602v1"
+        },
+        {
+          "label": "ACM DOI",
+          "url": "https://doi.org/10.1145/3451262"
+        }
+      ],
+      "notes": [
+        "Fixed paper and ACM DOI reviewed; author repository with code and code license not confirmed. No dataset or rig assets, weights, animation or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2006-01746",
+    "title": "Accurate Face Rig Approximation with Deep Differential Subspace Reconstruction",
+    "description": "Approximate a complex existing character rig through learned local surface deformation and anchored reconstruction.",
+    "authors": "Steven L. Song, Weiqi Shi, Michael Reed",
+    "year": 2020,
+    "publication": "SIGGRAPH 2020 / ACM TOG (arXiv v2 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Facial rigging",
+      "Neural deformers",
+      "Subspace reconstruction",
+      "Character animation"
+    ],
+    "url": "https://arxiv.org/abs/2006.01746v2",
+    "arxivId": "2006.01746",
+    "pdfUrl": "https://arxiv.org/pdf/2006.01746v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2006.01746v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2006.01746v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2006.01746v2"
+      }
+    ],
+    "classification": "The method learns nonlinear deformation in differential coordinates and constrains reconstruction with a learned set of anchor positions, while conventional skinning handles linear motion. Authors evaluate stylized face and body rigs; the conclusion requires manually selected anchors and retraining for different rig behavior or topology. It approximates a supplied rig rather than automatically authoring one or establishing real-time engine parity.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Author research implementation",
+          "url": "https://github.com/heylenz/mlrig",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "Blue Sky Studios non-commercial license",
+            "url": "https://github.com/heylenz/mlrig/blob/05f81ec8b01ddc1a2cb53c422200a63a03b17730/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2006.01746v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2006.01746v2"
+        },
+        {
+          "label": "ACM DOI",
+          "url": "https://doi.org/10.1145/3386569.3392491"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/heylenz/mlrig/blob/05f81ec8b01ddc1a2cb53c422200a63a03b17730/README.md"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/heylenz/mlrig/blob/05f81ec8b01ddc1a2cb53c422200a63a03b17730/LICENSE"
+        },
+        {
+          "label": "Pinned MLP source",
+          "url": "https://github.com/heylenz/mlrig/blob/05f81ec8b01ddc1a2cb53c422200a63a03b17730/python/model/mlp.py"
+        },
+        {
+          "label": "Pinned Maya evaluator",
+          "url": "https://github.com/heylenz/mlrig/blob/05f81ec8b01ddc1a2cb53c422200a63a03b17730/python/neuralRig/eval/rigPoseApply.py"
+        }
+      ],
+      "notes": [
+        "Pinned author-identified repository and Blue Sky Studios license read; non-commercial research/evaluation and nonprofit media uses only, commercial rights reserved. Actual TensorFlow MLP and Maya rig-application source reviewed, no dependency, rig, plugin binary or runtime access. Production assets separate."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2503-12052",
+    "title": "A Text-to-3D Framework for Joint Generation of CG-Ready Humans and Compatible Garments",
+    "description": "Tailor combines parametric avatar generation, template-preserving garment fitting and multi-view texture synthesis.",
+    "authors": "Zhiyao Sun, Yu-Hui Wen, Ho-Jui Fang, Sheng Ye, Matthieu Lin, Tian Lv, Yong-Jin Liu",
+    "year": 2025,
+    "publication": "IEEE TVCG (2026; arXiv v3 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D character assets",
+      "Garment generation",
+      "Mesh topology",
+      "DCC pipeline"
+    ],
+    "url": "https://arxiv.org/abs/2503.12052v3",
+    "arxivId": "2503.12052",
+    "pdfUrl": "https://arxiv.org/pdf/2503.12052v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2503.12052v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2503.12052v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2503.12052v3"
+      }
+    ],
+    "classification": "An LLM decomposes descriptions into body parameters and garment templates for HumGen3D; geometry-aware optimization deforms the selected topology and multi-view diffusion produces textures. Section V limits topology-changing requests, layered garments and non-manifold details such as pockets. Author reports CG export and simulation applications, not independent game-engine import, garment physics or license validation.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project (code upcoming)",
+          "url": "https://human-tailor.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2503.12052v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2503.12052v3"
+        },
+        {
+          "label": "IEEE DOI",
+          "url": "https://doi.org/10.1109/TVCG.2026.3668900"
+        }
+      ],
+      "notes": [
+        "Reviewed arXiv v3 and author project. Code is marked upcoming for academic use, not a verified released implementation or commercial license. HumGen3D and garment templates have separate terms; no assets, videos, models or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-04540",
+    "title": "SceneFrom3D: Geometry-Conditioned Outdoor 3D Scene Generation via View Scheduling with Object-Level Control",
+    "description": "Generate outdoor Gaussian scenes from user object geometry with automatic view planning and per-object appearance control.",
+    "authors": "Geonung Kim, Jeongeun Park, Nuri Ryu, Di Liu, Sunghyun Cho",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D environment synthesis",
+      "View planning",
+      "Object-level control",
+      "Gaussian splatting"
+    ],
+    "url": "https://arxiv.org/abs/2607.04540v1",
+    "arxivId": "2607.04540",
+    "pdfUrl": "https://arxiv.org/pdf/2607.04540v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2607.04540v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2607.04540v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2607.04540v1"
+      }
+    ],
+    "classification": "A directed graph schedules anchor and interpolated views over the input layout and conditions each object with appearance and a geometry-strength setting. The authors report outdoor scene generation improvements; Section 5 warns that an anchor containing more than eight identities may fail and inconsistent shadows can remain. Output is 3DGS rather than a verified collision/navmesh or editable game-level export.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://kimgeonung.github.io/SceneFrom3D/"
+        },
+        {
+          "label": "Author repository (code coming soon)",
+          "url": "https://github.com/KIMGEONUNG/SceneFrom3D"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2607.04540v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2607.04540v1"
+        },
+        {
+          "label": "Author release statement",
+          "url": "https://github.com/KIMGEONUNG/SceneFrom3D/blob/main/README.md"
+        }
+      ],
+      "notes": [
+        "Author project and repository inspected; repository README explicitly states code release coming soon, and root contains assets/README/license but no verified implementation. Apache-2.0 applies to present repository, not unreleased code or assets; no model, data, video or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-10539",
+    "title": "Tetris3D: 3D Scene Generation With Objects That Fit Together",
+    "description": "Generate object meshes and poses for single-image reconstruction using explicit neighboring physical relationships.",
+    "authors": "Jaeyeong Kim, Jinhyuk Jang, Jongmin Lee, Kyehong Park, Seungryong Kim",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D scene reconstruction",
+      "Physical relations",
+      "Mesh generation",
+      "Object placement"
+    ],
+    "url": "https://arxiv.org/abs/2610.10539v1",
+    "arxivId": "2610.10539",
+    "pdfUrl": "https://arxiv.org/pdf/2610.10539v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2610.10539v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2610.10539v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2610.10539v1"
+      }
+    ],
+    "classification": "The model conditions object generation on previously reconstructed neighbors and estimated relations in dependency order. The authors introduce a simulated 1.2M-scene ComOb dataset and report generation and physical-stability comparisons. Appendix E explains that learned conditions do not guarantee valid physics, and depth, segmentation or relation errors can propagate in sequential generation. Not verified collision-ready or navigable game environment.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project (code soon)",
+          "url": "https://cvlab-kaist.github.io/Tetris3D/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2610.10539v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2610.10539v1"
+        }
+      ],
+      "notes": [
+        "Author project currently shows code coming soon; ComOb dataset release and license not independently confirmed. No model, data, viewer, image or runtime accessed. Treat paper claims as author reports."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-03819",
+    "title": "CGGS: Consistency-Augmented Geometric Gaussian Splatting for Ego-Centric 3D Scene Generation",
+    "description": "Text-guided egocentric scene synthesis through consistent views, depth alignment and hierarchical Gaussian refinement.",
+    "authors": "Zhenyu Sun, Xiaohan Zhang, Qi Liu, Huan Wang",
+    "year": 2026,
+    "publication": "IEEE TIP (arXiv v3 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D scene generation",
+      "Gaussian splatting",
+      "Multi-view consistency",
+      "Depth estimation"
+    ],
+    "url": "https://arxiv.org/abs/2607.03819v3",
+    "arxivId": "2607.03819",
+    "pdfUrl": "https://arxiv.org/pdf/2607.03819v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2607.03819v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2607.03819v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2607.03819v3"
+      }
+    ],
+    "classification": "The pipeline generates multi-view images, estimates a shared point cloud through optical-flow correspondences, and refines Gaussians with a mutual-information depth objective. The paper acknowledges per-scene optimization and static-scene scope. The authors’ repository documents that the released generator checkpoint differs from the Table II augmented-loss run; its reconstruction protocol and generation scoring can differ from the paper. Results are reported, not reproduced; no engine-ready mesh, navigation or physics claim.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author source release (README/license reviewed; parity unverified)",
+          "url": "https://github.com/CGGS-26/CGGS",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT for repository code; separate upstream terms",
+            "url": "https://github.com/CGGS-26/CGGS/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://cggs-26.github.io/cggs26/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2607.03819v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2607.03819v3"
+        },
+        {
+          "label": "IEEE DOI",
+          "url": "https://doi.org/10.1109/TIP.2026.3710486"
+        },
+        {
+          "label": "Author reproduction caveats",
+          "url": "https://github.com/CGGS-26/CGGS/blob/main/README.md"
+        },
+        {
+          "label": "MIT repository license",
+          "url": "https://github.com/CGGS-26/CGGS/blob/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "Public author repository lists implementation directories, README and Zhenyu Sun MIT LICENSE inspected; completeness/version parity and actual implementation files not independently verified. Original scoring code and image manifest not recovered according to README. Separate model/checkpoint/dataset and dependency terms. No code run, weights, media or data downloaded."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2602-09713",
+    "title": "Stroke3D: Lifting 2D strokes into rigged 3D model via latent diffusion models",
+    "description": "Generate articulated textured meshes conditioned on user-drawn skeleton strokes and descriptive text.",
+    "authors": "Ruisi Zhao, Haoren Zheng, Zongxin Yang, Hehe Fan, Yi Yang",
+    "year": 2026,
+    "publication": "ICLR 2026 (arXiv v2 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Rigged mesh synthesis",
+      "Sketch conditioning",
+      "Skeletal graph diffusion",
+      "Animation assets"
+    ],
+    "url": "https://arxiv.org/abs/2602.09713v2",
+    "arxivId": "2602.09713",
+    "pdfUrl": "https://arxiv.org/pdf/2602.09713v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2602.09713v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2602.09713v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method and Appendix B, E, F",
+        "url": "https://arxiv.org/html/2602.09713v2"
+      }
+    ],
+    "classification": "The method predicts a skeleton graph from sketched strokes and text, then conditions textured mesh generation on that graph and uses skeleton-mesh preference training. The authors report improved alignment and plausible skeletons; Appendix B identifies rare categories and occluded or overlapping joints as failure cases, while Appendix F notes restricted pose diversity. No independently verified animation quality or engine export.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author repository (README and directory listing reviewed)",
+          "url": "https://github.com/Whalesong-zrs/Stroke3D",
+          "kind": "implementation",
+          "license": {
+            "name": "Repository license not established; separate dataset and checkpoint terms",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://whalesong-zrs.github.io/Stroke3D_project_page/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2602.09713v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2602.09713v2"
+        },
+        {
+          "label": "Author release overview",
+          "url": "https://github.com/Whalesong-zrs/Stroke3D"
+        },
+        {
+          "label": "Author project",
+          "url": "https://whalesong-zrs.github.io/Stroke3D_project_page/"
+        }
+      ],
+      "notes": [
+        "The repository lists SkDiff as archived and unmaintained, cleaned SKDream_DPO and TextuRig utilities, and links to separately released checkpoints and data. Root listing does not show a license; individual implementation and artifact terms not independently verified. No code execution, data or weight download."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-14594",
+    "title": "TOPOS: High-Fidelity and Efficient Industry-Grade 3D Head Generation",
+    "description": "Generate a fixed-topology character head mesh and relightable UV texture from a single image.",
+    "authors": "Bojun Xiong, Zoubin Bi, Xinghui Peng, Yunmu Wang, Junchen Deng, Jun Liang, Jing Li, Bowen Cai, Huan Fu",
+    "year": 2026,
+    "publication": "arXiv technical report (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Fixed-topology head meshes",
+      "Rigging compatibility",
+      "UV texture generation",
+      "Character assets"
+    ],
+    "url": "https://arxiv.org/abs/2605.14594v1",
+    "arxivId": "2605.14594",
+    "pdfUrl": "https://arxiv.org/pdf/2605.14594v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2605.14594v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2605.14594v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3, 4.6 and conclusion",
+        "url": "https://arxiv.org/html/2605.14594v1"
+      }
+    ],
+    "classification": "A topology-specific graph decoder maps variable source meshes into a common head mesh, a conditional flow model generates geometry, and an image-editing model creates aligned UV appearance. The authors show expressions after attaching the predefined facial rig; this is not evidence of arbitrary full-body rigging or independently verified engine integration.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author repository (README and license reviewed)",
+          "url": "https://github.com/ymxbj/TOPOS",
+          "kind": "implementation",
+          "license": {
+            "name": "MIT repository code; separate upstream asset and model terms",
+            "status": "open-source",
+            "url": "https://github.com/ymxbj/TOPOS/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2605.14594v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2605.14594v1"
+        },
+        {
+          "label": "Author README",
+          "url": "https://github.com/ymxbj/TOPOS/blob/main/README.md"
+        },
+        {
+          "label": "Repository LICENSE",
+          "url": "https://github.com/ymxbj/TOPOS/blob/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "README documents training and inference code; no individual implementation execution or artifact verification. The MIT LICENSE explicitly names VAE and DiT checkpoints and bundled topology; README additionally claims coverage of Texture checkpoints and examples. Third-party asset rights and upstream MetaHuman terms not independently established, so do not infer unrestricted reuse of all assets. No model, dataset, or media downloaded."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-38578",
+    "title": "Retargeting Motions to Diverse Skeletons via Learnable Flattening",
+    "description": "Transfer motion between different humanoid skeletal topologies using a shared Transformer autoencoder trained without paired examples.",
+    "authors": "Kia-Jüng Yang, Fabian H. Sinz, Paweł A. Pierzchlewicz",
+    "year": 2026,
+    "publication": "arXiv preprint (v3)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Motion retargeting",
+      "Skeletal graph representation",
+      "Character animation",
+      "Zero-shot transfer"
+    ],
+    "url": "https://arxiv.org/abs/2609.38578v3",
+    "arxivId": "2609.38578",
+    "pdfUrl": "https://arxiv.org/pdf/2609.38578v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2609.38578v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2609.38578v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3, 4, 5",
+        "url": "https://arxiv.org/html/2609.38578v3"
+      }
+    ],
+    "classification": "The model learns a fixed-size motion representation and multiplies graph positional encodings into attention features, allowing one architecture to handle different skeletons. Authors report zero-shot improvements and direct root-trajectory prediction. Section 5 requires a T-pose rest configuration, lacks mesh-surface constraints, and notes difficulties with extra joints such as capes; foot contact quality and engine-level export are not independently validated.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author official code repository (README reviewed)",
+          "url": "https://github.com/sinzlab/retarget",
+          "kind": "implementation",
+          "license": {
+            "name": "MIT claimed in README; linked license text not accessible during review",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2609.38578v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2609.38578v3"
+        },
+        {
+          "label": "Author lab publication list",
+          "url": "https://sinzlab.org/publications.html"
+        },
+        {
+          "label": "Author source README",
+          "url": "https://github.com/sinzlab/retarget/blob/main/README.md"
+        }
+      ],
+      "notes": [
+        "README documents training, CLI, Python API and several external motion datasets; repository license file returned inaccessible, so license terms remain unverified. Dataset, checkpoint, dependency terms and released-version parity not independently confirmed; no execution, weights or media access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2011-04764",
+    "title": "Deep Reinforcement Learning for Navigation in AAA Video Games",
+    "description": "Train game-character navigation policies for large three-dimensional environments with complex traversal abilities as an alternative to hand-linked NavMeshes.",
+    "authors": "Eloi Alonso, Maxim Peter, David Goumard, Joshua Romoff",
+    "year": 2021,
+    "publication": "IJCAI 2021 (arXiv v2 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "NPC navigation",
+      "Reinforcement learning",
+      "Game traversal",
+      "NavMesh alternatives"
+    ],
+    "url": "https://arxiv.org/abs/2011.04764v2",
+    "arxivId": "2011.04764",
+    "pdfUrl": "https://arxiv.org/pdf/2011.04764v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2011.04764v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2011.04764v2"
+      },
+      {
+        "label": "IJCAI proceedings",
+        "url": "https://ijcai.org/proceedings/2021/294"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3, 4 and 5",
+        "url": "https://arxiv.org/html/2011.04764v2"
+      }
+    ],
+    "classification": "The study trains recurrent policies with local geometric observations and goal-conditioned rewards in Unity game maps. Authors report high traversal success in their evaluated scenarios, but the NavMesh comparison is qualitative and imperfect. Section 5 limits experiments to per-map training and leaves generalization to novel or dynamic maps to future work. No verified production deployment, independent engine run or released training environment.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "IJCAI proceedings",
+          "url": "https://ijcai.org/proceedings/2021/294"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2011.04764v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2011.04764v2"
+        },
+        {
+          "label": "IJCAI DOI",
+          "url": "https://doi.org/10.24963/ijcai.2021/294"
+        },
+        {
+          "label": "IJCAI proceedings",
+          "url": "https://ijcai.org/proceedings/2021/294"
+        },
+        {
+          "label": "Author publication list",
+          "url": "https://eloialonso.github.io/"
+        }
+      ],
+      "notes": [
+        "Official paper and author publication list identify the paper and demonstration video, but no author code or downloadable environments were verified. Third-party recreation is not the original implementation. Video, runtime and data not accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2503-11801",
+    "title": "Diffuse-CLoC: Guided Diffusion for Physics-based Character Look-ahead Control",
+    "description": "Generate steerable physics-based simulated character motion with joint future-state and action prediction.",
+    "authors": "Xiaoyu Huang, Takara Truong, Yunbo Zhang, Fangzhou Yu, Jean Pierre Sleiman, Jessica Hodgins, Koushil Sreenath, Farbod Farshidian",
+    "year": 2025,
+    "publication": "ACM SIGGRAPH 2025 (arXiv v3 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Physics-based motion",
+      "Diffusion control",
+      "Motion in-betweening"
+    ],
+    "url": "https://arxiv.org/abs/2503.11801v3",
+    "arxivId": "2503.11801",
+    "pdfUrl": "https://arxiv.org/pdf/2503.11801v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2503.11801v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2503.11801v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 5 and 6",
+        "url": "https://arxiv.org/html/2503.11801v3"
+      }
+    ],
+    "classification": "The study jointly predicts simulated character states and actions with a diffusion model, allowing state-space guidance for virtual movement and in-betweening. Section 6 reports guidance calibration issues, insufficient motion coverage, foot jitter, delayed responsiveness, and unresolved contact-rich interactions. Author-reported virtual character experiments are not independently reproduced or validated in game engines.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2503.11801v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2503.11801v3"
+        },
+        {
+          "label": "Publication DOI listed by arXiv",
+          "url": "https://doi.org/10.1145/3731206"
+        }
+      ],
+      "notes": [
+        "Paper and fixed manuscript reviewed. The project page was inaccessible during review; no verified public author implementation or dataset. No retry or alternate access, code execution, model, video, audio or data downloaded."
+      ]
+    }
   }
 ]
