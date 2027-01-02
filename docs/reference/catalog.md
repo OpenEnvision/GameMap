@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1132 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1137 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1132 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 170 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 271 resources
+- [5. 3D assets & animation](#3d) — 273 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 227 resources
+- [7. Game creation & design](#production) — 230 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5667,6 +5667,8 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Blender MCP Server (djeada)](https://github.com/djeada/blender-mcp-server) · 2026 | Blender MCP recipe and asset pipeline with reusable project builds and engine-oriented outputs. | Tools & platforms | Assets / Scenes / Shipping |
 | [Effigy](https://github.com/Rinellasky/effigy) · 2026 | Local versioned 3D asset pipeline with a separate backend and an MCP-facing workflow client. | Tools & platforms | Assets / Scenes / Shipping |
 | [AssetForge (InFaNsO)](https://github.com/InFaNsO/AssetForge) · 2026 | Early modular Blender asset-pipeline core with backend selection, stage provenance and validation hooks. | Tools & platforms | Assets / Testing / Shipping |
+| [DCC Buddy for Blender](https://github.com/dcc-mcp/dcc-mcp-blender) · 2026 | In-process MCP adapter for Blender mesh, material and render workflows. | Tools & platforms | Assets / Scenes / Testing |
+| [Blender MCP Studio](https://github.com/LeonardoMeng/Blender-MCP-Studio) · 2026 | Alpha character-asset workflow with motion previews and export checks. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6485,6 +6487,18 @@ Tags: `3D assets` · `MCP` · `Asset pipeline` · `Versioning`. Source reviewed:
 Pinned pipeline orders stages, records backend/validation state and distinguishes guided blocking from expert warnings; its default validator can pass and absent backends may be skipped, so successful orchestration alone is not a validated game-ready export. Author development plan places MCP in a later phase and describes optional paid model services. No model, service, asset, addon or runtime accessed.
 
 Tags: `Blender` · `Asset pipeline` · `Validation` · `Provenance`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/InFaNsO/AssetForge/tree/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd) · [Pinned README.md](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/README.md) · [Pinned LICENSE](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) · [Pinned pyproject.toml](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/pyproject.toml) · [Pinned pipeline.py](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/assetforge/core/pipeline.py) · [Pinned DEVELOPMENT_PLAN.md](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/DEVELOPMENT_PLAN.md)
+
+**[DCC Buddy for Blender](https://github.com/dcc-mcp/dcc-mcp-blender)**
+
+Pinned package 0.2.36 declares a bounded DCC core dependency and Blender adapter entry; its shared public API runs host and core compatibility gates before exporting server, readiness and project-resource functions. Source/PyPI MIT; Blender Extensions distribution and other components have separate terms. Author describes typed operations and optional script execution; no installation, assets, server or render tested.
+
+Tags: `Blender` · `MCP` · `DCC` · `Pipeline`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/dcc-mcp/dcc-mcp-blender/tree/d91bd363a49749cc7b46f433b64245bd499fc2af) · [Pinned README.md](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/README.md) · [Pinned LICENSE](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/LICENSE) · [Pinned pyproject.toml](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/pyproject.toml) · [Pinned __init__.py](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/src/dcc_mcp_blender/__init__.py) · [Pinned _public_api.py](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/src/dcc_mcp_blender/_public_api.py)
+
+**[Blender MCP Studio](https://github.com/LeonardoMeng/Blender-MCP-Studio)**
+
+Pinned alpha 0.3.0a38 package registers a FastMCP adapter with tool annotations and separate read/write/fetch paths. It exposes asset inspection, planning and character workflows; authors describe GLB/VRM round-trip validation and independent background Blender. Author platform testing is limited; separate upstream rigs, motions, online assets and dependencies retain their terms, and no rendering, model download or export was performed.
+
+Tags: `Blender` · `MCP` · `Character animation` · `GLB`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/LeonardoMeng/Blender-MCP-Studio/tree/8f763dbb068a780620a59d61d6681ec13eecb500) · [Pinned README.md](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/README.md) · [Pinned LICENSE](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE) · [Pinned pyproject.toml](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/pyproject.toml) · [Pinned server.py](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/src/blender_mcp_studio/server.py)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8873,6 +8887,9 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [DCC Buddy for Godot Engine](https://github.com/dcc-mcp/dcc-mcp-godot) · 2026 | Godot editor adapter for DCC Buddy with scene authoring and in-editor runtime inspection. | Tools & platforms | Coding / Scenes / Testing |
 | [Godot AI Workbench](https://github.com/ZemDen/godot-ai-workbench) · 2026 | Local Godot editor addon and MCP bridge with debugging and playtest helpers. | Tools & platforms | Coding / Scenes / Testing |
 | [Game Studio (danicat)](https://github.com/danicat/game-studio) · 2026 | Antigravity plugin for Go/Ebitengine games with WebAssembly playtest and sprite tooling. | Tools & platforms | Coding / Assets / Testing |
+| [Swallowtail](https://github.com/regiellis/godot-mcp-go) · 2026 | CLI-first Godot automation with optional MCP and editor/runtime communication. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot .NET MCP](https://github.com/LuoxuanLove/godot-dotnet-mcp) · 2026 | Editor-native MCP plugin for Godot 4.6+ .NET projects. | Tools & platforms | Coding / Scenes / Testing |
+| [GDLI (Godot Agent CLI)](https://github.com/tibormester/godot-agent-cli) · 2026 | CLI-driven Godot editor and game observation with node references, input and visual evidence. | Tools & platforms | Coding / Scenes / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9507,6 +9524,24 @@ Tags: `Godot` · `MCP` · `Debugger` · `Playtesting`. Source reviewed: 2027-01-
 Pinned launcher source handles plugin path resolution and process/binary launch configuration; README documents a WASM playtest pane, frame review and optional provider-backed sprite generation. Local build and hosted AI features have different requirements; provider credentials and release downloads require separate authorization. No binary, API, music, video, sprite, editor or runtime accessed.
 
 Tags: `Ebitengine` · `Go` · `WebAssembly` · `Playtesting`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/danicat/game-studio/tree/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e) · [Pinned README.md](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/README.md) · [Pinned LICENSE](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/LICENSE) · [Pinned launch.mjs](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs)
+
+**[Swallowtail](https://github.com/regiellis/godot-mcp-go)**
+
+The pinned Go entry point exposes structured output, project discovery, timeouts and direct game routing; the GDScript scene commands register inspection, creation, validation, play and save operations. The author describes scenario-based QA and session reports separately from release readiness. Formerly godot-mcp-go; actual engine, editor connection and QA results not reproduced. No binaries or third-party execution.
+
+Tags: `Godot` · `CLI` · `MCP` · `Playtest`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/regiellis/godot-mcp-go/tree/2093a142061c4cc7e2b08bae1a990c8006918f0a) · [Pinned README.md](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/README.md) · [Pinned LICENSE](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/LICENSE) · [Pinned main.go](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/cmd/swallowtail/main.go) · [Pinned scene_commands.gd](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/project/addons/swallowtail/commands/scene_commands.gd)
+
+**[Godot .NET MCP](https://github.com/LuoxuanLove/godot-dotnet-mcp)**
+
+Pinned dev-branch plugin configuration identifies version 1.3.0. The EditorPlugin and server runtime controller compose explicit service attach, configuration, lifecycle and diagnostic reporting. Author describes editor evidence, C# inspection and runtime capture; reviewed development source, not a release or independent security/compatibility test. No setup, credentials or editor writes performed.
+
+Tags: `Godot` · `MCP` · `Editor tooling` · `C#`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/LuoxuanLove/godot-dotnet-mcp/tree/74bc3a75d8ea5e6c189fc70fe2ab715392231405) · [Pinned README.md](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/README.md) · [Pinned LICENSE](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/LICENSE) · [Pinned plugin.cfg](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin.cfg) · [Pinned plugin.gd](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin.gd) · [Pinned server_runtime_controller.gd](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin/runtime/server_runtime_controller.gd)
+
+**[GDLI (Godot Agent CLI)](https://github.com/tibormester/godot-agent-cli)**
+
+Pinned plugin 0.6.1 and JavaScript CLI route editor/game verbs and track runtime revisions, session metadata and trace-privacy options. Author describes a separate opt-in Evolution add-on with frozen acceptance checks and local benchmark fixtures. This is source review only: no editor connection, trace access, autonomous modification, binary install or benchmark execution.
+
+Tags: `Godot` · `CLI` · `MCP` · `Playtesting`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/tibormester/godot-agent-cli/tree/638dd7f2a9b82e8c60e048c74a5b85f54910216c) · [Pinned README.md](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/README.md) · [Pinned LICENSE](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE) · [Pinned gdli.js](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/cli/bin/gdli.js) · [Pinned plugin.cfg](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/plugin.cfg)
 
 **[Tiled](https://www.mapeditor.org/)**
 

@@ -754,6 +754,11 @@
 | Godot AI Workbench | ZemDen | 维护者 | [一手来源](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Game Studio (danicat) | Daniela Petruzalek | 维护者 | [一手来源](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs) | 仅署名维护者 | 仅显示维护者名称 |
 | AssetForge (InFaNsO) | InFaNsO | 维护者 | [一手来源](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Swallowtail | Regi Ellis | 维护者 | [一手来源](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot .NET MCP | LuoxuanLove | 维护者 | [一手来源](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| DCC Buddy for Blender | Long Hao | 维护者 | [一手来源](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender MCP Studio | Blender-MCP-Studio contributors | 维护者 | [一手来源](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GDLI (Godot Agent CLI) | Tibor | 维护者 | [一手来源](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3740,3 +3745,23 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### AssetForge (InFaNsO)
 
 维护者：InFaNsO。固定仓库提交：[6f9daed3cdd4](https://github.com/InFaNsO/AssetForge/tree/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd)；[MIT 代码或发行许可](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Swallowtail
+
+维护者：Regi Ellis。固定仓库提交：[2093a142061c](https://github.com/regiellis/godot-mcp-go/tree/2093a142061c4cc7e2b08bae1a990c8006918f0a)；[MIT 代码许可](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot .NET MCP
+
+维护者：LuoxuanLove。固定仓库提交：[74bc3a75d8ea](https://github.com/LuoxuanLove/godot-dotnet-mcp/tree/74bc3a75d8ea5e6c189fc70fe2ab715392231405)；[MIT 代码许可](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### DCC Buddy for Blender
+
+维护者：Long Hao。固定仓库提交：[d91bd363a497](https://github.com/dcc-mcp/dcc-mcp-blender/tree/d91bd363a49749cc7b46f433b64245bd499fc2af)；[MIT 代码许可](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Blender MCP Studio
+
+维护者：Blender-MCP-Studio contributors。固定仓库提交：[8f763dbb068a](https://github.com/LeonardoMeng/Blender-MCP-Studio/tree/8f763dbb068a780620a59d61d6681ec13eecb500)；[MIT 代码许可](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### GDLI (Godot Agent CLI)
+
+维护者：Tibor。固定仓库提交：[638dd7f2a9b8](https://github.com/tibormester/godot-agent-cli/tree/638dd7f2a9b82e8c60e048c74a5b85f54910216c)；[MIT 代码许可](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。

@@ -11388,5 +11388,50 @@
     "logoSourceUrl": null,
     "notes": "Public pinned maintainer attribution and MIT software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.",
     "sha256": null
+  },
+  "swallowtail-regiellis": {
+    "organization": "Regi Ellis",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.",
+    "sha256": null
+  },
+  "godot-dotnet-mcp-luoxuanlove": {
+    "organization": "LuoxuanLove",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.",
+    "sha256": null
+  },
+  "dcc-mcp-blender-longhao": {
+    "organization": "Long Hao",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.",
+    "sha256": null
+  },
+  "blender-mcp-studio-leonardomeng": {
+    "organization": "Blender-MCP-Studio contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.",
+    "sha256": null
+  },
+  "gdli-tibormester": {
+    "organization": "Tibor",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.",
+    "sha256": null
   }
 }

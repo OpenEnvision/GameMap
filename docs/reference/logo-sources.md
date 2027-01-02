@@ -704,6 +704,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Blender MCP Server (djeada) | Adam Djellouli | creator | [Primary source](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/LICENSE) | No published project mark | Maintainer name only |
 | Effigy | SifuInTheShell | creator | [Primary source](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/LICENSE) | No published project mark | Maintainer name only |
 | AssetForge (InFaNsO) | InFaNsO | creator | [Primary source](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) | No published project mark | Maintainer name only |
+| DCC Buddy for Blender | Long Hao | creator | [Primary source](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/LICENSE) | No published project mark | Maintainer name only |
+| Blender MCP Studio | Blender-MCP-Studio contributors | creator | [Primary source](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1092,6 +1094,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | DCC Buddy for Godot Engine | loonghao | creator | [Primary source](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/LICENSE) | No published project mark | Maintainer name only |
 | Godot AI Workbench | ZemDen | creator | [Primary source](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/README.md) | No published project mark | Maintainer name only |
 | Game Studio (danicat) | Daniela Petruzalek | creator | [Primary source](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs) | No published project mark | Maintainer name only |
+| Swallowtail | Regi Ellis | creator | [Primary source](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/LICENSE) | No published project mark | Maintainer name only |
+| Godot .NET MCP | LuoxuanLove | creator | [Primary source](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/LICENSE) | No published project mark | Maintainer name only |
+| GDLI (Godot Agent CLI) | Tibor | creator | [Primary source](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -3975,6 +3980,14 @@ Public pinned maintainer attribution and MIT software/distribution license; no l
 
 Public pinned maintainer attribution and MIT software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.
 
+### DCC Buddy for Blender
+
+Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.
+
+### Blender MCP Studio
+
+Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5526,6 +5539,18 @@ Public pinned maintainer attribution and Apache-2.0 software/distribution licens
 ### Game Studio (danicat)
 
 Public pinned maintainer attribution and Apache-2.0 software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.
+
+### Swallowtail
+
+Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.
+
+### Godot .NET MCP
+
+Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.
+
+### GDLI (Godot Agent CLI)
+
+Public pinned maintainer attribution and MIT repository license; no logo, media, installation or execution. Separate upstream terms may apply.
 
 ### SWE-Game
 
