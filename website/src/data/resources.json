@@ -46663,6 +46663,260 @@
     "verified": "2027-01-02"
   },
   {
+    "id": "unreal-agent-player",
+    "name": "UnrealAgentPlayer",
+    "category": "production",
+    "type": "tool",
+    "summary": "An Unreal Editor C++ plugin and Python MCP bridge for closed-loop play testing, runtime inspection and editor-to-agent contract checks.",
+    "detail": "The pinned author documentation describes Play-In-Editor control, input injection, state and log inspection, screenshots and explicit project test helpers. The reviewed contract implementation derives expected tool signatures from plugin headers and compares against compiled Remote Control exports, including missing arguments; absent evidence is unknown rather than current. The author documents Windows-only tested support and version-skew caveats. The MIT notice credits Rei Vieira / Imagine Games, LLC. No editor, runtime, credentials or game assets accessed; author runtime claims not independently verified.",
+    "tags": [
+      "Unreal Engine",
+      "MCP",
+      "Playtesting",
+      "Contract checks",
+      "Python"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ImagineTheGames/UnrealAgentPlayer",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ImagineTheGames/UnrealAgentPlayer/tree/abac3d67db7b5fbe348e356afc4a3b1a5d612494"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/docs/capabilities.md"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/mcp-server/src/unreal_agent_player/contract.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "unity-open-mcp-alexeyperov",
+    "name": "Unity Open MCP (Alexey Perov)",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Unity editor automation bridge with typed authoring, UI inspection and reproducible playtest scenario replay.",
+    "detail": "The pinned MCP server manifest declares unity-open-mcp 1.7.2 and MIT. Documentation distinguishes live, batch and offline routes, package-dependent uGUI and Unity 6 device capabilities, and gated player-state restoration. The reviewed replay implementation replays targets by path and label without a model, checks screen expectations, optional visual diffs and console errors, and reports drift, retry outcomes and time bounds. No independent test, safety guarantee, credential handling, installation or editor execution.",
+    "tags": [
+      "Unity",
+      "MCP",
+      "Playtesting",
+      "Replay",
+      "TypeScript"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/AlexeyPerov/Unity-Open-MCP",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AlexeyPerov/Unity-Open-MCP/tree/f8d5536689154793ee0d884acce4e3716a367f57"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/mcp-server/package.json"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/docs/api/playtest.md"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/mcp-server/src/playtest/replay.ts"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "ivanmurzak-unreal-mcp",
+    "name": "Unreal MCP (Ivan Murzak)",
+    "category": "production",
+    "type": "tool",
+    "summary": "An Unreal Engine editor MCP plugin with a managed .NET bridge, Blueprint and C++ authoring, visual feedback and opt-in runtime tooling.",
+    "detail": "The pinned architecture documents a C++ editor plugin, managed .NET sidecar, cloud or self-hosted connection, and dynamic tool registration for editor authoring and observation. The reviewed ProxyTool source takes runtime schemas and dispatches calls via the sidecar; visibility is not a permission boundary. The root is Apache-2.0; pinned third-party notices explicitly identify RQL and Code-Exec as PolyForm Shield 1.0.0, not Apache-2.0, and bundled components have separate terms. No blanket open-source claim, sign-in, Fab access, installation, execution, engine/benchmark validation or credentials.",
+    "tags": [
+      "Unreal Engine",
+      "MCP",
+      "Blueprints",
+      "C++",
+      "Editor automation"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/IvanMurzak/Unreal-MCP",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/IvanMurzak/Unreal-MCP/tree/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/docs/ARCHITECTURE.md"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/bridge/src/Tools/ProxyTool.cs"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/UnrealMCP/ThirdPartyNotices.txt"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "autoplay-qa-shaun-wang",
+    "name": "AutoPlay QA",
+    "category": "production",
+    "type": "tool",
+    "summary": "An evidence-oriented AI game testing prototype pairing a model-driven tester with session recording, replay and review.",
+    "detail": "Pinned Python package version 0.1.0 and MIT license identify a prototype which uses Nemotron through Nebius. Reviewed reporting implementation loads recording events, indexes steps and compacts transitions and observation evidence; documentation describes replay and developer review. Model-service access and game-specific adapters are separate; community learning remains a stated vision, not independently verified quality improvement. No accounts, model service, installation, game runtime or audiovisual content accessed.",
+    "tags": [
+      "Game QA",
+      "Replay",
+      "Evidence",
+      "Python",
+      "AI agents"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ShaunNYC/autoplay-qa",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ShaunNYC/autoplay-qa/tree/0ebfbc77e5de4da11f655c5248bb2e06067ee741"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/LICENSE"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/pyproject.toml"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/autoplay_qa/reporting.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "openclaw-unity-plugin-tomleelive",
+    "name": "OpenClaw Unity Plugin",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Unity editor MCP bridge for inspecting scenes, assets and objects, project authoring and editor test workflows.",
+    "detail": "Pinned package declares version 1.7.0; the root license is Apache-2.0 despite a stale MIT badge in the README. Author documents Unity 2021.3+ target, tested only on Unity 6.3, and limitations of simulated input for gameplay using the legacy input system. It exposes project-changing functionality; the reviewed testing guide describes editor and UI automation, not proof of independent functional or security evaluation. No installation, editor execution, connection, credentials or game assets accessed.",
+    "tags": [
+      "Unity",
+      "MCP",
+      "Editor automation",
+      "UI testing",
+      "Game development"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/TomLeeLive/openclaw-unity-plugin",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TomLeeLive/openclaw-unity-plugin/tree/b00c8116468bd3f4fd93c22fa057e536def95992"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/LICENSE"
+      },
+      {
+        "label": "Pinned package manifest",
+        "url": "https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/package.json"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/Documentation~/TESTING.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
     "id": "swe-game",
     "name": "SWE-Game",
     "category": "production",

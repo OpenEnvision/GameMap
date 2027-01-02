@@ -26980,5 +26980,150 @@
     "description": "010588a5c4e1c0bd9dbf108722b3457f0d8973d0dcfad14fa43f5a9bc04100cb",
     "aiUse": "be272bb6b1fb37e2611fc8d41872227909621b1f250eac8ee5eeb4c4ee676e84",
     "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "paper:paper-arxiv-2608-26947": {
+    "description": "355ac39c6fe7df946dea6b3c98a102a9261f7322a10ef176c031a49010e429dc",
+    "topics": "297b71fb8c0f5ce409f5e73cd99e4b2bdae99b831c3ed824a359c6771a9e1a9b",
+    "classification": "7fafe41ae2f98c3ce85246bae4f4d2ad6902c1ee9aa554d00c0381d1b458665d"
+  },
+  "paper:paper-arxiv-2609-25741": {
+    "description": "f59e2ff5c98ed77acb3b63c2e6d310f8d822ffe79e501c6225172defff704760",
+    "topics": "4684709e105533c24caf4786ff652e72eff1bcb3e647c0c390b4495fa8b10b58",
+    "classification": "6926a7b781df77da80d057dcb13a49d533e513313b8b2d96ef427363fc16bd3f"
+  },
+  "paper:paper-arxiv-2605-20290": {
+    "description": "2aed6306e2b172e03f60aea15f95f8e0a6c09903075c2da9ee6169ec7fdf5857",
+    "topics": "7f450eb2a1763dd55a1d670771d17fcd11f956d6eae052f13ad368f6faf46c1c",
+    "classification": "6dd862e60a0b6384f0779f5d6f6562a9cc01f247f5dd8255d338929b23c9ad43"
+  },
+  "paper:paper-arxiv-2606-01649": {
+    "description": "dc6a879489e52cec1ca6ef5764555f2ecdfe0992103012136c92e0ea153ac4ee",
+    "topics": "507858e3985e7d86f174defe8c06e01466f643bc39852d5422d31bd0c6d44a69",
+    "classification": "5d2f9978f595416537f621767daf43fe89a18e8d8ec666ad20da52d1fc839ea2"
+  },
+  "paper:paper-arxiv-2507-13951": {
+    "description": "eb1230a9f98661bad24fb66f8e79927b6b3479191542d7f6da2a1cb2c6b8baed",
+    "topics": "78d7c0a60160c10cce1226e76e7fe7ebc21a3ba2ea277c3d27d7eee29d9b825e",
+    "classification": "31e46a4f41b3029b9bfc911dba47979f877a400d543bb619d53017f2cecc6a56"
+  },
+  "resource:unreal-agent-player": {
+    "summary": "14f38a5f3bfccf65076b8e87e7ce9a98f6611467fe329f29f1ac44e6e75e35ea",
+    "detail": "ca9fa886793baa07764dd82d5169412cbcda33b1dd27d614f3d3ce1aa29e18af"
+  },
+  "resource:unity-open-mcp-alexeyperov": {
+    "summary": "e5bd9e5bbbd84d40cd10a7849b4c570fe38512541c4e1a9922ed653b3c1a9a44",
+    "detail": "80e8ec065b03dce4514352a150d6b0fa8f84a201d2f13e08eee07cec8a4b0a32"
+  },
+  "resource:ivanmurzak-unreal-mcp": {
+    "summary": "e5dfa138219b15a6dcb1a9cf7cf472bd9401da1ca43ba9326cf4b8f2bfcd2b13",
+    "detail": "4c97f96853336c5e72717b79562debf55f940d0425be0b5652dc70bd3aa96e33"
+  },
+  "resource:autoplay-qa-shaun-wang": {
+    "summary": "9776664ee0394320b1cbcef5e3b5a42a1f173cb3c127e5626a07f64006d137fe",
+    "detail": "1a633899b9eda2402fa1f9ee9f0f40293d06bbb99641a70e3acd2120beba7f42"
+  },
+  "resource:openclaw-unity-plugin-tomleelive": {
+    "summary": "62f071a747e37e40e1037b643212698271296d50859fa4eb41272ffd2d181728",
+    "detail": "1a4364dc8dd1c19a3ed9f3b0401ef55cfa47b8e8c70bf5ee0caba7b87b80d1ac"
+  },
+  "example:furniture-store-simulator-infrangible-studio": {
+    "description": "b6dfe0ece49db3b7ec023e2ee9b7da2236bd55bda7cd528a0595f46545f526e7",
+    "aiUse": "6a5bf6f973af0b2007cbdc108610de92b65b7e028e20806031e51814713932f5",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:white-christmas-jele-studios": {
+    "description": "0688540c2425761dfcea202c200e2449990bd9b31a5159f794177ffb51e57036",
+    "aiUse": "efc8c93e9d4e60c14a5c3726ec79fcfce29825aeb452971088d3ba3c8bcae7bf",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:i-trust-you-buddy-vebane-studios": {
+    "description": "3cc0a08fb64e3ae9e0d5c561bf5b5d3610d3a3a1036f278ef0ae5e0379b7f368",
+    "aiUse": "013a8a6328687bf1d54916443b3b65c603167efa396360944a28e5064e0b1cec",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:kerf-sawmill-tycoon-mgdb-studio": {
+    "description": "605ddaa838e31ddeef4dc63157de05ee40f42b64a0fe547d320e3ca326553c31",
+    "aiUse": "4374f67c4a22b79f9eb1d774da076639b334ab1c49ac8ce19bc60169ea3cdc35",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:curling-stars-curling-stars-studio": {
+    "description": "4bb43b8d340b1e3c47a5fe97fd0449dd670fcb8ac65073de263a9403754aa770",
+    "aiUse": "70a8e1734ecd6092e47f2232c717f94cb0817c578f33a3984514799089f7ff8c",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:fine-dining-fraud-hesocz": {
+    "description": "bd98bd7d414295aca1ef7668348b9c38fe0d4c61b0a6172535a622412cdc4ea9",
+    "aiUse": "7197610ae2499eb0bcd345d109b9d11e7b6661868bc29667495a37f7a48c2266",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:console-dealer-odd-moon-studios": {
+    "description": "b6b573acabf762aa8fc14b627e52d8925a8fc3411dc2158b9b851796c45ddbad",
+    "aiUse": "d5e1888667e9cd2205a24fdf6f4b7e4bdd2d7e5ccd68b2c6539e8bda9638dd6a",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:game-developer-tycoon-wang-daye-studio": {
+    "description": "61bc86566ae1444c31fa527ffa02eca5f0bc98898b4385adcbc7f3f29f207523",
+    "aiUse": "67d8b0678fc24b28cedaef9a25e4a59c5c0ec50dc38e8941aae8624dcbf0b0d3",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:metal-detector-simulator-premium-ai-slop": {
+    "description": "22a6bf9ebbb594fa0d27f2123031bfdc45c8359b210b800fe5bf583458a1150c",
+    "aiUse": "268c1b2b49c1cd2f36d8e890cf1274dcc874ee43240d8f9a520bf3dd6f28e406",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:sort-sort-yokai-goosebeartoad": {
+    "description": "4c509b507c5024027f9f12efdec734e8ae6ca1a930c5a617e6ab3f998dd2c18e",
+    "aiUse": "b73a29676a6c1abb06775df1ca6386e5aa272b4b021df13b10e9a1b3ee19cc6b",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:junkyard-astronauts-muddermis": {
+    "description": "d8ebd012e190334d45f965a89f867e09317f51fc1869eacc495e9008160937e7",
+    "aiUse": "5db4987f1067d519cf88f8a95812eb1af7b94341992ee7e3e3d1bf64c46ce391",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:fall-of-zorata-indiecain": {
+    "description": "64f52bc8f0706926577c027825e809339fbeb15f415e9dbb7f569a79494e9639",
+    "aiUse": "670ae6d1b15224c5c486804b51c83cb1d727dccbf5fbb78ecfb4b87c3791037e",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:8-bitbot-demo-eike-decker": {
+    "description": "1f2fd64e189412cf11d4a5dc9fa1ddebb0afb5f24c3e1dee911c7b759e7712b8",
+    "aiUse": "977cb53305626a1d5ce35272c696e1916aa70bc17fbec03fe61371a3fa7c9db3",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:plastic-ocean-mees": {
+    "description": "15bb83767af39326572db3d68613f320a2e4d8ee419d7210a0dfe648a7d22885",
+    "aiUse": "47d0d3b6d5bc3eca19e9debff83f29deec194032566d5fa7dea71c1294c3f97c",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:dungeonator-3000-demo-makkr": {
+    "description": "2f71fef543684da8655c50498e86e05b16bac6cfffea3b041cbe33dac26c7c5d",
+    "aiUse": "59222b6dff18ccfea27da1054bc0d8062f4c784b9d25897bcd9d9aaa19a2a902",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:bottom-feeders-crab-crew-ikaika-panda": {
+    "description": "1ce4020fed3d343011afa43d6c1713d44b4cdb542238168b15ef5499d25db163",
+    "aiUse": "8d44f6a328385a2e061975c0efd9c8e28f7aff13785466250cc4bceec048e18c",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:lich-robert-w-shaw": {
+    "description": "76d7ca5d813743a60299dc6aae69a56bf90c579d2a48a8d6db976fe8d702d71f",
+    "aiUse": "92e43c733f9053768b54ba78e6dc84ecdf480904021546ce0e2bf5ad73570058",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:embersworn-hire-the-robots": {
+    "description": "39e75e9e859f042f23b251a7434a44118be8b05354671d3352b2c9b6e539fad4",
+    "aiUse": "cae07010d117abd6876e22ff57f14269998e7eafcc0c2dc7d1b96932a6fb423d",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:kegger-motley-play-studio": {
+    "description": "a08fdb8753f4d0c9dc8847e50ac6e20960564df87b06db2afb9caa60f2ea3c8b",
+    "aiUse": "3ece3133de9da8b399d949902d01c076da852fa9755cf16bbdc62f10e9ca5c1d",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
+  },
+  "example:space-supermarket-chaos-save-beyond": {
+    "description": "815caae1fb5d2441b97c40d81e0f6e4eee072a4d320344ac40cdf250383f06b4",
+    "aiUse": "d171089571f315da88ca539e7b6e8ee666ee5ab1161235d61f9ea12024991c94",
+    "steps": "50657de73042253a627079b72c09f946e0bcf1bb33591538108c9665ed5f7c98"
   }
 }

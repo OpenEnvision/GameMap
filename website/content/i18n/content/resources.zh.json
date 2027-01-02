@@ -4995,5 +4995,25 @@
   "resource:xthenyo-game-mcp": {
     "summary": "面向 Claude Code 的游戏项目脚手架，支持 Web 和 Unity 2D/3D 项目的任务与角色协调。",
     "detail": "固定仓库包清单声明 game-mcp 1.0.2 和 MIT。模板描述设计文档优先工作流及规划、工程、美术和 QA 角色；审阅的 Python MCP 任务实现检测相似标题、报告文件重叠、检查认领角色及依赖条件并要求完成前自审。文件冲突会被报告，而非全部阻止。可选供应商凭据及素材生成的能力和权利独立。未安装、访问凭据、执行或生成游戏及媒体。"
+  },
+  "resource:unreal-agent-player": {
+    "summary": "用于闭环试玩、运行状态检查和编辑器与代理契约检查的 Unreal Editor C++ 插件及 Python MCP 桥接。",
+    "detail": "固定作者文档说明编辑器内试玩控制、输入注入、状态与日志读取、截图及项目自定义测试辅助功能。审阅的契约实现从插件头文件导出预期工具签名并与编译后的 Remote Control 暴露能力比较，包括缺失参数；证据缺失为未知而非最新。作者记录仅 Windows 经测试及版本偏差限制。MIT 署名为 Rei Vieira / Imagine Games, LLC。未访问编辑器、运行时、凭据或游戏素材，作者运行声明未独立验证。"
+  },
+  "resource:unity-open-mcp-alexeyperov": {
+    "summary": "Unity 编辑器自动化桥接，支持类型化编辑、界面检查及可复现试玩场景回放。",
+    "detail": "固定 MCP 服务包声明 unity-open-mcp 1.7.2 和 MIT。文档区分在线、批处理及离线路由，注明依赖 uGUI 的能力、Unity 6 设备能力及受控玩家存档恢复。审阅的回放实现无需模型，按路径和标签重放目标，检查屏幕期待、可选视觉差异及控制台错误，并报告漂移、重试结果和时限。无独立测试、安全保证、凭据操作、安装或编辑器执行。"
+  },
+  "resource:ivanmurzak-unreal-mcp": {
+    "summary": "Unreal Engine 编辑器 MCP 插件，包含管理式 .NET 桥接、蓝图及 C++ 编写、视觉反馈和可选运行时工具。",
+    "detail": "固定架构文档描述 C++ 编辑器插件、管理式 .NET 边车、云端或自托管连接及用于编辑和观察的动态工具注册。审阅的 ProxyTool 源码接受运行时工具模式并经边车分派调用；工具可见性并不是权限边界。根许可为 Apache-2.0；固定第三方声明明确 RQL 与 Code-Exec 采用 PolyForm Shield 1.0.0 而非 Apache-2.0，捆绑组件具有独立条款。不作全面开源声明，未登录、访问 Fab、安装、执行、验证引擎或基准及操作凭据。"
+  },
+  "resource:autoplay-qa-shaun-wang": {
+    "summary": "面向证据的 AI 游戏测试原型，结合模型驱动的测试代理、会话记录、回放与审阅。",
+    "detail": "固定 Python 包版本 0.1.0 和 MIT 许可表明该原型经 Nebius 使用 Nemotron；审阅的报告实现加载记录事件、索引测试步骤及压缩转换与观察证据，文档描述回放与开发者审阅。模型服务和游戏特定适配器另有要求；社区持续学习是目标而非独立验证的质量改进。未访问账号、模型服务、安装、游戏运行时或音视频。"
+  },
+  "resource:openclaw-unity-plugin-tomleelive": {
+    "summary": "用于场景、资产及对象检查、项目编辑及编辑器测试流程的 Unity MCP 桥接。",
+    "detail": "固定包版本为 1.7.0；根许可 Apache-2.0，README 的 MIT 徽章已过时。作者注明目标 Unity 2021.3+，仅测试 Unity 6.3，并指出旧输入系统的游戏内模拟输入限制。该工具具有修改项目能力；审阅的测试指南描述编辑器与 UI 自动化，并不代表独立功能或安全评估。未安装、执行编辑器、连接服务、访问凭据或游戏素材。"
   }
 }

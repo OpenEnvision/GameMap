@@ -11568,5 +11568,50 @@
     "logoSourceUrl": null,
     "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
     "sha256": null
+  },
+  "unreal-agent-player": {
+    "organization": "ImagineTheGames",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "unity-open-mcp-alexeyperov": {
+    "organization": "Alexey Perov",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "ivanmurzak-unreal-mcp": {
+    "organization": "Ivan Murzak",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "autoplay-qa-shaun-wang": {
+    "organization": "Shaun Wang / AutoPlay QA contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "openclaw-unity-plugin-tomleelive": {
+    "organization": "TomLeeLive",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
   }
 }

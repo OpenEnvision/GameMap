@@ -92434,5 +92434,439 @@
         "The author project announced code and supplemental materials as forthcoming at review; no confirmed released implementation. Comparison scope is static interiors; two ablations are single runs and Holodeck only partially completed the comparison batch. No implementation, model, data, video or audio downloaded or executed."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2608-26947",
+    "title": "4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation",
+    "description": "Generate persistent, animated virtual environments from text, layout or images using procedural scenes, actor planning and common scene geometry for simulation.",
+    "authors": "Zehao Qi, Haochen Luo, Jia-Wang Bian, Zeyu Ma, Shuyang Sun",
+    "year": 2026,
+    "publication": "arXiv preprint (v1 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Procedural world synthesis",
+      "Dynamic scenes",
+      "Embodied simulation",
+      "OpenUSD"
+    ],
+    "url": "https://arxiv.org/abs/2608.26947v1",
+    "arxivId": "2608.26947",
+    "pdfUrl": "https://arxiv.org/pdf/2608.26947v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2608.26947v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2608.26947v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://qzephyr.github.io/4DSynth/"
+      },
+      {
+        "label": "Author source repository",
+        "url": "https://github.com/QZepHyr/4DSynth"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2608.26947v1"
+      }
+    ],
+    "classification": "The method uses persistent Stage and WorldState representations, planning of actors and cameras, and OpenUSD outputs for Isaac Sim. The authors report 122 generated indoor scenes and 333 valid navigation or manipulation tasks across 113 scenes; full task success was 13.2% for Qwen3-VL-30B and 33.3% for Gemini 3.1 Pro. Benchmark coverage is indoor and restricted to two evaluated models; dynamic pedestrians do not respond to agents. This is not independent game-engine or runtime validation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "QZepHyr/4DSynth",
+          "license": {
+            "name": "BSD-3-Clause",
+            "status": "open-source",
+            "url": "https://github.com/QZepHyr/4DSynth/blob/fafb1e1ab0563d7b004e733507f0becd991aeee3/LICENSE"
+          },
+          "url": "https://github.com/QZepHyr/4DSynth"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://qzephyr.github.io/4DSynth/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2608.26947v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2608.26947v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://qzephyr.github.io/4DSynth/"
+        },
+        {
+          "label": "Pinned implementation README",
+          "url": "https://github.com/QZepHyr/4DSynth/blob/fafb1e1ab0563d7b004e733507f0becd991aeee3/README.md"
+        },
+        {
+          "label": "Pinned source license",
+          "url": "https://github.com/QZepHyr/4DSynth/blob/fafb1e1ab0563d7b004e733507f0becd991aeee3/LICENSE"
+        }
+      ],
+      "notes": [
+        "The pinned root source license is BSD-3-Clause; separate runtime assets, model artifacts and external dependencies retain their own terms. No deployment, dependencies, data or model retrieval."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-25741",
+    "title": "Fysiverse-3D-Vision Technical Report: Generating Executable 3D Worlds from Images through Unified Spatial Reasoning",
+    "description": "Reconstruct editable indoor scenes from images and object masks by predicting coordinated 3D placement and supporting physical attributes.",
+    "authors": "Dingkang Yang, Yizhou Liu, Wendong Cheng, Zizhi Chen, Shunli Wang, Yang Liu, Hongsheng Li, Lihua Zhang",
+    "year": 2026,
+    "publication": "arXiv preprint (v1 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Image-to-3D",
+      "Spatial reasoning",
+      "Object placement",
+      "Scene reconstruction"
+    ],
+    "url": "https://arxiv.org/abs/2609.25741v1",
+    "arxivId": "2609.25741",
+    "pdfUrl": "https://arxiv.org/pdf/2609.25741v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2609.25741v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2609.25741v1"
+      },
+      {
+        "label": "Author source repository",
+        "url": "https://github.com/Fysics-AI/Fysiverse-3D-Vision"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2609.25741v1"
+      }
+    ],
+    "classification": "The approach separates object-asset generation from a geometry-and-language transformer estimating object translation, rotation and scale. Collision-aware refinement and inferred physical attributes support scene assembly. The released inference code can assemble GLB scenes from supplied assets; model dependencies and object generation are separate. No independent execution, game-level completion or engine readiness was established.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Fysics-AI/Fysiverse-3D-Vision",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/Fysics-AI/Fysiverse-3D-Vision/blob/597ae571fcef6697f825dc4d59b70ed1a7c1474d/LICENSE"
+          },
+          "url": "https://github.com/Fysics-AI/Fysiverse-3D-Vision"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2609.25741v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2609.25741v1"
+        },
+        {
+          "label": "Pinned implementation README",
+          "url": "https://github.com/Fysics-AI/Fysiverse-3D-Vision/blob/597ae571fcef6697f825dc4d59b70ed1a7c1474d/README.md"
+        },
+        {
+          "label": "Pinned source license",
+          "url": "https://github.com/Fysics-AI/Fysiverse-3D-Vision/blob/597ae571fcef6697f825dc4d59b70ed1a7c1474d/LICENSE"
+        }
+      ],
+      "notes": [
+        "Pinned README and root Apache-2.0 license cover source code; model weights and third-party projects have separate terms. No models, media or data fetched or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-20290",
+    "title": "PhysOmni: Physics-Grounded Multi-Object Scene Generation from a Single Image with Real-Time Interaction",
+    "description": "Reconstruct aligned multi-object scenes from an image and simulate physical interactions with inferred material parameters.",
+    "authors": "Xin Zhang, Yabo Chen, Yijie Fang, Wanying Qu, Haibin Huang, Chi Zhang, Feng Xu, Xuelong Li",
+    "year": 2026,
+    "publication": "arXiv preprint (v3 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Image-to-3D",
+      "Physical simulation",
+      "Multi-object scene",
+      "Interaction"
+    ],
+    "url": "https://arxiv.org/abs/2605.20290v3",
+    "arxivId": "2605.20290",
+    "pdfUrl": "https://arxiv.org/pdf/2605.20290v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2605.20290v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2605.20290v3"
+      },
+      {
+        "label": "Author project",
+        "url": "https://zephipage.github.io/PhysOmni/"
+      },
+      {
+        "label": "Author source repository",
+        "url": "https://github.com/xinzhang007/PhysOmni"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2605.20290v3"
+      }
+    ],
+    "classification": "The paper combines scene geometry and camera alignment with Genesis rigid, MPM and PBD simulation using inferred material properties, and separates offline visual refinement. The reported approximately 15 FPS on one H100 refers to the post-perception alignment simulation-render preview, not the full offline high-fidelity generation process. No implementation execution or complete-game performance was verified.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "xinzhang007/PhysOmni",
+          "license": {
+            "name": "License not established",
+            "status": "unspecified"
+          },
+          "url": "https://github.com/xinzhang007/PhysOmni"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://zephipage.github.io/PhysOmni/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2605.20290v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2605.20290v3"
+        },
+        {
+          "label": "Author project",
+          "url": "https://zephipage.github.io/PhysOmni/"
+        },
+        {
+          "label": "Pinned implementation README",
+          "url": "https://github.com/xinzhang007/PhysOmni/blob/dcfb970532a4c3a7cecced442306bbb57b21960d/README.md"
+        }
+      ],
+      "notes": [
+        "The pinned public repository contains implementation pipeline and scripts but no root license was found. Source access does not establish reuse rights. Third-party models and dependencies are not reviewed or retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2606-01649",
+    "title": "PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation",
+    "description": "Generate tabletop scenes with physics-aware placement and geometric refinement to reduce object collisions.",
+    "authors": "Weixing Chen, Zhuoqian Feng, Yang Liu, Yexin Zhang, Yifan Wen, Yinghong Liao, Weichao Qiu, Guanbin Li, Liang Lin",
+    "year": 2026,
+    "publication": "arXiv preprint (v2 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D tabletop scene",
+      "Collision-aware placement",
+      "Physical consistency",
+      "Scene generation"
+    ],
+    "url": "https://arxiv.org/abs/2606.01649v2",
+    "arxivId": "2606.01649",
+    "pdfUrl": "https://arxiv.org/pdf/2606.01649v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2606.01649v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2606.01649v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2606.01649v2"
+      }
+    ],
+    "classification": "The approach combines hierarchical bounding-box placement with differentiable signed-distance and test-time optimization. Table 10 reports strict scene-level collision rates of 81.5% for the reference and 41.6% for the proposed method (39.9 percentage points lower), or 34.1% with a 1 cm tolerance. Residual collisions and conservative box approximations in cavities remain; results concern tabletop scenes rather than full game levels. The authors’ results have not been reproduced independently.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2606.01649v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2606.01649v2"
+        }
+      ],
+      "notes": [
+        "No confirmed first-party public implementation or project was found in this review; this is not a claim that code has never been released. No implementation, model, data or media retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2507-13951",
+    "title": "Democratizing Game Modding with GenAI: A Case Study of StarCharM, a Stardew Valley Character Maker",
+    "description": "Investigate a structured human-AI authoring workflow for editable NPC mods, from character concepts to game-compatible configuration files.",
+    "authors": "Hamid Zand Miralvand, Mohammad Ronagh Nikghalb, Mohammad Darandeh, Abidullah Khan, Ian Arawjo, Jinghui Cheng",
+    "year": 2025,
+    "publication": "Proceedings of the ACM on Human-Computer Interaction 9(6), GAMES017; CHI PLAY 2025 (arXiv v1 reviewed)",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Game modding",
+      "NPC authoring",
+      "Human-AI co-creation",
+      "Structured generation"
+    ],
+    "url": "https://arxiv.org/abs/2507.13951v1",
+    "arxivId": "2507.13951",
+    "pdfUrl": "https://arxiv.org/pdf/2507.13951v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2507.13951v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2507.13951v1"
+      },
+      {
+        "label": "Published article DOI",
+        "url": "https://doi.org/10.1145/3748612"
+      },
+      {
+        "label": "Pinned author repository README",
+        "url": "https://github.com/HCDLab/StarCharM/blob/130d140e43b6442b385594eeaea29d56fb1234ba/README.md"
+      },
+      {
+        "label": "Official CHI PLAY program",
+        "url": "https://programs.sigchi.org/chiplay/2025/program/content/207525"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "System implementation, user study, and limitations",
+        "url": "https://arxiv.org/html/2507.13951v1"
+      }
+    ],
+    "classification": "The prototype stages generation of character concepts, editable traits and game-specific configuration files using GPT-4o, structured JSON and a web interface. A study of ten Stardew Valley players explored creative experience and perceptions rather than measuring general game creation quality. Participants appreciated accessibility but reported inaccurate or insufficiently rich content and concerns about originality and community dynamics. Short study duration, limited sample and no experienced mod creators among participants bound the findings. No independent execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "HCDLab/StarCharM",
+          "license": {
+            "name": "License not established",
+            "status": "unspecified"
+          },
+          "url": "https://github.com/HCDLab/StarCharM"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2507.13951v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2507.13951v1"
+        },
+        {
+          "label": "Published article DOI",
+          "url": "https://doi.org/10.1145/3748612"
+        },
+        {
+          "label": "Pinned author repository README",
+          "url": "https://github.com/HCDLab/StarCharM/blob/130d140e43b6442b385594eeaea29d56fb1234ba/README.md"
+        },
+        {
+          "label": "Official CHI PLAY program",
+          "url": "https://programs.sigchi.org/chiplay/2025/program/content/207525"
+        }
+      ],
+      "notes": [
+        "Pinned author repository and application subtree contain source code and README files, but no root or application-level license was found. Paper license and game/mod asset rights are separate. No installation, accounts, API calls, game assets, media or model retrieval."
+      ]
+    }
   }
 ]

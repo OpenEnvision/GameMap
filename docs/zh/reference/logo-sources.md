@@ -774,6 +774,11 @@
 | ref2game-godot | nik48rus | 维护者 | [一手来源](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/CHANGES.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot MCP (Vollkorn Games) | Vollkorn-Games | 维护者 | [一手来源](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Game MCP (xthenyo) | xthenyo | 维护者 | [一手来源](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| UnrealAgentPlayer | ImagineTheGames | 维护者 | [一手来源](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Open MCP (Alexey Perov) | Alexey Perov | 维护者 | [一手来源](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Unreal MCP (Ivan Murzak) | Ivan Murzak | 维护者 | [一手来源](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| AutoPlay QA | Shaun Wang / AutoPlay QA contributors | 维护者 | [一手来源](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| OpenClaw Unity Plugin | TomLeeLive | 维护者 | [一手来源](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3840,3 +3845,23 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Game MCP (xthenyo)
 
 维护者：xthenyo。固定仓库提交：[adb704be3edb](https://github.com/xthenyo/game-mcp/tree/adb704be3edbdd34a01f7a7713a243edb731b16d)；[项目文档](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md)；[MIT 许可](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/LICENSE)，Game MCP Contributors MIT 署名保留。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### UnrealAgentPlayer
+
+维护者：ImagineTheGames。固定仓库提交：[abac3d67db7b](https://github.com/ImagineTheGames/UnrealAgentPlayer/tree/abac3d67db7b5fbe348e356afc4a3b1a5d612494)；[项目文档](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/README.md)；[仓库许可](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/LICENSE)，MIT 署名 Rei Vieira / Imagine Games, LLC。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Unity Open MCP (Alexey Perov)
+
+维护者：Alexey Perov。固定仓库提交：[f8d553668915](https://github.com/AlexeyPerov/Unity-Open-MCP/tree/f8d5536689154793ee0d884acce4e3716a367f57)；[项目文档](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/README.md)；[仓库许可](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/LICENSE)，MIT 署名 Alexey Perov。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Unreal MCP (Ivan Murzak)
+
+维护者：Ivan Murzak。固定仓库提交：[e5636e5c201c](https://github.com/IvanMurzak/Unreal-MCP/tree/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d)；[项目文档](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md)；[仓库许可](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/LICENSE)，Apache-2.0 根许可；RQL 与 Code-Exec 另有 PolyForm Shield 1.0.0 条款。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### AutoPlay QA
+
+维护者：Shaun Wang / AutoPlay QA contributors。固定仓库提交：[0ebfbc77e5de](https://github.com/ShaunNYC/autoplay-qa/tree/0ebfbc77e5de4da11f655c5248bb2e06067ee741)；[项目文档](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md)；[仓库许可](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/LICENSE)，MIT，署名 AutoPlay QA contributors。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### OpenClaw Unity Plugin
+
+维护者：TomLeeLive。固定仓库提交：[b00c8116468b](https://github.com/TomLeeLive/openclaw-unity-plugin/tree/b00c8116468bd3f4fd93c22fa057e536def95992)；[项目文档](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md)；[仓库许可](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/LICENSE)，根 LICENSE Apache-2.0，README MIT 徽章与根许可不一致，以实际许可文件为准。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。

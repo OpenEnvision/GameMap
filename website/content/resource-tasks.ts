@@ -707,6 +707,11 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "ref2game-godot",
           "vollkorn-godot-mcp",
           "xthenyo-game-mcp",
+          "unreal-agent-player",
+          "unity-open-mcp-alexeyperov",
+          "ivanmurzak-unreal-mcp",
+          "autoplay-qa-shaun-wang",
+          "openclaw-unity-plugin-tomleelive",
         ],
       },
       {
