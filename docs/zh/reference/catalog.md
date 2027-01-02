@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1152 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1157 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -31,7 +31,7 @@
 - [4. 2D 美术与精灵](#2d) — 351 项资源
 - [5. 3D 资产与动画](#3d) — 274 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 240 项资源
+- [7. 游戏生成与设计](#production) — 245 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -8935,6 +8935,11 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [ref2game-godot](https://github.com/nik48rus/ref2game-godot) · 2026 | 从 MIT ref2game 技能改编的 Blender 与 Godot 3D 游戏切片工作流，包含 GLB 素材、项目模板及游戏状态 QA。 | 工具与平台 | 场景 / 美术资产 / 测试验证 |
 | [Godot MCP (Vollkorn Games)](https://github.com/Vollkorn-Games/godot-mcp) · 2026 | 基于 Coding-Solo 服务的 TypeScript Godot MCP 分支，补充交互式试玩控制、项目编写及 GUT 测试执行。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Game MCP (xthenyo)](https://github.com/xthenyo/game-mcp) · 2026 | 面向 Claude Code 的游戏项目脚手架，支持 Web 和 Unity 2D/3D 项目的任务与角色协调。 | 工具与平台 | 代码开发 / 测试验证 |
+| [UnrealAgentPlayer](https://github.com/ImagineTheGames/UnrealAgentPlayer) · 2026 | 用于闭环试玩、运行状态检查和编辑器与代理契约检查的 Unreal Editor C++ 插件及 Python MCP 桥接。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Unity Open MCP (Alexey Perov)](https://github.com/AlexeyPerov/Unity-Open-MCP) · 2026 | Unity 编辑器自动化桥接，支持类型化编辑、界面检查及可复现试玩场景回放。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Unreal MCP (Ivan Murzak)](https://github.com/IvanMurzak/Unreal-MCP) · 2026 | Unreal Engine 编辑器 MCP 插件，包含管理式 .NET 桥接、蓝图及 C++ 编写、视觉反馈和可选运行时工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [AutoPlay QA](https://github.com/ShaunNYC/autoplay-qa) · 2026 | 面向证据的 AI 游戏测试原型，结合模型驱动的测试代理、会话记录、回放与审阅。 | 工具与平台 | 测试验证 |
+| [OpenClaw Unity Plugin](https://github.com/TomLeeLive/openclaw-unity-plugin) · 2026 | 用于场景、资产及对象检查、项目编辑及编辑器测试流程的 Unity MCP 桥接。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9647,6 +9652,36 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定仓库包清单声明 game-mcp 1.0.2 和 MIT。模板描述设计文档优先工作流及规划、工程、美术和 QA 角色；审阅的 Python MCP 任务实现检测相似标题、报告文件重叠、检查认领角色及依赖条件并要求完成前自审。文件冲突会被报告，而非全部阻止。可选供应商凭据及素材生成的能力和权利独立。未安装、访问凭据、执行或生成游戏及媒体。
 
 标签: `Claude Code` · `Unity` · `MCP` · `Multi-agent` · `Project scaffolding`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/xthenyo/game-mcp/tree/adb704be3edbdd34a01f7a7713a243edb731b16d) · [Pinned project documentation](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md) · [固定版本的包清单](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/package.json) · [Pinned MIT license](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/LICENSE) · [Pinned implementation](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/templates/common/src/game_mcp/mcp_team/tools/tasks.py)
+
+**[UnrealAgentPlayer](https://github.com/ImagineTheGames/UnrealAgentPlayer)**
+
+固定作者文档说明编辑器内试玩控制、输入注入、状态与日志读取、截图及项目自定义测试辅助功能。审阅的契约实现从插件头文件导出预期工具签名并与编译后的 Remote Control 暴露能力比较，包括缺失参数；证据缺失为未知而非最新。作者记录仅 Windows 经测试及版本偏差限制。MIT 署名为 Rei Vieira / Imagine Games, LLC。未访问编辑器、运行时、凭据或游戏素材，作者运行声明未独立验证。
+
+标签: `Unreal Engine` · `MCP` · `Playtesting` · `Contract checks` · `Python`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/ImagineTheGames/UnrealAgentPlayer/tree/abac3d67db7b5fbe348e356afc4a3b1a5d612494) · [Pinned project documentation](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/README.md) · [Pinned repository license](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/LICENSE) · [Pinned implementation](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/docs/capabilities.md) · [Pinned implementation](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/mcp-server/src/unreal_agent_player/contract.py)
+
+**[Unity Open MCP (Alexey Perov)](https://github.com/AlexeyPerov/Unity-Open-MCP)**
+
+固定 MCP 服务包声明 unity-open-mcp 1.7.2 和 MIT。文档区分在线、批处理及离线路由，注明依赖 uGUI 的能力、Unity 6 设备能力及受控玩家存档恢复。审阅的回放实现无需模型，按路径和标签重放目标，检查屏幕期待、可选视觉差异及控制台错误，并报告漂移、重试结果和时限。无独立测试、安全保证、凭据操作、安装或编辑器执行。
+
+标签: `Unity` · `MCP` · `Playtesting` · `Replay` · `TypeScript`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/AlexeyPerov/Unity-Open-MCP/tree/f8d5536689154793ee0d884acce4e3716a367f57) · [Pinned project documentation](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/README.md) · [Pinned repository license](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/LICENSE) · [Pinned implementation](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/mcp-server/package.json) · [Pinned implementation](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/docs/api/playtest.md) · [Pinned implementation](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/mcp-server/src/playtest/replay.ts)
+
+**[Unreal MCP (Ivan Murzak)](https://github.com/IvanMurzak/Unreal-MCP)**
+
+固定架构文档描述 C++ 编辑器插件、管理式 .NET 边车、云端或自托管连接及用于编辑和观察的动态工具注册。审阅的 ProxyTool 源码接受运行时工具模式并经边车分派调用；工具可见性并不是权限边界。根许可为 Apache-2.0；固定第三方声明明确 RQL 与 Code-Exec 采用 PolyForm Shield 1.0.0 而非 Apache-2.0，捆绑组件具有独立条款。不作全面开源声明，未登录、访问 Fab、安装、执行、验证引擎或基准及操作凭据。
+
+标签: `Unreal Engine` · `MCP` · `Blueprints` · `C++` · `Editor automation`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/IvanMurzak/Unreal-MCP/tree/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d) · [Pinned project documentation](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md) · [Pinned repository license](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/LICENSE) · [Pinned implementation](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/docs/ARCHITECTURE.md) · [Pinned implementation](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/bridge/src/Tools/ProxyTool.cs) · [Pinned implementation](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/UnrealMCP/ThirdPartyNotices.txt)
+
+**[AutoPlay QA](https://github.com/ShaunNYC/autoplay-qa)**
+
+固定 Python 包版本 0.1.0 和 MIT 许可表明该原型经 Nebius 使用 Nemotron；审阅的报告实现加载记录事件、索引测试步骤及压缩转换与观察证据，文档描述回放与开发者审阅。模型服务和游戏特定适配器另有要求；社区持续学习是目标而非独立验证的质量改进。未访问账号、模型服务、安装、游戏运行时或音视频。
+
+标签: `Game QA` · `Replay` · `Evidence` · `Python` · `AI agents`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/ShaunNYC/autoplay-qa/tree/0ebfbc77e5de4da11f655c5248bb2e06067ee741) · [Pinned project documentation](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md) · [Pinned repository license](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/LICENSE) · [Pinned implementation](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/pyproject.toml) · [Pinned implementation](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/autoplay_qa/reporting.py)
+
+**[OpenClaw Unity Plugin](https://github.com/TomLeeLive/openclaw-unity-plugin)**
+
+固定包版本为 1.7.0；根许可 Apache-2.0，README 的 MIT 徽章已过时。作者注明目标 Unity 2021.3+，仅测试 Unity 6.3，并指出旧输入系统的游戏内模拟输入限制。该工具具有修改项目能力；审阅的测试指南描述编辑器与 UI 自动化，并不代表独立功能或安全评估。未安装、执行编辑器、连接服务、访问凭据或游戏素材。
+
+标签: `Unity` · `MCP` · `Editor automation` · `UI testing` · `Game development`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/TomLeeLive/openclaw-unity-plugin/tree/b00c8116468bd3f4fd93c22fa057e536def95992) · [Pinned project documentation](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md) · [Pinned repository license](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/LICENSE) · [固定版本的包清单](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/package.json) · [Pinned implementation](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/Documentation~/TESTING.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

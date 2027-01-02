@@ -1112,6 +1112,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | ref2game-godot | nik48rus | creator | [Primary source](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/CHANGES.md) | No published project mark | Maintainer name only |
 | Godot MCP (Vollkorn Games) | Vollkorn-Games | creator | [Primary source](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/README.md) | No published project mark | Maintainer name only |
 | Game MCP (xthenyo) | xthenyo | creator | [Primary source](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md) | No published project mark | Maintainer name only |
+| UnrealAgentPlayer | ImagineTheGames | creator | [Primary source](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/README.md) | No published project mark | Maintainer name only |
+| Unity Open MCP (Alexey Perov) | Alexey Perov | creator | [Primary source](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/README.md) | No published project mark | Maintainer name only |
+| Unreal MCP (Ivan Murzak) | Ivan Murzak | creator | [Primary source](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md) | No published project mark | Maintainer name only |
+| AutoPlay QA | Shaun Wang / AutoPlay QA contributors | creator | [Primary source](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md) | No published project mark | Maintainer name only |
+| OpenClaw Unity Plugin | TomLeeLive | creator | [Primary source](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -5624,6 +5629,26 @@ Name-only maintainer credit; pinned repository license notice retained. No logo,
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 
 ### Game MCP (xthenyo)
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### UnrealAgentPlayer
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Unity Open MCP (Alexey Perov)
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Unreal MCP (Ivan Murzak)
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### AutoPlay QA
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### OpenClaw Unity Plugin
 
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 

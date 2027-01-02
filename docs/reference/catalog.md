@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1152 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1157 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -31,7 +31,7 @@ This catalog lists **1152 resources** across game engines, assets, coding agents
 - [4. 2D art & sprites](#2d) — 351 resources
 - [5. 3D assets & animation](#3d) — 274 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 240 resources
+- [7. Game creation & design](#production) — 245 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -8935,6 +8935,11 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [ref2game-godot](https://github.com/nik48rus/ref2game-godot) · 2026 | A Blender and Godot 3D game-slice workflow adapted from the MIT ref2game skill, with authored GLB assets, project templates and measured game-state QA. | Tools & platforms | Scenes / Assets / Testing |
 | [Godot MCP (Vollkorn Games)](https://github.com/Vollkorn-Games/godot-mcp) · 2026 | A TypeScript Godot MCP fork adding interactive play-test control, project authoring and GUT test execution to the Coding-Solo server. | Tools & platforms | Coding / Scenes / Testing |
 | [Game MCP (xthenyo)](https://github.com/xthenyo/game-mcp) · 2026 | A Claude Code game-project scaffolding framework with task and role coordination for web and Unity 2D/3D projects. | Tools & platforms | Coding / Testing |
+| [UnrealAgentPlayer](https://github.com/ImagineTheGames/UnrealAgentPlayer) · 2026 | An Unreal Editor C++ plugin and Python MCP bridge for closed-loop play testing, runtime inspection and editor-to-agent contract checks. | Tools & platforms | Coding / Scenes / Testing |
+| [Unity Open MCP (Alexey Perov)](https://github.com/AlexeyPerov/Unity-Open-MCP) · 2026 | A Unity editor automation bridge with typed authoring, UI inspection and reproducible playtest scenario replay. | Tools & platforms | Coding / Scenes / Testing |
+| [Unreal MCP (Ivan Murzak)](https://github.com/IvanMurzak/Unreal-MCP) · 2026 | An Unreal Engine editor MCP plugin with a managed .NET bridge, Blueprint and C++ authoring, visual feedback and opt-in runtime tooling. | Tools & platforms | Coding / Scenes / Testing |
+| [AutoPlay QA](https://github.com/ShaunNYC/autoplay-qa) · 2026 | An evidence-oriented AI game testing prototype pairing a model-driven tester with session recording, replay and review. | Tools & platforms | Testing |
+| [OpenClaw Unity Plugin](https://github.com/TomLeeLive/openclaw-unity-plugin) · 2026 | A Unity editor MCP bridge for inspecting scenes, assets and objects, project authoring and editor test workflows. | Tools & platforms | Coding / Scenes / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9647,6 +9652,36 @@ Tags: `Godot` · `MCP` · `TypeScript` · `GUT` · `Playtesting`. Source reviewe
 The pinned repository manifest declares game-mcp version 1.0.2 and MIT. Templates describe a design-document-first workflow and roles for planning, engineering, art and QA; the reviewed Python MCP task implementation detects similar task titles, reports overlapping files, checks role and dependency conditions on claims and requires self-review for completion. File conflicts are reported, not universally prevented. Optional vendor credentials and asset generation are separate capabilities and rights. No installation, credential access, execution or game/media generation.
 
 Tags: `Claude Code` · `Unity` · `MCP` · `Multi-agent` · `Project scaffolding`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/xthenyo/game-mcp/tree/adb704be3edbdd34a01f7a7713a243edb731b16d) · [Pinned project documentation](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md) · [Pinned package manifest](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/package.json) · [Pinned MIT license](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/LICENSE) · [Pinned implementation](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/templates/common/src/game_mcp/mcp_team/tools/tasks.py)
+
+**[UnrealAgentPlayer](https://github.com/ImagineTheGames/UnrealAgentPlayer)**
+
+The pinned author documentation describes Play-In-Editor control, input injection, state and log inspection, screenshots and explicit project test helpers. The reviewed contract implementation derives expected tool signatures from plugin headers and compares against compiled Remote Control exports, including missing arguments; absent evidence is unknown rather than current. The author documents Windows-only tested support and version-skew caveats. The MIT notice credits Rei Vieira / Imagine Games, LLC. No editor, runtime, credentials or game assets accessed; author runtime claims not independently verified.
+
+Tags: `Unreal Engine` · `MCP` · `Playtesting` · `Contract checks` · `Python`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ImagineTheGames/UnrealAgentPlayer/tree/abac3d67db7b5fbe348e356afc4a3b1a5d612494) · [Pinned project documentation](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/README.md) · [Pinned repository license](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/LICENSE) · [Pinned implementation](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/docs/capabilities.md) · [Pinned implementation](https://github.com/ImagineTheGames/UnrealAgentPlayer/blob/abac3d67db7b5fbe348e356afc4a3b1a5d612494/mcp-server/src/unreal_agent_player/contract.py)
+
+**[Unity Open MCP (Alexey Perov)](https://github.com/AlexeyPerov/Unity-Open-MCP)**
+
+The pinned MCP server manifest declares unity-open-mcp 1.7.2 and MIT. Documentation distinguishes live, batch and offline routes, package-dependent uGUI and Unity 6 device capabilities, and gated player-state restoration. The reviewed replay implementation replays targets by path and label without a model, checks screen expectations, optional visual diffs and console errors, and reports drift, retry outcomes and time bounds. No independent test, safety guarantee, credential handling, installation or editor execution.
+
+Tags: `Unity` · `MCP` · `Playtesting` · `Replay` · `TypeScript`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/AlexeyPerov/Unity-Open-MCP/tree/f8d5536689154793ee0d884acce4e3716a367f57) · [Pinned project documentation](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/README.md) · [Pinned repository license](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/LICENSE) · [Pinned implementation](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/mcp-server/package.json) · [Pinned implementation](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/docs/api/playtest.md) · [Pinned implementation](https://github.com/AlexeyPerov/Unity-Open-MCP/blob/f8d5536689154793ee0d884acce4e3716a367f57/mcp-server/src/playtest/replay.ts)
+
+**[Unreal MCP (Ivan Murzak)](https://github.com/IvanMurzak/Unreal-MCP)**
+
+The pinned architecture documents a C++ editor plugin, managed .NET sidecar, cloud or self-hosted connection, and dynamic tool registration for editor authoring and observation. The reviewed ProxyTool source takes runtime schemas and dispatches calls via the sidecar; visibility is not a permission boundary. The root is Apache-2.0; pinned third-party notices explicitly identify RQL and Code-Exec as PolyForm Shield 1.0.0, not Apache-2.0, and bundled components have separate terms. No blanket open-source claim, sign-in, Fab access, installation, execution, engine/benchmark validation or credentials.
+
+Tags: `Unreal Engine` · `MCP` · `Blueprints` · `C++` · `Editor automation`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/IvanMurzak/Unreal-MCP/tree/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d) · [Pinned project documentation](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/README.md) · [Pinned repository license](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/LICENSE) · [Pinned implementation](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/docs/ARCHITECTURE.md) · [Pinned implementation](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/bridge/src/Tools/ProxyTool.cs) · [Pinned implementation](https://github.com/IvanMurzak/Unreal-MCP/blob/e5636e5c201ccd59af0d6e3ab6d2a782b80a372d/UnrealMCP/ThirdPartyNotices.txt)
+
+**[AutoPlay QA](https://github.com/ShaunNYC/autoplay-qa)**
+
+Pinned Python package version 0.1.0 and MIT license identify a prototype which uses Nemotron through Nebius. Reviewed reporting implementation loads recording events, indexes steps and compacts transitions and observation evidence; documentation describes replay and developer review. Model-service access and game-specific adapters are separate; community learning remains a stated vision, not independently verified quality improvement. No accounts, model service, installation, game runtime or audiovisual content accessed.
+
+Tags: `Game QA` · `Replay` · `Evidence` · `Python` · `AI agents`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ShaunNYC/autoplay-qa/tree/0ebfbc77e5de4da11f655c5248bb2e06067ee741) · [Pinned project documentation](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/README.md) · [Pinned repository license](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/LICENSE) · [Pinned implementation](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/pyproject.toml) · [Pinned implementation](https://github.com/ShaunNYC/autoplay-qa/blob/0ebfbc77e5de4da11f655c5248bb2e06067ee741/autoplay_qa/reporting.py)
+
+**[OpenClaw Unity Plugin](https://github.com/TomLeeLive/openclaw-unity-plugin)**
+
+Pinned package declares version 1.7.0; the root license is Apache-2.0 despite a stale MIT badge in the README. Author documents Unity 2021.3+ target, tested only on Unity 6.3, and limitations of simulated input for gameplay using the legacy input system. It exposes project-changing functionality; the reviewed testing guide describes editor and UI automation, not proof of independent functional or security evaluation. No installation, editor execution, connection, credentials or game assets accessed.
+
+Tags: `Unity` · `MCP` · `Editor automation` · `UI testing` · `Game development`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/TomLeeLive/openclaw-unity-plugin/tree/b00c8116468bd3f4fd93c22fa057e536def95992) · [Pinned project documentation](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/README.md) · [Pinned repository license](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/LICENSE) · [Pinned package manifest](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/package.json) · [Pinned implementation](https://github.com/TomLeeLive/openclaw-unity-plugin/blob/b00c8116468bd3f4fd93c22fa057e536def95992/Documentation~/TESTING.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 
