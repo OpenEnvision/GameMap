@@ -1397,5 +1397,50 @@
     ],
     "year": 2026,
     "verified": "2027-01-02"
+  },
+  {
+    "id": "human-lab-ndr3svt",
+    "name": "Human Lab",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A browser-based parametric game-character prototype with compact JSON recipes, controllable actions, body shapes and clothing.",
+    "detail": "Pinned Apache-2.0 root code and README describe a Three.js static character system created with Claude Opus 5.6, with MHR body, motion and wardrobe controls. The recipe requires the code and data and does not store dragged poses, position, current action or camera. The README lists separate terms for Meta MHR, CMU motion (no resale), MediaPipe, BodyParts3D images and Three.js; root license does not override those terms. No models, motion, images, camera, package or runtime accessed; performance and compatibility are author claims.",
+    "tags": [
+      "Three.js",
+      "Character creation",
+      "Character animation",
+      "Parametric avatars",
+      "Motion capture"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ndr3svt/humanLab",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ndr3svt/humanLab/tree/8da39571b844560aeea13fbef2a3b02ab4881acd"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/LICENSE"
+      },
+      {
+        "label": "Pinned security policy",
+        "url": "https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/SECURITY.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
   }
 ]

@@ -439,6 +439,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "monster-motion-3d-mcp",
           "mesh-wizard-millzach",
           "claude-blender-integration-rotembab",
+          "human-lab-ndr3svt",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -726,6 +727,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "codex-game-studios-webwork-rrs",
           "threejs-editor-mcp-creativedswork",
           "open-game-studio-grinzero",
+          "godot-mcp-zeegzoog",
+          "godot-mcp-akiraz1",
+          "godot-ai-mcp-event-horizon-studio",
         ],
       },
       {

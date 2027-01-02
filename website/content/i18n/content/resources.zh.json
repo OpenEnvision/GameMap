@@ -5071,5 +5071,21 @@
   "resource:toonlab-call-me-sensei": {
     "summary": "面向 Three.js 的动漫风渲染与内容集成工具库，包含可复用材质、环境及风格预设。",
     "detail": "固定 MIT npm 指南针对 0.5.1，描述 WebGPU 优先、WebGL2 回退及公开着色器与资产 API。README 明确单次提示词无法可靠生成完整精致世界，并区分本地开源与远程 Pro 流程。随包 CC0 声明不覆盖用户或第三方资产；未获取包、资产、远程服务或运行。"
+  },
+  "resource:human-lab-ndr3svt": {
+    "summary": "基于浏览器的参数化游戏角色原型，提供紧凑 JSON 配方、动作、体型和服装控制。",
+    "detail": "固定 Apache-2.0 根代码许可及 README 描述 Claude Opus 5.6 辅助开发的 Three.js 静态角色系统，包含 MHR 身体、动作及服装控制。配方需配合代码和数据使用，不保留拖动姿势、位置、当前动作或相机。README 列出 Meta MHR、CMU 动作（不得转售）、MediaPipe、BodyParts3D 图片及 Three.js 的各自条款，根许可不覆盖其他许可。未获取模型、动作、图片、相机、安装包或运行；性能及兼容性为作者主张。"
+  },
+  "resource:godot-mcp-zeegzoog": {
+    "summary": "基于 Rust 的本地 Godot MCP 桥接器，提供实时编辑器检查、场景编辑、项目操作及运行中游戏的反馈。",
+    "detail": "固定 MIT README 与安全文档描述仅本机通信、令牌认证、项目路径限制和可撤销的节点编辑；这些是作者记录的控制措施，非独立安全审计。编辑器脚本与项目构建可能执行项目代码；未安装、运行编辑器、游戏或网络服务。"
+  },
+  "resource:godot-mcp-akiraz1": {
+    "summary": "本地 Godot 4 编辑器 MCP 桥接器，结合实时场景、节点及脚本编辑与命令行项目检查。",
+    "detail": "固定 MIT 包清单标明 godot-mcp-bridge 1.1.1。README 说明本机 TCP 连接、编辑改动不进入撤销历史、缺少 LSP 诊断及无头截图局限。启动检查不等同完整静态分析；未安装、执行项目或独立安全及运行验证。"
+  },
+  "resource:godot-ai-mcp-event-horizon-studio": {
+    "summary": "Godot 编辑器端 MCP 桥接器，提供场景、资源、输入、反射及视口检查流程。",
+    "detail": "固定 MIT NPM 清单标明版本 1.1.0 及 Node 18+；README 描述编辑器上下文中的直接代码执行，以及节点编辑撤销重做支持。任意编辑器代码具有本地进程权限，仅宜在可信隔离项目评估；未安装或独立验证运行、安全、撤销或游戏表现。"
   }
 }

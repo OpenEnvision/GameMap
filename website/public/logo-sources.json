@@ -11739,5 +11739,41 @@
     "logoSourceUrl": null,
     "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
     "sha256": null
+  },
+  "human-lab-ndr3svt": {
+    "organization": "ndr3svt / Andres Villa Torres (concept)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer and concept credit; exact pinned root license and separate third-party rights caveats retained. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-mcp-zeegzoog": {
+    "organization": "Oleg Alexandrov",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-mcp-akiraz1": {
+    "organization": "godot-mcp-bridge contributors / AkiraZ1",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-ai-mcp-event-horizon-studio": {
+    "organization": "event-horizon-studio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
+    "sha256": null
   }
 }

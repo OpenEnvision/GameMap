@@ -93914,5 +93914,930 @@
         "Official repository setarehc/diffusion-motion-inbetweening pin0c58473066ef582b9464a66d5542e0d1b6ae66c8. Pinned LICENSE text is MIT, with prior authors credited, although API metadata reports NOASSERTION. README explicitly distinguishes upstream libraries and datasets with separate licenses. No weights, datasets, media, install or execution."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2105-10066",
+    "title": "A GAN-Like Approach for Physics-Based Imitation Learning and Interactive Character Control",
+    "description": "Adversarial imitation learning for physically simulated characters, with an ensemble of learned motion discriminators and user-driven transitions between separately trained controllers.",
+    "authors": "Pei Xu, Ioannis Karamouzas",
+    "year": 2021,
+    "publication": "Proceedings of the ACM on Computer Graphics and Interactive Techniques, 4(3), Article 44 (SCA 2021)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Physics-based control",
+      "Imitation learning",
+      "Reinforcement learning"
+    ],
+    "url": "https://arxiv.org/abs/2105.10066v4",
+    "arxivId": "2105.10066",
+    "pdfUrl": "https://arxiv.org/pdf/2105.10066v4",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2105.10066v4"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2105.10066v4"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3480148"
+      },
+      {
+        "label": "Author project",
+        "url": "https://motion-lab.github.io/ICCGAN/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/xupei0610/ICCGAN"
+      },
+      {
+        "label": "Pinned repository README",
+        "url": "https://github.com/xupei0610/ICCGAN/blob/39288a75287dcbf5d38c246bb02f063c5073cb12/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/xupei0610/ICCGAN/blob/39288a75287dcbf5d38c246bb02f063c5073cb12/LICENSE"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, interactive control, runtime cost and limitations",
+        "url": "https://arxiv.org/html/2105.10066v4"
+      }
+    ],
+    "classification": "Sections 4–6 describe motion imitation and controller switches in simulated characters; Table 4 reports author-measured single-policy forward time of about 190 microseconds on the stated i7-7700K/GeForce 1080Ti system, not end-to-end engine frame latency. Section 7 notes discontinuous reference motions can prevent a smooth or feasible switch, unweighted observations can misprioritize joints, and four-frame history limits complex motion diversity. No independent runtime, engine integration or generalization is established.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "xupei0610/ICCGAN",
+          "url": "https://github.com/xupei0610/ICCGAN",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/xupei0610/ICCGAN/blob/39288a75287dcbf5d38c246bb02f063c5073cb12/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://motion-lab.github.io/ICCGAN/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2105.10066v4"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2105.10066v4"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3480148"
+        },
+        {
+          "label": "Author project",
+          "url": "https://motion-lab.github.io/ICCGAN/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/xupei0610/ICCGAN"
+        },
+        {
+          "label": "Pinned repository README",
+          "url": "https://github.com/xupei0610/ICCGAN/blob/39288a75287dcbf5d38c246bb02f063c5073cb12/README.md"
+        },
+        {
+          "label": "Pinned repository license",
+          "url": "https://github.com/xupei0610/ICCGAN/blob/39288a75287dcbf5d38c246bb02f063c5073cb12/LICENSE"
+        }
+      ],
+      "notes": [
+        "Official implementation pinned at 39288a75287dcbf5d38c246bb02f063c5073cb12. Pinned root LICENSE is MIT; README marks this implementation deprecated in favor of CompositeMotion and identifies older PyTorch/PyBullet dependencies. Third-party and motion-data licenses remain separate and unverified. No source execution, installation, model weights, datasets or audio/video accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2508-08429",
+    "title": "Improving Facial Rig Semantics for Tracking and Retargeting",
+    "description": "Calibration and tracker-rig fine-tuning for preserving semantic facial animation controls when retargeting captured performance to people and stylized game characters.",
+    "authors": "Dalton Omens, Allise Thurman, Jihun Yu, Ronald Fedkiw",
+    "year": 2026,
+    "publication": "Computer Graphics Forum, e70417 (arXiv v1 2025)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Facial animation",
+      "Rig calibration",
+      "Motion retargeting",
+      "Performance capture"
+    ],
+    "url": "https://arxiv.org/abs/2508.08429v1",
+    "arxivId": "2508.08429",
+    "pdfUrl": "https://arxiv.org/pdf/2508.08429v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2508.08429v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2508.08429v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1111/cgf.70417"
+      },
+      {
+        "label": "Author project",
+        "url": "https://face-calibration.github.io/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/face-calibration/face-calibration"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2508.08429v1"
+      }
+    ],
+    "classification": "Sections 8–14 use personalized expression calibration and implicit differentiation. Section 14 uses 15 expressions on a specific game/VR character rig, without an off-the-shelf baseline; closed-source MetaHuman tracker is not used for that character example. Section 15 notes that rig-parameter optimization and hand-tuned constraints were not exhaustively evaluated. Geometry accuracy alone does not establish good control curves; no independent tracker or game-engine validation.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "face-calibration/face-calibration",
+          "url": "https://github.com/face-calibration/face-calibration",
+          "license": {
+            "name": "README reports MIT; pinned license not established, FLAME components have separate terms",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://face-calibration.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2508.08429v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2508.08429v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1111/cgf.70417"
+        },
+        {
+          "label": "Author project",
+          "url": "https://face-calibration.github.io/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/face-calibration/face-calibration"
+        }
+      ],
+      "notes": [
+        "Official author project links to the public repository. Public README states MIT for project and separate FLAME adapted code/model terms; GitHub API metadata lacked a license object and commit endpoint returned 403, so no pinned license is claimed and no retry was made. No code, media, weights or data executed or downloaded."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1905-03079",
+    "title": "Capture, Learning, and Synthesis of 3D Speaking Styles",
+    "description": "VOCA predicts facial motion from speech for a template mesh while allowing speaker-style and identity controls, relevant to dialogue animation in games.",
+    "authors": "Daniel Cudeiro, Timo Bolkart, Cassidy Laidlaw, Anurag Ranjan, Michael J. Black",
+    "year": 2019,
+    "publication": "IEEE/CVF CVPR 2019, pp. 10101–10111",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Facial animation",
+      "Speech-driven motion",
+      "Lip synchronization",
+      "Character animation"
+    ],
+    "url": "https://arxiv.org/abs/1905.03079v1",
+    "arxivId": "1905.03079",
+    "pdfUrl": "https://arxiv.org/pdf/1905.03079v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/1905.03079v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/1905.03079v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://voca.is.tue.mpg.de/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/TimoBolkart/voca"
+      },
+      {
+        "label": "Author software and dataset license",
+        "url": "https://voca.is.tue.mpg.de/license.html"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/1905.03079v1"
+      }
+    ],
+    "classification": "Sections 6–7 describe VOCASET (12 participants, 480 sequences total, not test count) and perceptual comparisons on held-out subjects. Recorded performances were preferred to predictions in 83±9% of 400 judgments. Section 8 notes weak audio correlation for head and upper-face movement, which the model does not infer adequately, and emotional speech was absent from the training corpus. Research-only terms explicitly exclude commercial use/redistribution; no model, audio, dataset or engine execution.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "TimoBolkart/voca",
+          "url": "https://github.com/TimoBolkart/voca",
+          "license": {
+            "name": "Max Planck non-commercial research, education and artistic project license",
+            "status": "restricted",
+            "url": "https://voca.is.tue.mpg.de/license.html"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://voca.is.tue.mpg.de/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/1905.03079v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/1905.03079v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://voca.is.tue.mpg.de/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/TimoBolkart/voca"
+        },
+        {
+          "label": "Author software and dataset license",
+          "url": "https://voca.is.tue.mpg.de/license.html"
+        }
+      ],
+      "notes": [
+        "Official project license covers software and datasets, limits use to non-commercial research, education or art and prohibits redistribution without permission. Public repository README links this specific license, so it is not open-source for general commercial use. Project states model/data require sign-up and agreement; none performed. No media, audio, models, dataset or code downloaded."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2103-14274",
+    "title": "Character Controllers Using Motion VAEs",
+    "description": "A learned kinematic motion prior and latent action space for goal-directed character animation, with task-specific planning and reinforcement-learning controllers.",
+    "authors": "Hung Yu Ling, Fabio Zinno, George Cheng, Michiel van de Panne",
+    "year": 2020,
+    "publication": "ACM Transactions on Graphics, 39(4), Article 40 (SIGGRAPH 2020; arXiv v1 2021)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion generation",
+      "Latent control",
+      "Reinforcement learning"
+    ],
+    "url": "https://arxiv.org/abs/2103.14274v1",
+    "arxivId": "2103.14274",
+    "pdfUrl": "https://arxiv.org/pdf/2103.14274v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2103.14274v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3386569.3392422"
+      },
+      {
+        "label": "Author project",
+        "url": "https://hungyuling.com/character-controllers-motion-vaes/"
+      },
+      {
+        "label": "Official implementation",
+        "url": "https://github.com/electronicarts/character-motion-vaes"
+      },
+      {
+        "label": "Pinned repository README",
+        "url": "https://github.com/electronicarts/character-motion-vaes/blob/3417d5b7a897d0cb222218d3bb320e76e8119274/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/electronicarts/character-motion-vaes/blob/3417d5b7a897d0cb222218d3bb320e76e8119274/LICENSE"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Abstract and method overview",
+        "url": "https://arxiv.org/abs/2103.14274v1"
+      },
+      {
+        "label": "Controller tasks and current checkpoint format",
+        "url": "https://github.com/electronicarts/character-motion-vaes/blob/3417d5b7a897d0cb222218d3bb320e76e8119274/README.md"
+      }
+    ],
+    "classification": "Author describes an autoregressive VAE for motion synthesis and separate controllers using its latent action space. Repository documents target, joystick, path-following and maze tasks in PyBullet, not a production engine integration. Original training motion data is not bundled. Fixed PDF could not be opened in this review; paper metadata, abstract, indexed text and pinned implementation documentation were reviewed, not full-paper reproduction or model evaluation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "electronicarts/character-motion-vaes",
+          "url": "https://github.com/electronicarts/character-motion-vaes",
+          "license": {
+            "name": "BSD-3-Clause",
+            "status": "open-source",
+            "url": "https://github.com/electronicarts/character-motion-vaes/blob/3417d5b7a897d0cb222218d3bb320e76e8119274/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://hungyuling.com/character-controllers-motion-vaes/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2103.14274v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3386569.3392422"
+        },
+        {
+          "label": "Author project",
+          "url": "https://hungyuling.com/character-controllers-motion-vaes/"
+        },
+        {
+          "label": "Official implementation",
+          "url": "https://github.com/electronicarts/character-motion-vaes"
+        },
+        {
+          "label": "Pinned repository README",
+          "url": "https://github.com/electronicarts/character-motion-vaes/blob/3417d5b7a897d0cb222218d3bb320e76e8119274/README.md"
+        },
+        {
+          "label": "Pinned repository license",
+          "url": "https://github.com/electronicarts/character-motion-vaes/blob/3417d5b7a897d0cb222218d3bb320e76e8119274/LICENSE"
+        }
+      ],
+      "notes": [
+        "Official repository pinned at 3417d5b7a897d0cb222218d3bb320e76e8119274. Root BSD-3-Clause LICENSE and README reviewed. README documents migration from unsafe pickled checkpoints to safetensors; old conversion executes unpickling and must not be assumed safe. Dataset, external asset and checkpoint rights remain separate and unverified. No execution, model weights, data, install, live demo or audio/video accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2407-02445",
+    "title": "Meta 3D AssetGen: Text-to-Mesh Generation with High-Quality Geometry, Texture, and PBR Materials",
+    "description": "A text- or image-conditioned 3D object mesh generator that decomposes appearance into material channels for relighting and refines texture in UV space.",
+    "authors": "Yawar Siddiqui, Tom Monnier, Filippos Kokkinos, Mahendra Kariya, Yanir Kleiman, Emilien Garreau, Oran Gafni, Natalia Neverova, Andrea Vedaldi, Roman Shapovalov, David Novotny",
+    "year": 2024,
+    "publication": "NeurIPS 2024, Advances in Neural Information Processing Systems 37, pp. 9532–9564",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D asset generation",
+      "PBR materials",
+      "Mesh reconstruction",
+      "Texture refinement"
+    ],
+    "url": "https://arxiv.org/abs/2407.02445v1",
+    "arxivId": "2407.02445",
+    "pdfUrl": "https://arxiv.org/pdf/2407.02445v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2407.02445v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2407.02445v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://assetgen.github.io/"
+      },
+      {
+        "label": "Official NeurIPS proceedings",
+        "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/123cfe7d8b7702ac97aaf4468fc05fa5-Abstract-Conference.html"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.52202/079017-0303"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and Appendix A.2",
+        "url": "https://arxiv.org/html/2407.02445v1"
+      }
+    ],
+    "classification": "The two-stage pipeline reconstructs material-aware meshes from generated multi-view imagery. Appendix A.2 reports imperfect view consistency, difficulty with thin or translucent geometry, a limited material set without emissive or ambient occlusion maps, and object-level rather than scene-level evaluation. No game-engine readiness, runtime or production asset validation has been independently established.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://assetgen.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2407.02445v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2407.02445v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://assetgen.github.io/"
+        },
+        {
+          "label": "Official NeurIPS proceedings",
+          "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/123cfe7d8b7702ac97aaf4468fc05fa5-Abstract-Conference.html"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.52202/079017-0303"
+        }
+      ],
+      "notes": [
+        "The paper, official proceedings and author project were reviewed. The project displays examples; a matching implementation repository was not identified in these sources. Website template credit is not the generation model. No code, weights, data or video acquired; commercial rights and actual inference remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2403-15009",
+    "title": "TexRO: Generating Delicate Textures of 3D Models by Recursive Optimization",
+    "description": "Texture synthesis on existing UV-mapped meshes using face-covering view selection and coarse-to-fine diffusion-based optimization.",
+    "authors": "Jinbo Wu, Xing Liu, Chenming Wu, Xiaobo Gao, Jialun Liu, Xinqi Liu, Chen Zhao, Haocheng Feng, Errui Ding, Jingdong Wang",
+    "year": 2024,
+    "publication": "arXiv technical report (March 2024)",
+    "referenceType": "technical-report",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D mesh texturing",
+      "UV textures",
+      "View selection",
+      "Diffusion models"
+    ],
+    "url": "https://arxiv.org/abs/2403.15009v1",
+    "arxivId": "2403.15009",
+    "pdfUrl": "https://arxiv.org/pdf/2403.15009v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2403.15009v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2403.15009v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://3d-aigc.github.io/TexRO/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 4–6: method, ablation and limitations",
+        "url": "https://arxiv.org/html/2403.15009v1"
+      }
+    ],
+    "classification": "The method selects viewpoints and recursively optimizes progressively higher-resolution UV textures. Section 5 evaluates view selection and noise scheduling; Section 6 explicitly requires watertight manifold input and notes errors on complex topology. Physically based material maps are future work, not delivered here. No independent texture or game-engine test.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://3d-aigc.github.io/TexRO/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2403.15009v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2403.15009v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://3d-aigc.github.io/TexRO/"
+        }
+      ],
+      "notes": [
+        "Author report and project text reviewed. The author project links paper and describes website scaffolding, but no matching implementation repository was identified in checked sources. No data, weights, generated assets or runtime acquired; individual reuse rights unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2404-09758",
+    "title": "Transforming a Non-Differentiable Rasterizer into a Differentiable One with Stochastic Gradient Estimation",
+    "description": "A per-pixel stochastic gradient method that extends an existing rasterization engine to optimize native geometry and material representations against rendering targets.",
+    "authors": "Thomas Deliot, Eric Heitz, Laurent Belcour",
+    "year": 2024,
+    "publication": "Proceedings of the ACM on Computer Graphics and Interactive Techniques 7(1), I3D 2024",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Differentiable rendering",
+      "In-engine asset optimization",
+      "Rasterization",
+      "Material estimation"
+    ],
+    "url": "https://arxiv.org/abs/2404.09758v2",
+    "arxivId": "2404.09758",
+    "pdfUrl": "https://arxiv.org/pdf/2404.09758v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2404.09758v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2404.09758v2"
+      },
+      {
+        "label": "Author project",
+        "url": "https://ggx-research.github.io/publication/2024/04/17/publication-intel-diffrast.html"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3651298"
+      },
+      {
+        "label": "Intel research overview",
+        "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/non-differentiable-to-differentiable-rasterizers.html"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 4–7: per-pixel estimator, evaluation and scope",
+        "url": "https://arxiv.org/html/2404.09758v2"
+      }
+    ],
+    "classification": "Sections 4–5 assign gradient estimates to pixels via ID and UV buffers; Section 6 evaluates several asset representations using repeated perturbed rasterizations. Section 7 frames the technique as a bridge for existing engines rather than a general replacement for specialized differentiable renderers. Reported hardware timings are optimization steps, not real-time gameplay performance. No independent engine or optimizer run.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://ggx-research.github.io/publication/2024/04/17/publication-intel-diffrast.html"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2404.09758v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2404.09758v2"
+        },
+        {
+          "label": "Author project",
+          "url": "https://ggx-research.github.io/publication/2024/04/17/publication-intel-diffrast.html"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3651298"
+        },
+        {
+          "label": "Intel research overview",
+          "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/non-differentiable-to-differentiable-rasterizers.html"
+        }
+      ],
+      "notes": [
+        "The author project links a code archive on Google Drive, which was not opened or downloaded; its file contents, availability, license and separate dependencies remain unverified. No implementation repository asserted and no native engine run, assets, model weights or video acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-34651",
+    "title": "DirectUV: Image-Conditioned UV Texture Generation with Surface-Aware Positional Encoding",
+    "description": "Image-conditioned texture diffusion in UV latent space with positional information derived from the actual mapped 3D surface, targeting coherence across chart cuts.",
+    "authors": "Jiantao Lin, Yingjie Xu, Mingzhi Sheng, Yangkai Wei, Hao Chen, Ying-Cong Chen",
+    "year": 2026,
+    "publication": "NeurIPS 2026 (arXiv v4)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "UV texture generation",
+      "Diffusion transformers",
+      "Surface-aware encoding",
+      "3D asset creation"
+    ],
+    "url": "https://arxiv.org/abs/2609.34651v4",
+    "arxivId": "2609.34651",
+    "pdfUrl": "https://arxiv.org/pdf/2609.34651v4",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2609.34651v4"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2609.34651v4"
+      },
+      {
+        "label": "Author project",
+        "url": "https://ltt-o.github.io/DirectUV.github.io/"
+      },
+      {
+        "label": "Official NeurIPS 2026 listing",
+        "url": "https://neurips.cc/Downloads/2026"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5: method, experiments and conclusion",
+        "url": "https://arxiv.org/html/2609.34651v4"
+      }
+    ],
+    "classification": "The authors replace grid-based positional encodings with UV-to-surface coordinates, including multiple spatial granularities, and report improvements on occluded surfaces. Section 5 identifies dependence on the quality of UV parameterization as an unresolved limitation. Input geometry and UV mapping are prerequisites; this is not mesh synthesis, PBR generation or an independent real-time engine test.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://ltt-o.github.io/DirectUV.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2609.34651v4"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2609.34651v4"
+        },
+        {
+          "label": "Author project",
+          "url": "https://ltt-o.github.io/DirectUV.github.io/"
+        },
+        {
+          "label": "Official NeurIPS 2026 listing",
+          "url": "https://neurips.cc/Downloads/2026"
+        }
+      ],
+      "notes": [
+        "Fixed author manuscript, author project and NeurIPS listing reviewed. The author project Code control points back to the project page, not a distinct repository; no verified implementation identified in the checked primary sources. No weights, media, data or execution accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-02507",
+    "title": "MeshQuery: Agentic Seam Planning for UV Parametrization",
+    "description": "An agentic seam-planning pipeline for production-style quad meshes using compact mesh queries, an edge-selection language and UV distortion feedback.",
+    "authors": "Marco Schouten, Arthur Roullier, Elie Michel, Ruben Wiersma, Axel Paris, Tamy Boubekeur",
+    "year": 2026,
+    "publication": "arXiv preprint (October 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "UV unwrapping",
+      "Mesh processing",
+      "Agentic workflows",
+      "Blender"
+    ],
+    "url": "https://arxiv.org/abs/2610.02507v1",
+    "arxivId": "2610.02507",
+    "pdfUrl": "https://arxiv.org/pdf/2610.02507v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2610.02507v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2610.02507v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5 and Appendix A: methods, dataset-specific results and limitations",
+        "url": "https://arxiv.org/html/2610.02507v1"
+      }
+    ],
+    "classification": "Authors evaluate 50 Substance assets and 50 Toys4K assets in Blender, using a VLM-directed seam language. Their artist study reports preference over PartUV on 80.9% of decisive professional-artist comparisons but only 53% of preferred author-method results were rated useful for starting production work. The reported workflow takes minutes, focuses on quad meshes, and excludes manual post-unwrapping relaxation and pinning. No independent agent or engine run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2610.02507v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2610.02507v1"
+        }
+      ],
+      "notes": [
+        "Checked fixed abstract and full author manuscript including experimental setup, comparison and implementation appendix. No verified official implementation link found in checked author material. The proprietary Substance library, model access and asset rights are separate, not verified; no data, media or runtime acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2504-19210",
+    "title": "FlexPara: Flexible Neural Surface Parameterization",
+    "description": "Unsupervised per-mesh neural optimization for global and multi-chart UV mappings with coordinated seam selection and chart assignments.",
+    "authors": "Yuming Zhao, Qijian Zhang, Junhui Hou, Jiazhi Xia, Wenping Wang, Ying He",
+    "year": 2025,
+    "publication": "IEEE Transactions on Pattern Analysis and Machine Intelligence (2025)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Surface parameterization",
+      "UV unwrapping",
+      "Mesh processing",
+      "Neural optimization"
+    ],
+    "url": "https://arxiv.org/abs/2504.19210v3",
+    "arxivId": "2504.19210",
+    "pdfUrl": "https://arxiv.org/pdf/2504.19210v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2504.19210v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2504.19210v3"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1109/TPAMI.2025.3628727"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/AidenZhao/FlexPara"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections III–V: method, comparative results and downstream applications",
+        "url": "https://arxiv.org/html/2504.19210v3"
+      }
+    ],
+    "classification": "The framework jointly optimizes cutting and parameterization for a single input mesh rather than predicting a ready UV layout in one forward pass. The authors compare global and multi-chart configurations and demonstrate checkerboard and texture mapping; broader 3D editing, compression and asset generation are listed as future tasks. The journal manuscript extends an earlier conference work. No independent asset pipeline or production runtime validation.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "AidenZhao/FlexPara",
+          "url": "https://github.com/AidenZhao/FlexPara",
+          "license": {
+            "name": "Root license not established; public source does not establish reuse permission",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2504.19210v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2504.19210v3"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1109/TPAMI.2025.3628727"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/AidenZhao/FlexPara"
+        }
+      ],
+      "notes": [
+        "Fixed v3 manuscript and author-linked public GitHub root and README reviewed; the repository states official implementation and lists source folders but the root listing does not show a license. No pin or reuse rights established, no code/data/weights downloaded or executed. API access block in separate tool scouting was not retried."
+      ]
+    }
   }
 ]
