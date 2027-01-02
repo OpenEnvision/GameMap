@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1202 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1206 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -27,9 +27,9 @@ This catalog lists **1202 resources** across game engines, assets, coding agents
 
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
-- [3. Engines & rendering](#engines) — 174 resources
+- [3. Engines & rendering](#engines) — 175 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 287 resources
+- [5. 3D assets & animation](#3d) — 290 resources
 - [6. Audio & voice](#audio) — 40 resources
 - [7. Game creation & design](#production) — 277 resources
 - [8. Publishing](#publishing) — 28 resources
@@ -450,6 +450,7 @@ Tags: `Unity` · `MCP` · `Game QA`. Source reviewed: 2026-12-30. Further readin
 | [Whetstone](https://github.com/galaxygaming9999-hub/whetstone) · 2026 | Browser-first WebGPU 3D game engine and editor with command-line scene checks and agent-facing tooling. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 | [Simwren](https://github.com/danjdewhurst/simwren) · 2026 | TypeScript browser-game engine with reusable rules, bot matches, replays and seeded balance checks. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 | [Susuki](https://github.com/Baylel-Games/susuki) · 2026 | Agent-oriented Rust/wgpu game engine for pixel-art sprite stacks, text-defined scenes and scripted gameplay evidence on desktop and web. | Tools & platforms | Coding / Scenes / Testing / Shipping |
+| [Fitzel](https://github.com/mpue/fitzel) · 2026 | C++20 game engine and editor with procedural geometry, animated scene objects and author-documented Lua/C# scripting and local AI assistance. | Tools & platforms | Coding / Scenes / Assets / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -543,6 +544,12 @@ Tags: `Game engine` · `TypeScript` · `Replay` · `Seeded evaluation`. Source r
 Pinned MIT Cargo package and engine library expose sprite-stack rendering, JSON levels, collision, input, UI and versioned saves. The app source distinguishes off-screen benchmarks, object-level reference comparisons and scripted stand-in players from interactive window input. CLI supports frame captures and scripted checks; ordinary gameplay and human visual review remain distinct. The author describes a prototype with four starter games, single-machine GPU benchmarks, incomplete input/lighting features and untested platforms. No build, demo, frame, audiovisual material or performance run was accessed.
 
 Tags: `Rust` · `wgpu` · `Pixel art` · `Agent workflow` · `Scripted testing`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Baylel-Games/susuki/tree/59981b09aab9ca2a9e0964467252f6c745988caf) · [Pinned README.md](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/README.md) · [Pinned code license](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE) · [Pinned Cargo.toml](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/Cargo.toml) · [Pinned src/lib.rs](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/src/lib.rs) · [Pinned src/app.rs](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/src/app.rs)
+
+**[Fitzel](https://github.com/mpue/fitzel)**
+
+Pinned procedural node source constructs meshes using typed graph nodes; animation graph header defines per-instance parameters, clip transitions and fades for model animations. It explicitly excludes blend trees, layers and subgraphs from this state machine. README describes OpenGL/Vulkan, terrain, editing, scripting, AI assistance and export; those broader features were not independently exercised. Root Unlicense reviewed; third-party dependencies, models, assets and example scenes have separate rights. No build, game run, audiovisual assets, dependency installation or performance verification.
+
+Tags: `C++` · `Game engine` · `Procedural geometry` · `Animation state machine` · `Scene editor`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/mpue/fitzel/tree/fb086b746265679ccbc820e3c7efd86eaadc0d6f) · [Pinned documentation](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/README.md) · [Pinned procedural mesh nodes](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/sandbox/src/ProcNodes.cpp) · [Pinned animation graph contract](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/sandbox/src/AnimGraph.hpp) · [Pinned Unlicense license](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/LICENSE)
 
 </details>
 
@@ -5838,6 +5845,9 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Mojulo](https://github.com/zombico/mojulo) · 2026 | A local recipe-driven 3D asset and world authoring system with MCP access and engine export paths. | Tools & platforms | Assets / Scenes / Coding |
 | [ToonLab](https://github.com/call-me-sensei-app/toonlab) · 2026 | A Three.js anime-style rendering and content-integration toolkit with reusable material, environment and style presets. | Tools & platforms | Assets / Scenes / Coding |
 | [Human Lab](https://github.com/ndr3svt/humanLab) · 2026 | A browser-based parametric game-character prototype with compact JSON recipes, controllable actions, body shapes and clothing. | Tools & platforms | Assets / Scenes / Coding |
+| [Mixamo LLM Mocap](https://github.com/squall01337/mixamo-llm-mocap) · 2026 | A scriptable motion capture and retargeting pipeline for applying estimated motion from a locked-camera video to Mixamo-compatible Blender rigs. | Tools & platforms | Assets / Scenes |
+| [AutoTPose](https://github.com/4onstudios/AutoTPose) · 2026 | A Blender humanoid T-pose normalization utility with bone-name and hierarchy heuristics and a documented headless reporting workflow for animation preparation. | Tools & platforms | Assets / Scenes |
+| [BlendCap](https://github.com/Arcomade/BlendCap) · 2026 | A Blender video-to-animation performance capture add-on with public GPL source and a separately sold supported build. | Tools & platforms | Assets / Scenes |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | Versioned text-to-model generation with separate geometry and texture seeds. | Tools & platforms | Assets |
 | [Adobe Mixamo](https://www.mixamo.com/) | Automatically rigs humanoid characters and transfers motion-library animations to models for game asset workflows. | Tools & platforms | Assets |
 | [Blockbench](https://blockbench.net/) | Model, texture and animate low-poly 3D props and characters in a desktop or browser editor. | Tools & platforms | Assets |
@@ -7735,6 +7745,24 @@ Tags: `Three.js` · `Toon shading` · `WebGPU` · `Materials` · `Style presets`
 Pinned Apache-2.0 root code and README describe a Three.js static character system created with Claude Opus 5.6, with MHR body, motion and wardrobe controls. The recipe requires the code and data and does not store dragged poses, position, current action or camera. The README lists separate terms for Meta MHR, CMU motion (no resale), MediaPipe, BodyParts3D images and Three.js; root license does not override those terms. No models, motion, images, camera, package or runtime accessed; performance and compatibility are author claims.
 
 Tags: `Three.js` · `Character creation` · `Character animation` · `Parametric avatars` · `Motion capture`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ndr3svt/humanLab/tree/8da39571b844560aeea13fbef2a3b02ab4881acd) · [Pinned project documentation](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md) · [Pinned repository license](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/LICENSE) · [Pinned security policy](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/SECURITY.md)
+
+**[Mixamo LLM Mocap](https://github.com/squall01337/mixamo-llm-mocap)**
+
+Pinned source includes a headless Blender path to export rest-bone matrices and bulk-key quaternion curves with root translation from an NPZ motion file. Missing bones are skipped with a warning, and non-root translations are zeroed. Documentation distinguishes the newer SMPL-X rotation workflow from the older landmark/MCP path. MIT covers repository software, not Adobe Mixamo characters, separately licensed GVHMR checkpoints, or the registration-gated SMPL-X model; verify terms and rig compatibility separately. No dependencies, media, models, native execution or runtime quality independently tested.
+
+Tags: `Blender` · `Animation retargeting` · `Motion capture` · `Mixamo` · `Agent workflow`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/squall01337/mixamo-llm-mocap/tree/da5e7cc48557f0272832429a8df3fbf2b3c1273d) · [Pinned documentation](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/docs/PIPELINE.md) · [Pinned headless motion script](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/pipeline/bl_motion.py) · [Pinned MIT and third-party notes](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/LICENSE)
+
+**[AutoTPose](https://github.com/4onstudios/AutoTPose)**
+
+Pinned MIT repository code detects armatures, scores upper-arm names or geometry, and attempts to align arm and forearm chains relative to the shoulder axis. The script defaults to pose-only; baking a new rest pose is destructive and can alter existing animations. The standalone script does not rig an unrigged mesh, and palm roll is not guaranteed to match an engine-specific bind pose. README separately describes a project-local auto-rig backend, not independently verified. No model assets, external dependencies, execution or compatibility tests performed.
+
+Tags: `Blender` · `Character rigging` · `T-pose normalization` · `Animation retargeting` · `Pipeline automation`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/4onstudios/AutoTPose/tree/572adcf4182ee1fe7927369e8be4e895d7ef362d) · [Pinned documentation](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/README.md) · [Pinned pose normalization script](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/auto_t_pose.py) · [Pinned MIT license](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/LICENSE)
+
+**[BlendCap](https://github.com/Arcomade/BlendCap)**
+
+Pinned capture code loads SAM 3D Body, person detection and field-of-view estimation, tracks people and interpolates sampled poses. The README describes BVH retargeting, face and hand capture, cleanup and multi-camera support. The public source build is unsupported; the paid build adds installer and model access. Author documents Blender 4.2+, Windows/Linux, roughly 32 GB storage and separate model/dependency licenses including AGPL YOLO11 and Meta model terms. macOS is not supported at the reviewed revision. No installation, media, weights or runtime tests; capture quality and compatibility remain author-reported.
+
+Tags: `Blender` · `Markerless motion capture` · `Animation retargeting` · `Video-to-motion` · `Production pipeline`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/Arcomade/BlendCap/tree/c25526f8e03aa515ffdfe40754557e8104938775) · [Pinned documentation](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/README.md) · [Pinned body capture script](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/save_mhr_data.py) · [Pinned GPL-3.0-or-later license](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/LICENSE)
 
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 

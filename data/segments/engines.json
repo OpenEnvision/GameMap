@@ -3546,5 +3546,55 @@
     ],
     "year": 2023,
     "verified": "2027-01-02"
+  },
+  {
+    "id": "fitzel-mpue",
+    "name": "Fitzel",
+    "category": "engines",
+    "type": "framework",
+    "summary": "C++20 game engine and editor with procedural geometry, animated scene objects and author-documented Lua/C# scripting and local AI assistance.",
+    "detail": "Pinned procedural node source constructs meshes using typed graph nodes; animation graph header defines per-instance parameters, clip transitions and fades for model animations. It explicitly excludes blend trees, layers and subgraphs from this state machine. README describes OpenGL/Vulkan, terrain, editing, scripting, AI assistance and export; those broader features were not independently exercised. Root Unlicense reviewed; third-party dependencies, models, assets and example scenes have separate rights. No build, game run, audiovisual assets, dependency installation or performance verification.",
+    "tags": [
+      "C++",
+      "Game engine",
+      "Procedural geometry",
+      "Animation state machine",
+      "Scene editor"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "assets",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/mpue/fitzel",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/mpue/fitzel/tree/fb086b746265679ccbc820e3c7efd86eaadc0d6f"
+      },
+      {
+        "label": "Pinned documentation",
+        "url": "https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/README.md"
+      },
+      {
+        "label": "Pinned procedural mesh nodes",
+        "url": "https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/sandbox/src/ProcNodes.cpp"
+      },
+      {
+        "label": "Pinned animation graph contract",
+        "url": "https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/sandbox/src/AnimGraph.hpp"
+      },
+      {
+        "label": "Pinned Unlicense license",
+        "url": "https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/LICENSE"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
   }
 ]

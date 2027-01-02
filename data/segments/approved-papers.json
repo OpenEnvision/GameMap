@@ -96171,5 +96171,1426 @@
         "Fixed first-version author paper and appendices reviewed. Under review, no exact official public implementation, license, checkpoint or executable demo found; no models or media retrieved. Metrics are author-reported and protocol-specific."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-1804-02717",
+    "title": "DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills",
+    "description": "A foundational reinforcement-learning approach that adapts physically simulated characters to imitate reference movements and satisfy interactive task objectives, using reference-state initialization and episode termination for training dynamic skills.",
+    "authors": "Xue Bin Peng, Pieter Abbeel, Sergey Levine, Michiel van de Panne",
+    "year": 2018,
+    "publication": "ACM Transactions on Graphics 37(4), SIGGRAPH 2018, Article 143",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Physics-based control",
+      "Reinforcement learning",
+      "Motion imitation",
+      "Interactive control"
+    ],
+    "url": "https://arxiv.org/abs/1804.02717v3",
+    "arxivId": "1804.02717",
+    "pdfUrl": "https://arxiv.org/pdf/1804.02717v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/1804.02717v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/1804.02717v3"
+      },
+      {
+        "label": "Author project",
+        "url": "https://xbpeng.github.io/projects/DeepMimic/index.html"
+      },
+      {
+        "label": "Published TOG DOI",
+        "url": "https://doi.org/10.1145/3197517.3201311"
+      },
+      {
+        "label": "Pinned source entry point",
+        "url": "https://github.com/xbpeng/DeepMimic/blob/1f915c52fcd4b95b5f5f15b759ae91bd81e9a801/DeepMimic.py"
+      },
+      {
+        "label": "Pinned MIT license",
+        "url": "https://github.com/xbpeng/DeepMimic/blob/1f915c52fcd4b95b5f5f15b759ae91bd81e9a801/LICENSE"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/xbpeng/DeepMimic/blob/1f915c52fcd4b95b5f5f15b759ae91bd81e9a801/README.md"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 5–7, 10.4–10.5, and 11: imitation, multi-skill policies, ablation, robustness and limitations",
+        "url": "https://arxiv.org/html/1804.02717v3"
+      }
+    ],
+    "classification": "Author ablations attribute dynamic-skill learning to reference-state initialization and early termination; similar returns can conceal incorrect movement, including a hop instead of a full backflip. Table 6 reports that the running controller recovered from a 720 N forward perturbation lasting 0.2 s under the tested simulation. The phase variable advances linearly, multi-clip experiments use small libraries, morphology requires tuning, and many policies require days of separate training. These are paper-protocol results, not independent or production-engine validation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "xbpeng/DeepMimic",
+          "url": "https://github.com/xbpeng/DeepMimic",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/xbpeng/DeepMimic/blob/1f915c52fcd4b95b5f5f15b759ae91bd81e9a801/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://xbpeng.github.io/projects/DeepMimic/index.html"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/1804.02717v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/1804.02717v3"
+        },
+        {
+          "label": "Author project",
+          "url": "https://xbpeng.github.io/projects/DeepMimic/index.html"
+        },
+        {
+          "label": "Published TOG DOI",
+          "url": "https://doi.org/10.1145/3197517.3201311"
+        },
+        {
+          "label": "Pinned source entry point",
+          "url": "https://github.com/xbpeng/DeepMimic/blob/1f915c52fcd4b95b5f5f15b759ae91bd81e9a801/DeepMimic.py"
+        },
+        {
+          "label": "Pinned MIT license",
+          "url": "https://github.com/xbpeng/DeepMimic/blob/1f915c52fcd4b95b5f5f15b759ae91bd81e9a801/LICENSE"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/xbpeng/DeepMimic/blob/1f915c52fcd4b95b5f5f15b759ae91bd81e9a801/README.md"
+        }
+      ],
+      "notes": [
+        "Fixed arXiv v3 full text; author project and pinned MIT source reviewed. The README explicitly marks the original implementation deprecated and points to MimicKit; this implementation uses C++/Bullet/SWIG and a legacy TensorFlow dependency. The entry point substeps the physics world and checks episode validity and reset. No separate motion-data, checkpoint, dependency or asset license was established. No code, native dependency, animation asset, model or media execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3072959-3073663",
+    "title": "Phase-Functioned Neural Networks for Character Control",
+    "description": "A real-time character-animation controller that conditions network weights on movement phase and predicts poses from user input, character state and sampled terrain geometry.",
+    "authors": "Daniel Holden, Taku Komura, Jun Saito",
+    "year": 2017,
+    "publication": "ACM Transactions on Graphics 36(4), SIGGRAPH 2017, Article 42",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Phase-conditioned networks",
+      "Locomotion",
+      "Terrain interaction",
+      "Real-time character control"
+    ],
+    "url": "https://doi.org/10.1145/3072959.3073663",
+    "doi": "10.1145/3072959.3073663",
+    "pdfUrl": "https://www.theorangeduck.com/media/uploads/other_stuff/phasefunction.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/3072959.3073663"
+      },
+      {
+        "label": "Official author project",
+        "url": "https://www.theorangeduck.com/page/phase-functioned-neural-networks-character-control"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://www.theorangeduck.com/media/uploads/other_stuff/phasefunction.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–6, 8–9: phase function, dataset, runtime, response and limitations",
+        "url": "https://www.theorangeduck.com/media/uploads/other_stuff/phasefunction.pdf"
+      }
+    ],
+    "classification": "The authors compare phase-conditioned models with conventional autoregressive alternatives, using a future trajectory to balance responsiveness and motion quality. Section 9 notes coarse terrain queries miss small sharp obstacles, precise hand contacts remain difficult, full training takes roughly 30 hours and impossible input trajectories can create poor motion. These are author-demonstrated locomotion results, not independent engine or broad physical-control proof.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Official author project",
+          "url": "https://www.theorangeduck.com/page/phase-functioned-neural-networks-character-control"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1145/3072959.3073663"
+        },
+        {
+          "label": "Official author project",
+          "url": "https://www.theorangeduck.com/page/phase-functioned-neural-networks-character-control"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://www.theorangeduck.com/media/uploads/other_stuff/phasefunction.pdf"
+        }
+      ],
+      "notes": [
+        "Official project and author manuscript reviewed. The author lists a Code & Data archive and demo, but the archive, code/data license, dependencies and native runtime were not independently checked or retrieved. No media, model or installation accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3355089-3356536",
+    "title": "DReCon: Data-Driven Responsive Control of Physics-Based Characters",
+    "description": "A controller pairing a motion-matching kinematic trajectory generator with learned corrective joint offsets and filtered PD targets to produce responsive physically simulated locomotion.",
+    "authors": "Kevin Bergamin, Simon Clavet, Daniel Holden, James Richard Forbes",
+    "year": 2019,
+    "publication": "ACM Transactions on Graphics 38(6), SIGGRAPH Asia 2019, Article 206",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion matching",
+      "Physics-based control",
+      "Reinforcement learning",
+      "Interactive locomotion"
+    ],
+    "url": "https://doi.org/10.1145/3355089.3356536",
+    "doi": "10.1145/3355089.3356536",
+    "pdfUrl": "https://static-wordpress.akamaized.net/montreal.ubisoft.com/wp-content/uploads/2019/11/13214229/DReCon.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/3355089.3356536"
+      },
+      {
+        "label": "Official author project",
+        "url": "https://www.ubisoft.com/en-us/studio/laforge/news/VjEIwquaIyEZZSw5RZI0V/drecon-datadriven-responsive-control-of-physicsbased-characters"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://static-wordpress.akamaized.net/montreal.ubisoft.com/wp-content/uploads/2019/11/13214229/DReCon.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–7, Table 4 and Section 8: motion matching, learned corrections, performance and limits",
+        "url": "https://static-wordpress.akamaized.net/montreal.ubisoft.com/wp-content/uploads/2019/11/13214229/DReCon.pdf"
+      }
+    ],
+    "classification": "The authors use about ten minutes of captured movement. Table 4 reports 340 microseconds total for one character on one Intel Xeon E5-1650 v3 thread: 40 kinematic control, 40 state construction, 60 policy, 200 physics. The experiments focus on flat-ground locomotion; the controller may fall under severe inputs, has no natural get-up method, and lower physics frequency introduces constraint noise. No independent timing, engine integration or arbitrary motion proof.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Official author project",
+          "url": "https://www.ubisoft.com/en-us/studio/laforge/news/VjEIwquaIyEZZSw5RZI0V/drecon-datadriven-responsive-control-of-physicsbased-characters"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1145/3355089.3356536"
+        },
+        {
+          "label": "Official author project",
+          "url": "https://www.ubisoft.com/en-us/studio/laforge/news/VjEIwquaIyEZZSw5RZI0V/drecon-datadriven-responsive-control-of-physicsbased-characters"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://static-wordpress.akamaized.net/montreal.ubisoft.com/wp-content/uploads/2019/11/13214229/DReCon.pdf"
+        }
+      ],
+      "notes": [
+        "Ubisoft La Forge author article and full author manuscript reviewed, including DOI and Table 4. No official public implementation, motion database, license or executable demo established in this bounded source review. No media, model or code retrieved or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1602-07721",
+    "title": "Toward Game Level Generation from Gameplay Videos",
+    "description": "Early video-to-level research that extracts sprite locations and sections with prolonged interaction, learns probabilistic layout relationships and samples new 2D platformer sections.",
+    "authors": "Matthew Guzdial, Mark Riedl",
+    "year": 2015,
+    "publication": "Procedural Content Generation Workshop 2015; arXiv v1 posted February 2016",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Gameplay video analysis",
+      "Design knowledge",
+      "Probabilistic grammars",
+      "Playability evaluation"
+    ],
+    "url": "https://arxiv.org/abs/1602.07721v1",
+    "arxivId": "1602.07721",
+    "pdfUrl": "https://arxiv.org/pdf/1602.07721v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author arXiv abstract",
+        "url": "https://arxiv.org/abs/1602.07721v1"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://arxiv.org/pdf/1602.07721v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5: sprite extraction, generation, playability/style evaluation and limitations",
+        "url": "https://arxiv.org/pdf/1602.07721v1"
+      }
+    ],
+    "classification": "The authors used eleven expert gameplay videos and a 102-sprite reference library. For the treetop cluster they reported 151 distinct sections from 17 source sections at one parameter setting; a more relaxed setting produced 334. Their playability proxy correlated with its control parameter (Pearson r=0.8778), but the supposed style-control parameter did not show a clear relation to the style metric. The evaluator is local section traversal rather than complete game play, and full level assembly and mechanics learning remained future work. No independent replication or game asset reuse claim.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Author arXiv abstract",
+          "url": "https://arxiv.org/abs/1602.07721v1"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/pdf/1602.07721v1"
+        }
+      ],
+      "notes": [
+        "First-version arXiv author abstract and linked eight-page PDF reviewed; HTML rendering unavailable. No official reproducible source implementation or dataset license established in bounded first-party review. No game assets, gameplay videos, audio or code obtained or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2409-14393",
+    "title": "MaskedMimic: Unified Physics-Based Character Control Through Masked Motion Inpainting",
+    "description": "A unified physics-driven humanoid controller trained to reconstruct complete movement from incomplete pose, trajectory, object and text targets, using a motion-tracking teacher and a partially constrained student.",
+    "authors": "Chen Tessler, Yunrong Guo, Ofir Nabati, Gal Chechik, Xue Bin Peng",
+    "year": 2024,
+    "publication": "ACM Transactions on Graphics 43(6), SIGGRAPH Asia 2024, Article 209",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Character animation",
+      "Physics-based control",
+      "Motion inpainting",
+      "Sparse motion tracking",
+      "Goal engineering"
+    ],
+    "url": "https://arxiv.org/abs/2409.14393v1",
+    "arxivId": "2409.14393",
+    "doi": "10.1145/3687951",
+    "pdfUrl": "https://arxiv.org/pdf/2409.14393v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2409.14393v1"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://arxiv.org/html/2409.14393v1"
+      },
+      {
+        "label": "Author NVIDIA project",
+        "url": "https://research.nvidia.com/labs/par/projects/maskedmimic/"
+      },
+      {
+        "label": "Published TOG DOI",
+        "url": "https://doi.org/10.1145/3687951"
+      },
+      {
+        "label": "Author-linked maintained framework",
+        "url": "https://github.com/NVlabs/ProtoMotions"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 4–9: training, tracking, goal-conditioned tasks, evaluation and limits",
+        "url": "https://arxiv.org/html/2409.14393v1"
+      }
+    ],
+    "classification": "Authors report 99.2% full-body test tracking success and 35.1 mm mean joint error on flat AMASS motions (failure threshold 0.5 m mean joint deviation at any frame). Across 5,000 random episodes per goal task, terrain steering reached 93.8% and reaching 87.3%. Jitter, challenging acrobatics, uneven-terrain foot placement, long sequence instructions and dynamic object manipulation remain limitations. These are simulated paper results, not independently replicated or production-game-engine performance.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "NVlabs/ProtoMotions (maintained author-linked framework)",
+          "url": "https://github.com/NVlabs/ProtoMotions",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (current framework repository)",
+            "url": "https://github.com/NVlabs/ProtoMotions/blob/main/LICENSE.md"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author NVIDIA project",
+          "url": "https://research.nvidia.com/labs/par/projects/maskedmimic/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2409.14393v1"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2409.14393v1"
+        },
+        {
+          "label": "Author NVIDIA project",
+          "url": "https://research.nvidia.com/labs/par/projects/maskedmimic/"
+        },
+        {
+          "label": "Published TOG DOI",
+          "url": "https://doi.org/10.1145/3687951"
+        },
+        {
+          "label": "Author-linked maintained framework",
+          "url": "https://github.com/NVlabs/ProtoMotions"
+        }
+      ],
+      "notes": [
+        "Reviewed arXiv v1 full text and the author NVIDIA project linking NVlabs/ProtoMotions. Its current public README and repository license metadata state Apache-2.0 source, with separately licensed model weights and assets; the current framework has undergone major refactoring. The exact 2024 implementation revision, dependencies, data and model licenses were not established. No source execution, model weights, audio, video or dataset fetched."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2512-17796",
+    "title": "CustomX: Unified Character, Action, and Scene Customization in Video World Models",
+    "description": "A conditional autoregressive video world model using 3D Gaussian-splat scene conditioning, multi-view character reference images and text actions to generate scene-consistent character activity across iterative clips.",
+    "authors": "Yitong Wang, Fangyun Wei, Hongyang Zhang, Bo Dai, Yan Lu",
+    "year": 2026,
+    "publication": "ECCV 2026 (acceptance reported on author arXiv v2); originally AniX in December 2025",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Video world models",
+      "Character customization",
+      "Action control",
+      "Scene consistency",
+      "Autoregressive generation"
+    ],
+    "url": "https://arxiv.org/abs/2512.17796v2",
+    "arxivId": "2512.17796",
+    "pdfUrl": "https://arxiv.org/pdf/2512.17796v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v2 abstract",
+        "url": "https://arxiv.org/abs/2512.17796v2"
+      },
+      {
+        "label": "Fixed v2 full manuscript",
+        "url": "https://arxiv.org/html/2512.17796v2"
+      },
+      {
+        "label": "Earlier title and version history",
+        "url": "https://arxiv.org/abs/2512.17796v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–4, Appendix A: visual conditioning, evaluation protocol, baselines, long-horizon ablations and inference",
+        "url": "https://arxiv.org/html/2512.17796v2"
+      }
+    ],
+    "classification": "The authors report 2,084 training videos with five characters and four locomotion plus two camera behaviors. In Table 2, human-rated action control succeeds on 100% of 30 locomotion evaluations and 80.7% of 142 novel-action evaluations. WorldScore first-clip comparisons use 60 videos for scene/control quality and 146 for motion; dedicated world-model baselines support only locomotion, and initialization/controls differ. Long-horizon ablation uses ten trials of ten generated clips, while most metrics assess the first clip. Results are generated-video evidence, not an executable 3D game, mesh animation export or independent latency/reproducibility result.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author-linked project (access not established)",
+          "url": "https://snowflakewang.github.io/CustomX_Page/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v2 abstract",
+          "url": "https://arxiv.org/abs/2512.17796v2"
+        },
+        {
+          "label": "Fixed v2 full manuscript",
+          "url": "https://arxiv.org/html/2512.17796v2"
+        },
+        {
+          "label": "Earlier title and version history",
+          "url": "https://arxiv.org/abs/2512.17796v1"
+        }
+      ],
+      "notes": [
+        "Reviewed author v2 HTML manuscript, which retitles v1 AniX to CustomX. Author project link did not open; no independent source implementation, model weights, dataset rights or runnable demo established. No generated clips, datasets, audio, code or models fetched."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1904-08972",
+    "title": "Intentional Computational Level Design",
+    "description": "Mechanic-targeted procedural level generation using constrained evolutionary search, comparing capability-limited agents, modified forward models, and quality-diversity archives based on observed gameplay mechanics.",
+    "authors": "Ahmed Khalifa, Michael Cerny Green, Gabriella Barros, Julian Togelius",
+    "year": 2019,
+    "publication": "Genetic and Evolutionary Computation Conference (GECCO 2019)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test",
+      "model"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Mechanic-targeted constraints",
+      "Quality-diversity search",
+      "Playability verification",
+      "Negative controls"
+    ],
+    "url": "https://arxiv.org/abs/1904.08972v1",
+    "arxivId": "1904.08972",
+    "doi": "10.1145/3321707.3321849",
+    "pdfUrl": "https://arxiv.org/pdf/1904.08972v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/1904.08972v1"
+      },
+      {
+        "label": "Author full manuscript",
+        "url": "https://arxiv.org/html/1904.08972v1"
+      },
+      {
+        "label": "Published GECCO DOI",
+        "url": "https://doi.org/10.1145/3321707.3321849"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5: three evaluation strategies, experimental settings and false-positive limitations",
+        "url": "https://arxiv.org/html/1904.08972v1"
+      }
+    ],
+    "classification": "The authors ran five repetitions per configuration, each with 1,000 generations or iterations of 100 new chromosomes. In their Mario AI Framework scene experiments, the enemy-blind limited agent found a best chromosome by generation eight, but other constraints were unstable. The authors distinguish scenes that offer a mechanic from those that require it: imperfect A* play may falsely certify necessity, even when an alternative solution exists. The quality-diversity archive records observed mechanic use, not a proof of necessity. The experiments are short scenes and team observations, not whole-game evaluation or independently reproduced results.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/1904.08972v1"
+        },
+        {
+          "label": "Author full manuscript",
+          "url": "https://arxiv.org/html/1904.08972v1"
+        },
+        {
+          "label": "Published GECCO DOI",
+          "url": "https://doi.org/10.1145/3321707.3321849"
+        }
+      ],
+      "notes": [
+        "Reviewed the author arXiv v1 full text, DOI and methodology. A separately reproducible implementation and game-data or asset rights were not established in this bounded source review. No game code, copyrighted game footage, music, assets or level data downloaded."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog52621-2021-9619062",
+    "title": "Khaldun: GOAP for both Procedural Level generation and NPC Behaviors",
+    "description": "A preliminary goal-oriented action planning architecture in a 2D roguelike, treating handcrafted room prefabs and their entrance/exit conditions as planning actions while also planning NPC behaviors.",
+    "authors": "Mael Ahmad Addoum, Jannah Mekhaemar, Maxime Rouffet, Éric Jacopin",
+    "year": 2021,
+    "publication": "2021 IEEE Conference on Games (CoG), two-page paper",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "runtime",
+      "test"
+    ],
+    "topics": [
+      "Goal-oriented action planning",
+      "Dungeon generation",
+      "NPC behavior",
+      "Room constraints",
+      "Procedural composition"
+    ],
+    "url": "https://doi.org/10.1109/CoG52621.2021.9619062",
+    "doi": "10.1109/CoG52621.2021.9619062",
+    "pdfUrl": "https://ieee-cog.org/2021/assets/papers/paper_321.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Published IEEE DOI",
+        "url": "https://doi.org/10.1109/CoG52621.2021.9619062"
+      },
+      {
+        "label": "Official IEEE CoG proceedings manuscript",
+        "url": "https://ieee-cog.org/2021/assets/papers/paper_321.pdf"
+      },
+      {
+        "label": "Publisher abstract",
+        "url": "https://ieeexplore.ieee.org/document/9619062/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections II–IV, Table I and Figure 3: room representation, preliminary results and limitations of reported evidence",
+        "url": "https://ieee-cog.org/2021/assets/papers/paper_321.pdf"
+      }
+    ],
+    "classification": "Room sketches use a 32×19 map, transformed into prefabs linked via entrances and exits as planning preconditions and effects. The authors target 10–15 minute levels and illustrate two generated dungeon layouts containing a valid route; they report empirical solvability and low online planning cost without giving a quantitative timing, test count, independent player study or comparative baseline. The two-page work is a preliminary architecture demonstration, not a validated general-purpose dungeon generator.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Published IEEE DOI",
+          "url": "https://doi.org/10.1109/CoG52621.2021.9619062"
+        },
+        {
+          "label": "Official IEEE CoG proceedings manuscript",
+          "url": "https://ieee-cog.org/2021/assets/papers/paper_321.pdf"
+        },
+        {
+          "label": "Publisher abstract",
+          "url": "https://ieeexplore.ieee.org/document/9619062/"
+        }
+      ],
+      "notes": [
+        "Official conference proceedings PDF and publisher metadata reviewed. The manuscript names an associated itch.io game, but no independently verified running release, source implementation or asset rights were established here. No code, game package, audio, video or game assets obtained."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2401-04572",
+    "title": "Robust Imitation Learning for Automated Game Testing",
+    "description": "EVOLUTE combines feed-forward and energy-based imitation learning for game-testing agents with discrete and continuous controls, using recorded human gameplay rather than an engine-specific reward redesign.",
+    "authors": "Pierluigi Vito Amadori, Timothy Bradley, Ryan Spick, Guy Moss",
+    "year": 2024,
+    "publication": "arXiv preprint, January 2024",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "model",
+      "runtime"
+    ],
+    "topics": [
+      "Automated game testing",
+      "Imitation learning",
+      "Game exploration",
+      "Mixed action spaces",
+      "Behavioral coverage"
+    ],
+    "url": "https://arxiv.org/abs/2401.04572v1",
+    "arxivId": "2401.04572",
+    "pdfUrl": "https://arxiv.org/pdf/2401.04572v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed author arXiv abstract",
+        "url": "https://arxiv.org/abs/2401.04572v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2401.04572v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections IV–VI, Table I: offline data, game exploration evaluation and limitations",
+        "url": "https://arxiv.org/html/2401.04572v1"
+      }
+    ],
+    "classification": "Authors collected 60 approximately two-minute demonstrations, about 432k samples at 60 Hz, in one commercial vehicle game. Evaluations used 20 matches of up to two minutes. In Table I, the location-distribution KL divergence falls from 7.21 for feed-forward behavior cloning to 2.70 for EVOLUTE, while similarity rises from 0.16 to 0.45. Some map regions remain underexplored, and the reference distribution itself reflects the demonstrations rather than exhaustive state coverage. Training requires human demonstrations and pretrained components, and results do not establish generalization to other games, exhaustive testing or confirmed bug discovery.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed author arXiv abstract",
+          "url": "https://arxiv.org/abs/2401.04572v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2401.04572v1"
+        }
+      ],
+      "notes": [
+        "Reviewed author v1 full manuscript. No separately reproducible source, demonstration dataset, pretrained model rights or independent runtime established in the bounded review. No commercial game media, assets, source, models or audio retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2005-03288",
+    "title": "CARL: Controllable Agent with Reinforcement Learning for Quadruped Locomotion",
+    "description": "A physics-based quadruped animation controller that learns motion primitives by imitation, adapts speed and heading controls through adversarial distribution matching, and refines response to perturbations with reinforcement learning.",
+    "authors": "Ying-Sheng Luo, Jonathan Hans Soeseno, Trista Pei-Chun Chen, Wei-Chao Chen",
+    "year": 2020,
+    "publication": "ACM Transactions on Graphics 39(4), SIGGRAPH 2020, Article 38",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Quadruped locomotion",
+      "Physics-based animation",
+      "Motion imitation",
+      "Reinforcement learning"
+    ],
+    "url": "https://arxiv.org/abs/2005.03288v3",
+    "arxivId": "2005.03288",
+    "doi": "10.1145/3386569.3392433",
+    "pdfUrl": "https://arxiv.org/pdf/2005.03288v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed author arXiv abstract",
+        "url": "https://arxiv.org/abs/2005.03288v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/pdf/2005.03288v3"
+      },
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/3386569.3392433"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 5–7, Tables 1–3: control accuracy, gait comparison and limitations",
+        "url": "https://arxiv.org/pdf/2005.03288v3"
+      }
+    ],
+    "classification": "Control accuracy uses ten five-second recordings per objective. The three-gait average speed MSE in Table 1 is 0.0021 for CARL-GAN versus 0.0079 for MCP and 0.0163 for CARL-L1. Average end-effector IoU for canter is 0.62 versus 0.27 and 0.36, respectively; comparison uses a kinematic reference, not direct validation against animal motion. Perturbation and maze demonstrations are simulated, and fixed regularization may trade off motion fidelity and adaptation. No cross-creature, production engine or independent reproduction established.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed author arXiv abstract",
+          "url": "https://arxiv.org/abs/2005.03288v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/pdf/2005.03288v3"
+        },
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1145/3386569.3392433"
+        }
+      ],
+      "notes": [
+        "Reviewed the v3 author manuscript and journal citation. The project page listed in arXiv could not be opened in this review. Code, training clips, model rights, runtime and engine integration remain unverified; no video, assets, model weights or native program retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2210-06063",
+    "title": "ControlVAE: Model-Based Learning of Generative Controllers for Physics-Based Characters",
+    "description": "A state-conditional variational motion controller with a learned differentiable simulation surrogate for training and reusing latent character skills.",
+    "authors": "Heyuan Yao, Zhenhua Song, Baoquan Chen, Libin Liu",
+    "year": 2022,
+    "publication": "ACM Transactions on Graphics 41(6), SIGGRAPH Asia 2022, Article 183",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Physics-based animation",
+      "Variational autoencoders",
+      "World models",
+      "Character control",
+      "Skill reuse"
+    ],
+    "url": "https://arxiv.org/abs/2210.06063v1",
+    "arxivId": "2210.06063",
+    "pdfUrl": "https://arxiv.org/pdf/2210.06063v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2210.06063v1"
+      },
+      {
+        "label": "Fixed author arXiv",
+        "url": "https://arxiv.org/abs/2210.06063v1"
+      },
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/3550454.3555434"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Results, ablation and limitations in fixed manuscript",
+        "url": "https://arxiv.org/html/2210.06063v1"
+      }
+    ],
+    "classification": "The main experiment uses four LaFAN sequences, mirrored to about 30 minutes, with a 20 Hz policy and 120 Hz simulation; training takes about 50 hours. Five held-out SFU clips probe transfer; motions close to the training skills track better than rolling, and a 3.3-hour dataset worsens downstream control. Section 6 identifies sparse skills, model capacity and new environments as limitations. Real-time simulation and downstream training are author-reported, not independent engine results.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/heyuanYao-pku/Control-VAE/tree/708ac28b0b681058dcd15280b90b26a171408721",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "MIT + NO CLAUDE (LicenseRef-MITNC-1.0)",
+            "url": "https://github.com/heyuanYao-pku/Control-VAE/blob/708ac28b0b681058dcd15280b90b26a171408721/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project (linked, not run)",
+          "url": "https://heyuanyao-pku.github.io/Control-VAE/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2210.06063v1"
+        },
+        {
+          "label": "Fixed author arXiv",
+          "url": "https://arxiv.org/abs/2210.06063v1"
+        },
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1145/3550454.3555434"
+        },
+        {
+          "label": "Pinned repository README",
+          "url": "https://github.com/heyuanYao-pku/Control-VAE/blob/708ac28b0b681058dcd15280b90b26a171408721/README.md"
+        },
+        {
+          "label": "Pinned root license",
+          "url": "https://github.com/heyuanYao-pku/Control-VAE/blob/708ac28b0b681058dcd15280b90b26a171408721/LICENSE"
+        }
+      ],
+      "notes": [
+        "Author repository labels itself a reimplementation. Current pinned root license is MITNC-1.0, not ordinary MIT or BSD: it excludes specified parties/uses. Third-party assets/data remain separately licensed. Only metadata, README and license reviewed; no code, dataset, weights or runtime acquired."
+      ]
+    },
+    "doi": "10.1145/3550454.3555434"
+  },
+  {
+    "id": "paper-arxiv-2410-03441",
+    "title": "CLoSD: Closing the Loop between Simulation and Diffusion for multi-task character control",
+    "description": "A text- and target-conditioned motion diffusion planner coupled to a physics-based tracking controller through recurrent feedback to execute simulated character tasks.",
+    "authors": "Guy Tevet, Sigal Raab, Setareh Cohan, Daniele Reda, Zhengyi Luo, Xue Bin Peng, Amit H. Bermano, Michiel van de Panne",
+    "year": 2025,
+    "publication": "ICLR 2025",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Physics-based animation",
+      "Motion diffusion",
+      "Closed-loop control",
+      "Character-object interaction",
+      "Motion tracking"
+    ],
+    "url": "https://arxiv.org/abs/2410.03441v1",
+    "arxivId": "2410.03441",
+    "pdfUrl": "https://arxiv.org/pdf/2410.03441v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2410.03441v1"
+      },
+      {
+        "label": "Fixed author arXiv",
+        "url": "https://arxiv.org/abs/2410.03441v1"
+      },
+      {
+        "label": "Official proceedings",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7319b7561ffe5e2f6419acd4a2f52d6b-Abstract-Conference.html"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Results, ablation and limitations in fixed manuscript",
+        "url": "https://arxiv.org/html/2410.03441v1"
+      }
+    ],
+    "classification": "The author v1 experiments use 1,000 episodes per task. In Table 1, sit/get-up rates are 0.88/0.98 versus 0.19/0.23 for the open-loop control. The isolated diffusion runtime is not end-to-end game frame rate; physical metrics improve relative to kinematic generation while text-distribution metrics can degrade. The work targets intermediate/low-level planning, uses specified target locations, and identifies exteroception, longer planning and adaptive feedback as remaining work.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/GuyTevet/CLoSD/tree/d8950bdb78312fcd2844f336b3fc079e7368c87f",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/GuyTevet/CLoSD/blob/d8950bdb78312fcd2844f336b3fc079e7368c87f/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project (linked, not run)",
+          "url": "https://guytevet.github.io/CLoSD-page/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2410.03441v1"
+        },
+        {
+          "label": "Fixed author arXiv",
+          "url": "https://arxiv.org/abs/2410.03441v1"
+        },
+        {
+          "label": "Official proceedings",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7319b7561ffe5e2f6419acd4a2f52d6b-Abstract-Conference.html"
+        },
+        {
+          "label": "Pinned repository README",
+          "url": "https://github.com/GuyTevet/CLoSD/blob/d8950bdb78312fcd2844f336b3fc079e7368c87f/README.md"
+        },
+        {
+          "label": "Pinned root license",
+          "url": "https://github.com/GuyTevet/CLoSD/blob/d8950bdb78312fcd2844f336b3fc079e7368c87f/LICENSE"
+        }
+      ],
+      "notes": [
+        "Author-linked repository pinned README and MIT root software license reviewed; named release code provided, but pretrained models, AMASS/HumanML3D, simulator dependencies and specific experiment rights remain separate. No code execution, dependency/weight download or media access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2406-00960",
+    "title": "PDP: Physics-Based Character Animation via Diffusion Policy",
+    "description": "A physics-based animation method combining expert corrective actions from perturbed states with supervised diffusion-policy learning to track reference motion and generate text-conditioned behavior.",
+    "authors": "Takara E. Truong, Michael Piseno, Zhaoming Xie, C. Karen Liu",
+    "year": 2024,
+    "publication": "SIGGRAPH Asia 2024 Conference Papers, Article 86",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Diffusion policy",
+      "Motion tracking",
+      "Perturbation recovery",
+      "Behavior cloning"
+    ],
+    "url": "https://arxiv.org/abs/2406.00960v2",
+    "doi": "10.1145/3680528.3687683",
+    "pdfUrl": "https://arxiv.org/pdf/2406.00960v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/3680528.3687683"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://arxiv.org/html/2406.00960v2"
+      },
+      {
+        "label": "Official author project",
+        "url": "https://tml.stanford.edu/PDP.github.io/"
+      },
+      {
+        "label": "Fixed arXiv version",
+        "url": "https://arxiv.org/abs/2406.00960v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Experimental results and limitations",
+        "url": "https://arxiv.org/html/2406.00960v2"
+      }
+    ],
+    "classification": "Table 1 uses KIT training and AMASS testing for the tracking ablation; tracking success is 93.5% with noisy-state clean-action sampling versus 68.8% clean-clean and 64.5% noisy-noisy. In the different full AMASS experiment of Table 2 the test success rate is 97.1%, versus 97.8% for the MLP baseline, with lower mean joint position error (30.2 vs 30.9). Infeasible object-dependent motions are excluded. Denoising adds latency and longer prediction horizons may reduce immediate control robustness; no engine deployment verified.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author partial implementation",
+          "url": "https://github.com/Stanford-TML/PDP",
+          "kind": "partial",
+          "license": {
+            "status": "unspecified",
+            "name": "Not established from the public repository metadata"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Official author project",
+          "url": "https://tml.stanford.edu/PDP.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1145/3680528.3687683"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2406.00960v2"
+        },
+        {
+          "label": "Official author project",
+          "url": "https://tml.stanford.edu/PDP.github.io/"
+        },
+        {
+          "label": "Fixed arXiv version",
+          "url": "https://arxiv.org/abs/2406.00960v2"
+        },
+        {
+          "label": "Official partial implementation README",
+          "url": "https://github.com/Stanford-TML/PDP"
+        }
+      ],
+      "notes": [
+        "Author project links a public GitHub repository whose README explicitly supports only the perturbation recovery task. Root license not established from the visible files; do not infer an open-source license or complete release. No source code, model, dataset, media or execution retrieved."
+      ]
+    },
+    "arxivId": "2406.00960"
+  },
+  {
+    "id": "paper-doi-10-1145-1276377-1276509",
+    "title": "SIMBICON: Simple Biped Locomotion Control",
+    "description": "A classic pose-state and balance-feedback framework for authoring or tracking physically simulated biped locomotion in real time, with optional learned feedforward torques.",
+    "authors": "KangKang Yin, Kevin Loken, Michiel van de Panne",
+    "year": 2007,
+    "publication": "ACM Transactions on Graphics 26(3), SIGGRAPH 2007, Article 105",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Physics-based locomotion",
+      "State machines",
+      "Balance feedback",
+      "Motion capture"
+    ],
+    "url": "https://doi.org/10.1145/1276377.1276509",
+    "doi": "10.1145/1276377.1276509",
+    "pdfUrl": "https://www.cs.ubc.ca/~van/papers/2007-siggraph-simbicon.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/1276377.1276509"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://www.cs.ubc.ca/~van/papers/2007-siggraph-simbicon.pdf"
+      },
+      {
+        "label": "Official author project",
+        "url": "https://www.cs.ubc.ca/~van/papers/simbicon.htm"
+      },
+      {
+        "label": "Microsoft Research record",
+        "url": "https://www.microsoft.com/en-us/research/publication/simbicon-simple-biped-locomotion-control/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Experimental results and limitations",
+        "url": "https://www.cs.ubc.ca/~van/papers/2007-siggraph-simbicon.pdf"
+      }
+    ],
+    "classification": "The authors present seven motion-capture-derived walking controllers and evaluate 2D and 3D gait variations, disturbance response and gain sensitivity. Feedback gains still require manual tuning; ankle motion and foot toe-off may be imperfect, stair steps can cause falls without anticipation, and acrobatics are outside the periodic-stepping control assumptions. Tests are simulation examples, not formal stability guarantees, broad motion coverage or production engine parity.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Official author project",
+          "url": "https://www.cs.ubc.ca/~van/papers/simbicon.htm"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1145/1276377.1276509"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://www.cs.ubc.ca/~van/papers/2007-siggraph-simbicon.pdf"
+        },
+        {
+          "label": "Official author project",
+          "url": "https://www.cs.ubc.ca/~van/papers/simbicon.htm"
+        },
+        {
+          "label": "Microsoft Research record",
+          "url": "https://www.microsoft.com/en-us/research/publication/simbicon-simple-biped-locomotion-control/"
+        }
+      ],
+      "notes": [
+        "Author project and author manuscript plus Microsoft Research record reviewed. The latter links the published DOI, which could not be opened directly during this review. Author project lists code archive/app but source license and package were not reviewed or obtained; no code execution or audiovisual assets."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-566654-566605",
+    "title": "Motion Graphs",
+    "description": "A foundational data-driven animation method constructing a directed graph of motion segments and generated transitions, then searching for walks that meet character-control constraints.",
+    "authors": "Lucas Kovar, Michael Gleicher, Frédéric Pighin",
+    "year": 2002,
+    "publication": "ACM Transactions on Graphics 21(3), SIGGRAPH 2002, pp. 473–482",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Motion graphs",
+      "Motion capture",
+      "Path synthesis",
+      "Character animation",
+      "NPC animation"
+    ],
+    "url": "https://doi.org/10.1145/566654.566605",
+    "doi": "10.1145/566654.566605",
+    "pdfUrl": "https://research.cs.wisc.edu/graphics/Papers/Gleicher/Mocap/mograph.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/566654.566605"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://research.cs.wisc.edu/graphics/Papers/Gleicher/Mocap/mograph.pdf"
+      },
+      {
+        "label": "Official author project",
+        "url": "https://graphics.cs.wisc.edu/Papers/2002/KGP02/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Experimental results and limitations",
+        "url": "https://research.cs.wisc.edu/graphics/Papers/Gleicher/Mocap/mograph.pdf"
+      }
+    ],
+    "classification": "The largest author graph uses about 6,000 frames (200 seconds), taking roughly 25 minutes to locate candidate transitions plus manual threshold selection. One 54.9-second walking sequence takes 58.1 seconds to compute on the reported 1.3 GHz Athlon. Pairwise frame comparisons scale quadratically in preprocessing; transition thresholds require hand selection and graph paths depend on the motion database. Precomputed decisions are suggested for interactive use, not a measured game-loop integration.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Official author project",
+          "url": "https://graphics.cs.wisc.edu/Papers/2002/KGP02/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1145/566654.566605"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://research.cs.wisc.edu/graphics/Papers/Gleicher/Mocap/mograph.pdf"
+        },
+        {
+          "label": "Official author project",
+          "url": "https://graphics.cs.wisc.edu/Papers/2002/KGP02/"
+        }
+      ],
+      "notes": [
+        "UW author publication and full author manuscript reviewed; code/data license or implementation not established. No original animation, video, code or motion data acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3272127-3275071",
+    "title": "Interactive Character Animation by Learning Multi-Objective Control",
+    "description": "A recurrent neural character controller trained on motion data with inferred multiple objectives and augmented graphs or grammars, demonstrated on locomotion and sports interactions.",
+    "authors": "Kyungho Lee, Seyoung Lee, Jehee Lee",
+    "year": 2018,
+    "publication": "ACM Transactions on Graphics 37(6), SIGGRAPH Asia 2018, Article 180",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Interactive character animation",
+      "Recurrent neural networks",
+      "Multi-objective control",
+      "Motion grammar",
+      "Data augmentation"
+    ],
+    "url": "https://doi.org/10.1145/3272127.3275071",
+    "doi": "10.1145/3272127.3275071",
+    "pdfUrl": "https://mrl.snu.ac.kr/research/ProjectMultiObjectiveControl/learning-multi-objective-author.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/3272127.3275071"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://mrl.snu.ac.kr/research/ProjectMultiObjectiveControl/learning-multi-objective-author.pdf"
+      },
+      {
+        "label": "Official author project",
+        "url": "https://mrl.snu.ac.kr/research/ProjectMultiObjectiveControl/index.htm"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Experimental results and limitations",
+        "url": "https://mrl.snu.ac.kr/research/ProjectMultiObjectiveControl/learning-multi-objective-author.pdf"
+      }
+    ],
+    "classification": "The locomotion, basketball and tennis domain recordings have 10–12 minutes of 30 fps motion, augmented to four hours per domain. Training takes 12–24 hours on a GTX 1080; single-character synthesis is reported at about 5 ms/frame for the tactics-board example. Basketball uses manually annotated segments and grammar, tennis prop contact labels also need manual input. Performance is bounded by training coverage and controls beyond mobility can produce artifacts, so the reported synthesis time is not full-game FPS or unrestricted motion accuracy.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/snumrl/InteractiveAnimation",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Apache-2.0 indicated by repository metadata; license text and data terms unverified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Official author project",
+          "url": "https://mrl.snu.ac.kr/research/ProjectMultiObjectiveControl/index.htm"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1145/3272127.3275071"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://mrl.snu.ac.kr/research/ProjectMultiObjectiveControl/learning-multi-objective-author.pdf"
+        },
+        {
+          "label": "Official author project",
+          "url": "https://mrl.snu.ac.kr/research/ProjectMultiObjectiveControl/index.htm"
+        },
+        {
+          "label": "Official implementation repository",
+          "url": "https://github.com/snumrl/InteractiveAnimation"
+        }
+      ],
+      "notes": [
+        "Author project links the public implementation repository, whose visible metadata labels it Apache-2.0; pinned license contents and data/third-party binary rights not independently reviewed. No source, binaries, media or runtime retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1111-cgf-12815",
+    "title": "Motion Grammars for Character Animation",
+    "description": "A grammar-driven authoring method coupling symbolic behavior rules and spatiotemporal motion constraints with hierarchical sampling for multi-character animation from diagram sketches.",
+    "authors": "Kyunglyul Hyun, Kyungho Lee, Jehee Lee",
+    "year": 2016,
+    "publication": "Computer Graphics Forum 35(2), Eurographics 2016",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "runtime"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion grammar",
+      "Multi-character coordination",
+      "Motion synthesis",
+      "Animation authoring"
+    ],
+    "url": "https://doi.org/10.1111/cgf.12815",
+    "doi": "10.1111/cgf.12815",
+    "pdfUrl": "https://mrl.snu.ac.kr/publications/mogra_2016.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1111/cgf.12815"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://mrl.snu.ac.kr/publications/mogra_2016.pdf"
+      },
+      {
+        "label": "Eurographics publication record",
+        "url": "https://diglib.eg.org/items/87056215-1944-4d77-b53e-8bfcc59a244d"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 6–7, Tables 1–2: clips, scene generation performance and limitations",
+        "url": "https://mrl.snu.ac.kr/publications/mogra_2016.pdf"
+      }
+    ],
+    "classification": "The authors collect about 100 minutes of basketball motion of two to four simultaneous players and manually label 598 clips. Seven tactics examples with three to six characters require around 3–10 minutes for full generation; incremental edits take seconds and interaction is demonstrated with up to two players. The grammar covers a subset of plays and excludes some unscripted situations; gaze, hands and ball trajectories are post-processed. This is structured animation authoring rather than a real-time general gameplay controller.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Published DOI",
+          "url": "https://doi.org/10.1111/cgf.12815"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://mrl.snu.ac.kr/publications/mogra_2016.pdf"
+        },
+        {
+          "label": "Eurographics publication record",
+          "url": "https://diglib.eg.org/items/87056215-1944-4d77-b53e-8bfcc59a244d"
+        }
+      ],
+      "notes": [
+        "Reviewed original SNU author manuscript and Eurographics publication record. No separately verified implementation, capture-data license, runtime or engine integration. No motion clips, video, assets or source code acquired."
+      ]
+    }
   }
 ]

@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1202 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1206 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,9 +27,9 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
-- [3. 引擎与渲染](#engines) — 174 项资源
+- [3. 引擎与渲染](#engines) — 175 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 287 项资源
+- [5. 3D 资产与动画](#3d) — 290 项资源
 - [6. 音频与配音](#audio) — 40 项资源
 - [7. 游戏生成与设计](#production) — 277 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
@@ -450,6 +450,7 @@ Godot core 检测兄弟节点重叠、文本裁剪、点击遮挡、信号与节
 | [Whetstone](https://github.com/galaxygaming9999-hub/whetstone) · 2026 | 面向浏览器的 WebGPU 三维游戏引擎与编辑器，带命令行场景检查和智能体工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [Simwren](https://github.com/danjdewhurst/simwren) · 2026 | TypeScript 浏览器游戏引擎，支持共享规则、机器人对局、回放与带种子平衡检查。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [Susuki](https://github.com/Baylel-Games/susuki) · 2026 | 面向智能体的 Rust/wgpu 游戏引擎，支持像素精灵堆叠、文本场景与桌面和网页的脚本化游戏证据。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Fitzel](https://github.com/mpue/fitzel) · 2026 | C++20 游戏引擎与编辑器，包含程序化几何、场景动画，作者文档另述 Lua/C# 脚本和本地 AI 辅助。 | 工具与平台 | 代码开发 / 场景 / 美术资产 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -543,6 +544,12 @@ MIT v0.99.8.7 原始代码包含 NW.js 编辑器、PixiJS 8 与 Three.js 渲染�
 固定 MIT Cargo 包与引擎库提供精灵堆叠渲染、JSON 关卡、碰撞、输入、界面与版本化存档。应用源码区分离屏基准、对象级参考对照、脚本替代玩家和窗口交互输入。CLI 支持帧捕获及脚本化检查，但普通游玩及人工视觉审阅仍需分别确认。作者描述这是带四个示例游戏的原型，GPU 基准仅在单台机器上报告，部分输入及光照能力尚不完整，也有未测试的平台。未构建、运行示例、读取画面或视听材料，也未独立测量性能。
 
 标签: `Rust` · `wgpu` · `Pixel art` · `Agent workflow` · `Scripted testing`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Baylel-Games/susuki/tree/59981b09aab9ca2a9e0964467252f6c745988caf) · [Pinned README.md](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/README.md) · [Pinned code license](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE) · [Pinned Cargo.toml](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/Cargo.toml) · [Pinned src/lib.rs](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/src/lib.rs) · [Pinned src/app.rs](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/src/app.rs)
+
+**[Fitzel](https://github.com/mpue/fitzel)**
+
+固定程序化节点源码通过类型化图节点构建网格；动画图头文件定义实例独立参数、片段转换及模型动画淡入淡出，并明确该状态机不包含混合树、动画层及子图。README 描述 OpenGL/Vulkan、地形、编辑、脚本、AI 辅助与导出，未独立运行验证。已审阅根 Unlicense；第三方依赖、模型、素材及示例场景许可需分别核实。未构建、运行游戏、获取音视频素材、安装依赖或测量性能。
+
+标签: `C++` · `Game engine` · `Procedural geometry` · `Animation state machine` · `Scene editor`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/mpue/fitzel/tree/fb086b746265679ccbc820e3c7efd86eaadc0d6f) · [Pinned documentation](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/README.md) · [Pinned procedural mesh nodes](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/sandbox/src/ProcNodes.cpp) · [Pinned animation graph contract](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/sandbox/src/AnimGraph.hpp) · [Pinned Unlicense license](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/LICENSE)
 
 </details>
 
@@ -5838,6 +5845,9 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Mojulo](https://github.com/zombico/mojulo) · 2026 | 可通过 MCP 使用的本地配方式 3D 资产和世界制作系统，提供引擎导出路径。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [ToonLab](https://github.com/call-me-sensei-app/toonlab) · 2026 | 面向 Three.js 的动漫风渲染与内容集成工具库，包含可复用材质、环境及风格预设。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [Human Lab](https://github.com/ndr3svt/humanLab) · 2026 | 基于浏览器的参数化游戏角色原型，提供紧凑 JSON 配方、动作、体型和服装控制。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
+| [Mixamo LLM Mocap](https://github.com/squall01337/mixamo-llm-mocap) · 2026 | 用于将固定相机视频估计的动作重定向到 Mixamo 兼容 Blender 骨架的可脚本化动捕流程。 | 工具与平台 | 美术资产 / 场景 |
+| [AutoTPose](https://github.com/4onstudios/AutoTPose) · 2026 | Blender 人形骨架 T-pose 规范化工具，依据骨骼名称与层级启发式，并提供文档说明的无界面报告流程，服务于动画准备。 | 工具与平台 | 美术资产 / 场景 |
+| [BlendCap](https://github.com/Arcomade/BlendCap) · 2026 | Blender 视频转动画表演捕捉扩展，提供公开 GPL 源码，另有付费支持版本。 | 工具与平台 | 美术资产 / 场景 |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | 按版本提供文生模型能力，分别控制几何和纹理随机种子。 | 工具与平台 | 美术资产 |
 | [Adobe Mixamo](https://www.mixamo.com/) | 为人形角色自动绑定骨骼，并将动作库中的动画适配到模型，接入游戏资产制作流程。 | 工具与平台 | 美术资产 |
 | [Blockbench](https://blockbench.net/) | 用桌面或网页编辑器制作低多边形 3D 道具和角色，绘制贴图并添加动画。 | 工具与平台 | 美术资产 |
@@ -7735,6 +7745,24 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定 Apache-2.0 根代码许可及 README 描述 Claude Opus 5.6 辅助开发的 Three.js 静态角色系统，包含 MHR 身体、动作及服装控制。配方需配合代码和数据使用，不保留拖动姿势、位置、当前动作或相机。README 列出 Meta MHR、CMU 动作（不得转售）、MediaPipe、BodyParts3D 图片及 Three.js 的各自条款，根许可不覆盖其他许可。未获取模型、动作、图片、相机、安装包或运行；性能及兼容性为作者主张。
 
 标签: `Three.js` · `Character creation` · `Character animation` · `Parametric avatars` · `Motion capture`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/ndr3svt/humanLab/tree/8da39571b844560aeea13fbef2a3b02ab4881acd) · [Pinned project documentation](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md) · [Pinned repository license](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/LICENSE) · [Pinned security policy](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/SECURITY.md)
+
+**[Mixamo LLM Mocap](https://github.com/squall01337/mixamo-llm-mocap)**
+
+固定源码包含无界面 Blender 路径，导出静止骨骼矩阵，并将 NPZ 动作的四元数曲线及根位移批量关键帧化。缺失骨骼跳过并告警，非根骨骼位移归零。文档区分较新的 SMPL-X 旋转流程与旧的关键点/MCP 流程。MIT 适用于仓库软件，不覆盖 Adobe Mixamo 角色、另有许可的 GVHMR 权重或需要注册的 SMPL-X 模型；需分别核实条款与骨架兼容性。未安装依赖、获取素材或模型或独立运行验证。
+
+标签: `Blender` · `Animation retargeting` · `Motion capture` · `Mixamo` · `Agent workflow`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/squall01337/mixamo-llm-mocap/tree/da5e7cc48557f0272832429a8df3fbf2b3c1273d) · [Pinned documentation](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/docs/PIPELINE.md) · [Pinned headless motion script](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/pipeline/bl_motion.py) · [Pinned MIT and third-party notes](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/LICENSE)
+
+**[AutoTPose](https://github.com/4onstudios/AutoTPose)**
+
+固定 MIT 源码检测骨架，依据名称或几何对上臂评分，并尝试相对肩轴对齐上臂与前臂。脚本默认仅设置姿态，新静止姿态烘焙具有破坏性，可能改变已有动画。独立脚本不能为未绑定网格自动绑定，手掌滚转也不保证匹配引擎规范绑定姿势。README 另述项目内自动绑定后端，未独立核实。未获取模型资产、外部依赖或执行兼容性测试。
+
+标签: `Blender` · `Character rigging` · `T-pose normalization` · `Animation retargeting` · `Pipeline automation`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/4onstudios/AutoTPose/tree/572adcf4182ee1fe7927369e8be4e895d7ef362d) · [Pinned documentation](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/README.md) · [Pinned pose normalization script](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/auto_t_pose.py) · [Pinned MIT license](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/LICENSE)
+
+**[BlendCap](https://github.com/Arcomade/BlendCap)**
+
+固定捕捉脚本加载 SAM 3D Body、人物检测和视场估计，进行多人物跟踪及采样姿态插值。README 描述 BVH 重定向、面部与手部捕捉、清理和多相机功能。公开源码构建不提供支持；付费版包含安装器与模型配置。作者注明 Blender 4.2+、Windows/Linux、约 32 GB 存储及独立组件许可，包括 AGPL YOLO11 和 Meta 模型条款；该版本不支持 macOS。未安装、获取媒体或权重、执行测试；捕捉质量及兼容性仅为作者报告。
+
+标签: `Blender` · `Markerless motion capture` · `Animation retargeting` · `Video-to-motion` · `Production pipeline`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/Arcomade/BlendCap/tree/c25526f8e03aa515ffdfe40754557e8104938775) · [Pinned documentation](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/README.md) · [Pinned body capture script](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/save_mhr_data.py) · [Pinned GPL-3.0-or-later license](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/LICENSE)
 
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 

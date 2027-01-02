@@ -824,6 +824,10 @@
 | Unity Code MCP Server (Signal Loop) | Tomasz Borycki | 维护者 | [一手来源](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Playcaller (takashicompany) | takashicompany | 维护者 | [一手来源](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Gameplay MCP (nowsprinting) | Koji Hasegawa | 维护者 | [一手来源](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt) | 仅署名维护者 | 仅显示维护者名称 |
+| Mixamo LLM Mocap | squall01337 / mixamo-llm-mocap contributors | 维护者 | [一手来源](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/LICENSE) | 仅署名名称 | 仅显示署名名称 |
+| AutoTPose | 4ON Studios | 维护者 | [一手来源](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/LICENSE) | 仅署名名称 | 仅显示署名名称 |
+| BlendCap | Arcomade | 维护者 | [一手来源](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/LICENSE) | 仅署名名称 | 仅显示署名名称 |
+| Fitzel | mpue | 维护者 | [一手来源](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/LICENSE) | 仅署名名称 | 仅显示署名名称 |
 
 ## 署名说明
 
@@ -4090,3 +4094,19 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Gameplay MCP (nowsprinting)
 
 维护者：Koji Hasegawa。固定仓库提交：[ba2e37767b05](https://github.com/nowsprinting/gameplay-mcp/tree/ba2e37767b05c4eeeee86982612f5d81810f86b2)；[项目文档](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/README.md)；[仓库许可](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Mixamo LLM Mocap
+
+维护者：squall01337 / mixamo-llm-mocap contributors。固定提交：[da5e7cc48557](https://github.com/squall01337/mixamo-llm-mocap/tree/da5e7cc48557f0272832429a8df3fbf2b3c1273d)；[MIT 根软件许可及第三方说明](https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/LICENSE)。第三方角色、模型与权重各自授权，不声称拥有再分发权。仅收录公开资源和署名名称，未获取媒体、模型或执行。
+
+### AutoTPose
+
+维护者：4ON Studios。固定提交：[572adcf4182e](https://github.com/4onstudios/AutoTPose/tree/572adcf4182ee1fe7927369e8be4e895d7ef362d)；[MIT 根软件许可](https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/LICENSE)。仅收录公开资源与署名名称，未采用标志、模型或媒体，不声称执行验证。
+
+### BlendCap
+
+维护者：Arcomade。固定提交：[c25526f8e03a](https://github.com/Arcomade/BlendCap/tree/c25526f8e03aa515ffdfe40754557e8104938775)；[GPL-3.0-or-later 根软件许可](https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/LICENSE)。仅收录公开资源与署名名称，未采用标志、模型或媒体，不声称执行验证。
+
+### Fitzel
+
+维护者：mpue。固定提交：[fb086b746265](https://github.com/mpue/fitzel/tree/fb086b746265679ccbc820e3c7efd86eaadc0d6f)；[Unlicense 根软件许可](https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/LICENSE)。仅收录公开资源与署名名称，未采用标志、模型或媒体，不声称执行验证。

@@ -12018,5 +12018,41 @@
     "logoSourceUrl": null,
     "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
     "sha256": null
+  },
+  "mixamo-llm-mocap-squall01337": {
+    "organization": "squall01337 / mixamo-llm-mocap contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/squall01337/mixamo-llm-mocap/blob/da5e7cc48557f0272832429a8df3fbf2b3c1273d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; MIT root software license and explicit separate third-party asset/model restrictions. No logo or media or execution.",
+    "sha256": null
+  },
+  "autotpose-4onstudios": {
+    "organization": "4ON Studios",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/4onstudios/AutoTPose/blob/572adcf4182ee1fe7927369e8be4e895d7ef362d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; MIT root software license reviewed. No logo, media or execution.",
+    "sha256": null
+  },
+  "blendcap-arcomade": {
+    "organization": "Arcomade",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Arcomade/BlendCap/blob/c25526f8e03aa515ffdfe40754557e8104938775/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; GPL-3.0-or-later root software license reviewed. No logo, media or execution.",
+    "sha256": null
+  },
+  "fitzel-mpue": {
+    "organization": "mpue",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/mpue/fitzel/blob/fb086b746265679ccbc820e3c7efd86eaadc0d6f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; Unlicense root software license reviewed. No logo, media or execution.",
+    "sha256": null
   }
 }

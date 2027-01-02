@@ -27091,6 +27091,41 @@
       "rights": "Image rights remain with the original creator and respective rights holders; no blanket reuse license is asserted.",
       "sha256": "a22f7d5020877693c7225da222bb7dba7e524f656ab307aa0e39a35ff98190ce",
       "bytes": 157314
+    },
+    {
+      "id": "open3d-under-the-cover-of-night",
+      "title": "Under the Cover of Night",
+      "media": {
+        "src": "media/learning/open3d-under-the-cover-of-night.webp",
+        "alt": "A flashlight illuminates a dark low-poly forest path, with an E interaction prompt and battery indicator.",
+        "caption": "Creator-published gameplay screenshot. A flashlight illuminates a dark low-poly forest path, with an E interaction prompt and battery indicator. Image rights remain with the original creator.",
+        "sourceUrl": "https://pashudzu.itch.io/under-the-cover-of-night",
+        "origin": "creator-screenshot",
+        "reviewedAt": "2027-01-02",
+        "originalImageUrl": "https://img.itch.zone/aW1hZ2UvMzQ4NTU0NC8yMDc5MzU3NS5wbmc=/original/KSBYKz.png",
+        "width": 1280,
+        "height": 720
+      },
+      "evidence": {
+        "originalSHA256": "9ccfa8cc46b2818ce4a2c2aac85c50bfc22cb174555549d07406869cb984a660",
+        "sourceFrameSHA256": "9715ca80ea7f504025c1e17cf7b378e0ad34f0c6861e4288cd4cce0f568e6ab8",
+        "sourceWidth": 1600,
+        "sourceHeight": 900,
+        "originalFormat": "png",
+        "frameIndex": 0,
+        "sourceFrames": 1,
+        "visualFinding": "Gallery frame 2 from the author itch.io page shows a first-person flashlight illuminating the dark rendered forest environment with an E interaction prompt and battery HUD. Dark coloration is intentional horror presentation; normal game view, not a title or loading screen. No independent runtime, native download, audio or video was accessed."
+      },
+      "processing": {
+        "fit": "contain",
+        "width": 1280,
+        "height": 720,
+        "crop": false,
+        "generatedSceneContent": false
+      },
+      "rights": "Copyright remains with the original creator; no reuse license is asserted.",
+      "sha256": "2abb5439236b11fbbf9bc0ffbad4334642044fefb4b6ba39cf27fba1cf6af374",
+      "bytes": 8254
     }
   ],
   "missing": [
@@ -34426,58 +34461,6 @@
         },
         {
           "url": "https://github.com/GuaraProductions/Panik/releases",
-          "checkedAt": "2026-11-19",
-          "result": "Exact official GitHub Releases API returned an empty list. This does not exclude elsewhere publications."
-        }
-      ]
-    },
-    {
-      "id": "open3d-under-the-cover-of-night",
-      "status": "research-incomplete",
-      "reason": "No qualifying screenshot has completed visual/provenance review in this pass. Recorded sources are real checks, not a claim that the creator has no images.",
-      "checkedSources": [
-        {
-          "url": "https://raw.githubusercontent.com/pashudzu/UnderTheCoverOfNight/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/pashudzu/UnderTheCoverOfNight",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/pashudzu/UnderTheCoverOfNight/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/pashudzu/UnderTheCoverOfNight/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://github.com/pashudzu/UnderTheCoverOfNight",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://github.com/pashudzu/UnderTheCoverOfNight/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://api.github.com/repos/pashudzu/UnderTheCoverOfNight/git/trees/HEAD?recursive=1",
-          "checkedAt": "2026-11-20",
-          "result": "The untruncated exact author repository tree (1080 entries; Git object 83466e9d8fd96ab083d5898ab84db3aca77d0e90) contains 203 tracked raster/video paths in the scanned formats. This inventory is not a pixel review."
-        },
-        {
-          "url": "https://api.github.com/repos/pashudzu/UnderTheCoverOfNight/git/trees/HEAD?recursive=1",
-          "checkedAt": "2026-11-19",
-          "result": "Inspected complete author repository tree (1080 items); inventoried 203 tracked raster/video paths. Inventory does not itself prove eligible screenshots, installable binaries or game rendering."
-        },
-        {
-          "url": "https://github.com/pashudzu/UnderTheCoverOfNight/releases",
           "checkedAt": "2026-11-19",
           "result": "Exact official GitHub Releases API returned an empty list. This does not exclude elsewhere publications."
         }
