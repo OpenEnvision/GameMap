@@ -30298,6 +30298,194 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "blender-agent-skills-el4cteo",
+    "name": "Blender Agent Skills (EL4CTEO)",
+    "category": "3d",
+    "type": "skill",
+    "summary": "Blender agent skills for mesh quality review, rigging, animation, asset optimization, export and reimport inspection.",
+    "detail": "Pinned QA and export skills identify version 2.1.4 and distinguish completed execution from a passing review. They describe threshold-based topology checks and partial-coverage limits, plus clean reimport of exported geometry and animation; dimensions alone cannot establish parity. Author comparison experiments are not independently replicated. MIT root license; no Blender, code, media or models acquired or run.",
+    "tags": [
+      "Blender",
+      "Agent skill",
+      "Asset validation",
+      "Export verification"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/EL4CTEO/blender-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/EL4CTEO/blender-skills/tree/b41afe28b202d88502666979493aaf093e3fccef"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/LICENSE"
+      },
+      {
+        "label": "Pinned skills/blender-asset-qa/SKILL.md",
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/skills/blender-asset-qa/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/blender-export-pipelines/SKILL.md",
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/skills/blender-export-pipelines/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "blender-low-poly-modelling-skill-ozanzeng",
+    "name": "Blender Low Poly Modelling Skill",
+    "category": "3d",
+    "type": "skill",
+    "summary": "A Blender agent workflow for budgeted stylized low-poly props and modular architecture with render reviews and Unity-oriented export.",
+    "detail": "Pinned skill describes procedural model recipes, rendered review and geometry measurements. The actual gate-report script consumes inspection JSON and separates hard failures from warnings; dimensions and visual quality still need independent review. Author examples and Blender version compatibility have not been reproduced. MIT root license; third-party dependencies and output rights separate. No Blender, code, render or asset execution.",
+    "tags": [
+      "Blender",
+      "Agent skill",
+      "Low-poly",
+      "Geometry validation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ozanzeng/blender-LPM-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/tree/687d0a46f1280bc7d11dbf83539840100ec909dc"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/LICENSE"
+      },
+      {
+        "label": "Pinned skills/blender-lpm-skill/SKILL.md",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/skills/blender-lpm-skill/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/blender-lpm-skill/scripts/gate_report.py",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/skills/blender-lpm-skill/scripts/gate_report.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "kiln-3d-assets-uilianks",
+    "name": "Kiln (uilianks)",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A code-defined low-poly and voxel asset authoring tool with a GLB-oriented workflow and agent-readable previews.",
+    "detail": "Pinned private Node package 0.1.0 and a forest kit source example demonstrate palette, voxel and primitive-driven asset definitions. The author documents GLB export, cached builds and optional Blender renders; engine compatibility and author-reported geometry counts have not been reproduced. MIT root license credits both uilianks and crsolver for adapted portions; separate asset and dependency terms may apply. No installation, execution, audio, video or asset acquisition.",
+    "tags": [
+      "Code-defined assets",
+      "Voxel",
+      "GLB",
+      "Low-poly"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/uilianks/kiln",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/uilianks/kiln/tree/48a65ab0b4bbfb956efb916e955be9d79c63b8a9"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/package.json"
+      },
+      {
+        "label": "Pinned showcase/forest_kit.kx.js",
+        "url": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/showcase/forest_kit.kx.js"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "claude-blender-dev-dani-aisystems",
+    "name": "Claude Blender Dev",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A Blender authoring workspace with procedural asset specifications, visual review and headless export/reimport checks.",
+    "detail": "Pinned acceptance report describes a lantern example and 7 author-run tests; destination engine import was not tested. The actual reimport script checks mesh count, total triangles, material names and sorted dimensions; it does not establish orientation, UV, deformation or engine parity. MIT root license, separately licensed Blender integration and output assets. No code, game engine, installation, media or model execution.",
+    "tags": [
+      "Blender",
+      "Asset validation",
+      "Round-trip import",
+      "Agent workflow"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/dani-aisystems/claude-blender-dev",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/tree/7ac1175c6ba27bfcca17140c70b94281961a6f9b"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE"
+      },
+      {
+        "label": "Pinned scripts/validation/reimport_check.py",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/scripts/validation/reimport_check.py"
+      },
+      {
+        "label": "Pinned docs/ACCEPTANCE_REPORT.md",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/docs/ACCEPTANCE_REPORT.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -47732,6 +47920,543 @@
       {
         "label": "Pinned additional source",
         "url": "https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/mcp-server/package.json"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-mcp-rackrot",
+    "name": "Godot MCP (rackrot)",
+    "category": "production",
+    "type": "tool",
+    "summary": "An in-editor Godot 4.7 MCP addon for reading and editing projects, validating scripts and coordinating bounded build and play operations.",
+    "detail": "Pinned version 0.1.1 plugin source wires editor tools, a generated bearer token and local HTTP server. The documented workflow distinguishes unsaved scene edits from files on disk, while Godot error diagnostics matter even after a zero exit code. Linux/macOS and GNU timeout requirements apply to author-documented setup; editor operations and project builds may execute project code. MIT root license. No independent security assessment, install or runtime test.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Game development"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/rackrot/godot-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/rackrot/godot-mcp/tree/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/LICENSE"
+      },
+      {
+        "label": "Pinned addons/godot_mcp/plugin.cfg",
+        "url": "https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/addons/godot_mcp/plugin.cfg"
+      },
+      {
+        "label": "Pinned addons/godot_mcp/plugin.gd",
+        "url": "https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/addons/godot_mcp/plugin.gd"
+      },
+      {
+        "label": "Pinned addons/godot_mcp/SKILL.md",
+        "url": "https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/addons/godot_mcp/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "game-dev-skills-thiagofdaslopes",
+    "name": "Game Dev Skills (Thiago Lopes)",
+    "category": "production",
+    "type": "skill",
+    "summary": "An engine-neutral set of game-development agent instructions with project profiles and skills for planning, implementation, review, debugging, testing and optimization.",
+    "detail": "Pinned implementation and testing skills require observable acceptance criteria, isolated test seams, red/green checks and fresh-build first-use evidence. The Godot example profile marks first-use runs as absent. README reports Claude Code testing while confirmation of Codex support remains pending. MIT root license; instructions and illustrative profiles are not an independent engine evaluation. No installation, agent, game or test run.",
+    "tags": [
+      "Agent Skills",
+      "Game development",
+      "Development workflow",
+      "Testing"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ThiagoFdaSLopes/game-dev-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ThiagoFdaSLopes/game-dev-skills/tree/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/LICENSE"
+      },
+      {
+        "label": "Pinned skills/game-test/SKILL.md",
+        "url": "https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/skills/game-test/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/game-implement/SKILL.md",
+        "url": "https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/skills/game-implement/SKILL.md"
+      },
+      {
+        "label": "Pinned templates/examples/godot.md",
+        "url": "https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/templates/examples/godot.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "gamed-ai-shivena99",
+    "name": "GamED.AI",
+    "category": "production",
+    "type": "tool",
+    "summary": "An educational web-game generation framework that maps questions to constrained mechanics and stages generation through typed validation gates.",
+    "detail": "Pinned version 2.0.0 backend and frontend entry files accompany architecture documentation for a six-phase LangGraph pipeline. Author reports 15 mechanics and a 50-game static demo, with full-generation API keys required. The gate success metrics concern the authors’ evaluation, not independent game quality or universal validation. Root MIT license; generated assets and external model terms separate. No install, provider call, game run, data or asset download.",
+    "tags": [
+      "Educational games",
+      "Game generation",
+      "Multi-agent workflow",
+      "Quality gates"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ShivenA99/GamED-AI",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ShivenA99/GamED-AI/tree/41b66882cabba3ff0b82a8d935c5e47fe101cf63"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/LICENSE"
+      },
+      {
+        "label": "Pinned docs/ARCHITECTURE.md",
+        "url": "https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/docs/ARCHITECTURE.md"
+      },
+      {
+        "label": "Pinned backend/app/main.py",
+        "url": "https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/backend/app/main.py"
+      },
+      {
+        "label": "Pinned frontend/package.json",
+        "url": "https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/frontend/package.json"
+      },
+      {
+        "label": "Associated research paper",
+        "url": "https://arxiv.org/abs/2604.23947"
+      },
+      {
+        "label": "Author-described demo collection (not independently run)",
+        "url": "https://ShivenA99.github.io/GamED-AI/"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-runtime-bridge-aesthetic-engine",
+    "name": "Godot Runtime Bridge (Aesthetic Engine)",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Godot editor/runtime bridge with an optional mission-based evidence workflow, separating launch checks, collected runtime artifacts and human experience review.",
+    "detail": "Pinned plugin configuration identifies 2.1.0; proof bundle source classifies artifacts and the verification source checks report/contract shape. Author documentation requires a full repository for proof missions and a real render context for screenshots. Runtime evidence is not proof of gameplay correctness or perceived quality. MIT root license; no independent security review, installation or agent/game/mission run.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Runtime validation",
+      "Regression evidence"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Aesthetic-Engine/godot-runtime-bridge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Aesthetic-Engine/godot-runtime-bridge/tree/defe486ac6fd229a65ce74f5eb06bfb3f111da2a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/LICENSE"
+      },
+      {
+        "label": "Pinned addons/godot-runtime-bridge/plugin.cfg",
+        "url": "https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/addons/godot-runtime-bridge/plugin.cfg"
+      },
+      {
+        "label": "Pinned cli/lib/proof_bundle.mjs",
+        "url": "https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/cli/lib/proof_bundle.mjs"
+      },
+      {
+        "label": "Pinned tools/verify_grb2_product_shape.mjs",
+        "url": "https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/tools/verify_grb2_product_shape.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-mcp-alexmeckes",
+    "name": "Godot MCP Server (Alex Meckes)",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Godot 4 MCP server with file-oriented scene, script and resource operations plus an optional editor plugin for live feedback.",
+    "detail": "Pinned Node package @genai-gametools/godot-mcp 0.2.0, optional bridge 0.1.0 and server entry source identify structured scene/script/resource tool registration, editor integration and local HTTP validation helpers. Author documentation separates file editing from live editor input and screenshots. MIT root license. No independent tool-count, security, install or engine execution result.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Game development"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/alexmeckes/godot-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/alexmeckes/godot-mcp/tree/6a10531695da7cf3be4f06962bf3c0c584ecdff4"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/package.json"
+      },
+      {
+        "label": "Pinned addons/godot_ai_bridge/plugin.cfg",
+        "url": "https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/addons/godot_ai_bridge/plugin.cfg"
+      },
+      {
+        "label": "Pinned src/index.ts",
+        "url": "https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/src/index.ts"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-mcp-gordidima-rgb",
+    "name": "GODOT-MCP (gordidima-rgb)",
+    "category": "production",
+    "type": "tool",
+    "summary": "A local Node MCP server and optional Godot editor bridge describing project inspection, guarded edits, asset job queues and validation.",
+    "detail": "Pinned private package mcp-godot-local 0.4.1 and matching editor plugin configuration, plus tool-map documentation, distinguish read and mutating operations. The author describes project-local edits and a provider-disabled default that queues generation jobs; these are documented claims rather than audited enforcement. MIT root license; no install, external provider call, security review or editor/game run.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Development workflow"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/gordidima-rgb/GODOT-MCP",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/gordidima-rgb/GODOT-MCP/tree/d53440b2445825be49a9441ea3ec985a116615fc"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/LICENSE"
+      },
+      {
+        "label": "Pinned docs/MCP_CAPABILITIES.md",
+        "url": "https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/docs/MCP_CAPABILITIES.md"
+      },
+      {
+        "label": "Pinned tools/mcp-godot/package.json",
+        "url": "https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/tools/mcp-godot/package.json"
+      },
+      {
+        "label": "Pinned addons/ai_mcp_bridge/plugin.cfg",
+        "url": "https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/addons/ai_mcp_bridge/plugin.cfg"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "funplay-mcp-unreal",
+    "name": "Funplay MCP for Unreal",
+    "category": "production",
+    "type": "tool",
+    "summary": "An editor-only Python Unreal MCP integration with a local HTTP server, stdio bridge, asset operations and Play-In-Editor controls.",
+    "detail": "Pinned beta plugin and MCP registry both identify version 0.2.0; the Python entry point starts the integration when the enabled addon loads. Author documents loopback token checks and configurable tool profiles, but arbitrary editor Python can override its denylist. MIT root license; supported engine versions are author claims, not independent compatibility or security tests. No install, editor launch or media retrieval.",
+    "tags": [
+      "Unreal Engine",
+      "MCP",
+      "Editor automation",
+      "Play-In-Editor"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/FunplayAI/funplay-unreal-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/FunplayAI/funplay-unreal-mcp/tree/688c21fe7ea0be7c1f698f058161fef2cc659086"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/LICENSE"
+      },
+      {
+        "label": "Pinned FunplayMCP/FunplayMCP.uplugin",
+        "url": "https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/FunplayMCP/FunplayMCP.uplugin"
+      },
+      {
+        "label": "Pinned FunplayMCP/Content/Python/init_unreal.py",
+        "url": "https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/FunplayMCP/Content/Python/init_unreal.py"
+      },
+      {
+        "label": "Pinned server.json",
+        "url": "https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/server.json"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "unity-biome-mcp-german-krasnikov",
+    "name": "Unity Biome MCP",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Unity 6 editor plugin, Python MCP server and CLI for scene authoring and gameplay verification, with documented test and agent workflows.",
+    "detail": "Pinned package and Python manifest both identify version 3.1.0 beta, Unity 6 and Python 3.14+. Author example retains failed CLI attempts and subsequent replies. Security documentation states loopback is not authentication, permission controls differ by entry point, and editor C# execution is privileged. MIT root license; third-party dependency terms separate. No independent install, security assessment, game or test run.",
+    "tags": [
+      "Unity",
+      "MCP",
+      "Editor automation",
+      "Playtesting"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/german-krasnikov/unity-biome-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/german-krasnikov/unity-biome-mcp/tree/7b7469b44590d15ea4e378ef35119ae797b94960"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/LICENSE"
+      },
+      {
+        "label": "Pinned unity-plugin/package.json",
+        "url": "https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/unity-plugin/package.json"
+      },
+      {
+        "label": "Pinned server/pyproject.toml",
+        "url": "https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/server/pyproject.toml"
+      },
+      {
+        "label": "Pinned SECURITY.md",
+        "url": "https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/SECURITY.md"
+      },
+      {
+        "label": "Pinned docs/terminal/claude-code.md",
+        "url": "https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/docs/terminal/claude-code.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "claireon-believer-oss",
+    "name": "Claireon",
+    "category": "production",
+    "type": "tool",
+    "summary": "An Unreal Editor MCP plugin with a compact discovery-and-execution interface and optional persistent proxy for editor lifecycle changes.",
+    "detail": "Pinned beta plugin descriptor 2.2.0 identifies an editor module and engine plugin dependencies; the actual Python proxy source documents connection persistence. The README explains discovery plus arbitrary Python execution, with crash classification only in proxy mode and Windows-only author testing. MIT root license; vendored models and other dependencies may have separate terms. No execution, installation, security review or real editor restart test.",
+    "tags": [
+      "Unreal Engine",
+      "MCP",
+      "Editor automation",
+      "Development workflow"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/believer-oss/Claireon",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/believer-oss/Claireon/tree/89bee2f4c62d1df625cca71ae66e7c81a415a009"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/LICENSE"
+      },
+      {
+        "label": "Pinned Claireon.uplugin",
+        "url": "https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/Claireon.uplugin"
+      },
+      {
+        "label": "Pinned Content/Python/claireon_proxy.py",
+        "url": "https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/Content/Python/claireon_proxy.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "game-assets-mcp-rareworks",
+    "name": "Game Assets MCP (RareWorks)",
+    "category": "production",
+    "type": "tool",
+    "summary": "An MCP asset discovery and placement workflow for visual game placeholders, source tracking and replacement with final assets.",
+    "detail": "Pinned Python package 0.103.0 and server source document discovery, project placement and scene integration. The actual license classifier rejects ambiguous or conflicting license text and recognizes specified attribution-only terms; this heuristic is not proof of author ownership or per-asset permission. MIT root license; every imported asset and integration requires separate rights and verification. No installation, provider queries, assets, audio, media, or game runtime accessed.",
+    "tags": [
+      "MCP",
+      "Asset sourcing",
+      "Provenance",
+      "Placeholder workflow"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Rare-Works/game-assets",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Rare-Works/game-assets/tree/95e644cd25d22a3aa1d060efeed2322267bb769b"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/LICENSE"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/pyproject.toml"
+      },
+      {
+        "label": "Pinned game_assets/server.py",
+        "url": "https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/game_assets/server.py"
+      },
+      {
+        "label": "Pinned game_assets/licenses.py",
+        "url": "https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/game_assets/licenses.py"
       }
     ],
     "year": 2026,

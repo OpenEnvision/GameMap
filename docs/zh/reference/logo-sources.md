@@ -797,6 +797,20 @@
 | Godot MCP (zeegzoog) | Oleg Alexandrov | 维护者 | [一手来源](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot MCP Bridge (AkiraZ1) | godot-mcp-bridge contributors / AkiraZ1 | 维护者 | [一手来源](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot AI MCP (Event Horizon Studio) | event-horizon-studio | 维护者 | [一手来源](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP (rackrot) | Buck Brady / voidrot | 维护者 | [一手来源](https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Dev Skills (Thiago Lopes) | Thiago Lopes | 维护者 | [一手来源](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GamED.AI | Shiven Agarwal, Yash Shah, Ashish Raj Shekhar, Priyanuj Bordoloi, Sandipan De, Vivek Gupta | 维护者 | [一手来源](https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Runtime Bridge (Aesthetic Engine) | Matt Munroe | 维护者 | [一手来源](https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP Server (Alex Meckes) | Alex Meckes | 维护者 | [一手来源](https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GODOT-MCP (gordidima-rgb) | Dmitry | 维护者 | [一手来源](https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Funplay MCP for Unreal | FunplayAI | 维护者 | [一手来源](https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Biome MCP | German Krasnikov | 维护者 | [一手来源](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Claireon | The Claireon Contributors / The Believer Company | 维护者 | [一手来源](https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Agent Skills (EL4CTEO) | EL4CTEO | 维护者 | [一手来源](https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Assets MCP (RareWorks) | RareWorks | 维护者 | [一手来源](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Low Poly Modelling Skill | Ozan Zengin | 维护者 | [一手来源](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Kiln (uilianks) | uilianks; portions adapted from claude-pxl by crsolver | 维护者 | [一手来源](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Claude Blender Dev | Daniel Yanchev | 维护者 | [一手来源](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3955,3 +3969,59 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Godot AI MCP (Event Horizon Studio)
 
 维护者：event-horizon-studio。固定仓库提交：[d4775f5a5966](https://github.com/event-horizon-studio/godot-ai-mcp/tree/d4775f5a596605f75cf7d6c283e9184ac2d55c89)；[项目文档](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md)；[仓库许可](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/LICENSE)，MIT。仅收录公开资源与维护者名称，未获取标志、媒体或资产，未登录、安装或执行。
+
+### Godot MCP (rackrot)
+
+维护者：Buck Brady / voidrot。固定仓库提交：[cf5dfbadb1e6](https://github.com/rackrot/godot-mcp/tree/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4)；[项目文档](https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/README.md)；[仓库许可](https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Game Dev Skills (Thiago Lopes)
+
+维护者：Thiago Lopes。固定仓库提交：[0b57f930cee5](https://github.com/ThiagoFdaSLopes/game-dev-skills/tree/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445)；[项目文档](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/README.md)；[仓库许可](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### GamED.AI
+
+维护者：Shiven Agarwal, Yash Shah, Ashish Raj Shekhar, Priyanuj Bordoloi, Sandipan De, Vivek Gupta。固定仓库提交：[41b66882cabb](https://github.com/ShivenA99/GamED-AI/tree/41b66882cabba3ff0b82a8d935c5e47fe101cf63)；[项目文档](https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/README.md)；[仓库许可](https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Godot Runtime Bridge (Aesthetic Engine)
+
+维护者：Matt Munroe。固定仓库提交：[defe486ac6fd](https://github.com/Aesthetic-Engine/godot-runtime-bridge/tree/defe486ac6fd229a65ce74f5eb06bfb3f111da2a)；[项目文档](https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/README.md)；[仓库许可](https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Godot MCP Server (Alex Meckes)
+
+维护者：Alex Meckes。固定仓库提交：[6a10531695da](https://github.com/alexmeckes/godot-mcp/tree/6a10531695da7cf3be4f06962bf3c0c584ecdff4)；[项目文档](https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/README.md)；[仓库许可](https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### GODOT-MCP (gordidima-rgb)
+
+维护者：Dmitry。固定仓库提交：[d53440b24458](https://github.com/gordidima-rgb/GODOT-MCP/tree/d53440b2445825be49a9441ea3ec985a116615fc)；[项目文档](https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/README.md)；[仓库许可](https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Funplay MCP for Unreal
+
+维护者：FunplayAI。固定仓库提交：[688c21fe7ea0](https://github.com/FunplayAI/funplay-unreal-mcp/tree/688c21fe7ea0be7c1f698f058161fef2cc659086)；[项目文档](https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/README.md)；[仓库许可](https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Unity Biome MCP
+
+维护者：German Krasnikov。固定仓库提交：[7b7469b44590](https://github.com/german-krasnikov/unity-biome-mcp/tree/7b7469b44590d15ea4e378ef35119ae797b94960)；[项目文档](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/README.md)；[仓库许可](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Claireon
+
+维护者：The Claireon Contributors / The Believer Company。固定仓库提交：[89bee2f4c62d](https://github.com/believer-oss/Claireon/tree/89bee2f4c62d1df625cca71ae66e7c81a415a009)；[项目文档](https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/README.md)；[仓库许可](https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Blender Agent Skills (EL4CTEO)
+
+维护者：EL4CTEO。固定仓库提交：[b41afe28b202](https://github.com/EL4CTEO/blender-skills/tree/b41afe28b202d88502666979493aaf093e3fccef)；[项目文档](https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/README.md)；[仓库许可](https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Game Assets MCP (RareWorks)
+
+维护者：RareWorks。固定仓库提交：[95e644cd25d2](https://github.com/Rare-Works/game-assets/tree/95e644cd25d22a3aa1d060efeed2322267bb769b)；[项目文档](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/README.md)；[仓库许可](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Blender Low Poly Modelling Skill
+
+维护者：Ozan Zengin。固定仓库提交：[687d0a46f128](https://github.com/ozanzeng/blender-LPM-skill/tree/687d0a46f1280bc7d11dbf83539840100ec909dc)；[项目文档](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/README.md)；[仓库许可](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Kiln (uilianks)
+
+维护者：uilianks; portions adapted from claude-pxl by crsolver。固定仓库提交：[48a65ab0b4bb](https://github.com/uilianks/kiln/tree/48a65ab0b4bbfb956efb916e955be9d79c63b8a9)；[项目文档](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/README.md)；[仓库许可](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Claude Blender Dev
+
+维护者：Daniel Yanchev。固定仓库提交：[7ac1175c6ba2](https://github.com/dani-aisystems/claude-blender-dev/tree/7ac1175c6ba27bfcca17140c70b94281961a6f9b)；[项目文档](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/README.md)；[仓库许可](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
