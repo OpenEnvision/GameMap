@@ -361,6 +361,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "threejs-3d-lab-skills-lumoslab",
           "blender-low-poly-modelling-skill-ozanzeng",
           "kiln-3d-assets-uilianks",
+          "stack3d-macwulf",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -593,6 +594,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blender-production-mcp-diegoarias32",
           "blender-agent-skills-el4cteo",
           "claude-blender-dev-dani-aisystems",
+          "blender-strata-naddrzz",
+          "assetforge-mcp-ncholis",
         ],
         check:
           "Run the validator on the final file. Resolve errors, inspect warnings and load it in the target runtime to test decoder support.",
@@ -744,6 +747,16 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "unity-biome-mcp-german-krasnikov",
           "claireon-believer-oss",
           "game-assets-mcp-rareworks",
+          "godot-agent-kit-kotaroyamazaki",
+          "gameforge-qmertesdorf",
+          "uemcp-atdev",
+          "agent-skill-godot-fernforestgames",
+          "godot-mcp-chatgpt-aaaynmmm",
+          "ue5-mcp-cutehusky",
+          "godot-antigravity-mcp-kmaksuut",
+          "unity-code-mcp-server-signal-loop",
+          "playcaller-takashicompany",
+          "gameplay-mcp-nowsprinting",
         ],
       },
       {

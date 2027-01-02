@@ -811,6 +811,19 @@
 | Blender Low Poly Modelling Skill | Ozan Zengin | 维护者 | [一手来源](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Kiln (uilianks) | uilianks; portions adapted from claude-pxl by crsolver | 维护者 | [一手来源](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Claude Blender Dev | Daniel Yanchev | 维护者 | [一手来源](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Strata | Nadi | 维护者 | [一手来源](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AssetForge MCP | ncholis | 维护者 | [一手来源](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Stack3D | Gábor Paksi | 维护者 | [一手来源](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Agent Kit (Kotaro Yamazaki) | Kotaro Yamazaki | 维护者 | [一手来源](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GameForge (Quinten Mertesdorf) | Quinten Mertesdorf | 维护者 | [一手来源](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| UEMCP (ATDev) | ATDev | 维护者 | [一手来源](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Agent Skill (Fern Forest Games) | Fern Forest Games Ltd | 维护者 | [一手来源](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| godot-mcp-chatgpt (AAAYNMMM) | AAAYNMMM | 维护者 | [一手来源](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| UE5 MCP (cutehusky) | cutehusky | 维护者 | [一手来源](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Antigravity MCP (kmaksuut) | kmaksuut | 维护者 | [一手来源](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Code MCP Server (Signal Loop) | Tomasz Borycki | 维护者 | [一手来源](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Playcaller (takashicompany) | takashicompany | 维护者 | [一手来源](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Gameplay MCP (nowsprinting) | Koji Hasegawa | 维护者 | [一手来源](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -4025,3 +4038,55 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Claude Blender Dev
 
 维护者：Daniel Yanchev。固定仓库提交：[7ac1175c6ba2](https://github.com/dani-aisystems/claude-blender-dev/tree/7ac1175c6ba27bfcca17140c70b94281961a6f9b)；[项目文档](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/README.md)；[仓库许可](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Blender Strata
+
+维护者：Nadi。固定仓库提交：[ade43dceb756](https://github.com/naddrzz/blender-strata/tree/ade43dceb75601edd9e39ea93d64b3c08eb15b7d)；[项目文档](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/README.md)；[仓库许可](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### AssetForge MCP
+
+维护者：ncholis。固定仓库提交：[8cd38f167aad](https://github.com/ncholis/assetforge-mcp/tree/8cd38f167aadbc4343ea0b24057c7a60c4f95c73)；[项目文档](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/README.md)；[仓库许可](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Stack3D
+
+维护者：Gábor Paksi。固定仓库提交：[18bca21e0b04](https://github.com/MacWulf/3dmodelingstack/tree/18bca21e0b04d94c26f1279d1c57266353f16a1d)；[项目文档](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/README.md)；[仓库许可](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Godot Agent Kit (Kotaro Yamazaki)
+
+维护者：Kotaro Yamazaki。固定仓库提交：[7d2c791d36b0](https://github.com/kotaroyamazaki/godot-agent-kit/tree/7d2c791d36b010284d7b1df64e53207175e4b85c)；[项目文档](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/README.md)；[仓库许可](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### GameForge (Quinten Mertesdorf)
+
+维护者：Quinten Mertesdorf。固定仓库提交：[4b34d6dd56a5](https://github.com/qmertesdorf/GameForge/tree/4b34d6dd56a5854c6c853d55a7276ac33154bca1)；[项目文档](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/README.md)；[仓库许可](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### UEMCP (ATDev)
+
+维护者：ATDev。固定仓库提交：[b6e4406f8275](https://github.com/ATDev-Inc/uemcp/tree/b6e4406f8275ace8ffde3f780742d35cd818a2a6)；[项目文档](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/README.md)；[仓库许可](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Godot Agent Skill (Fern Forest Games)
+
+维护者：Fern Forest Games Ltd。固定仓库提交：[e584a973fcf0](https://github.com/fernforestgames/agent-skill-godot/tree/e584a973fcf0590a4cbc6697fa5daa3d11585dbe)；[项目文档](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/SKILL.md)；[仓库许可](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### godot-mcp-chatgpt (AAAYNMMM)
+
+维护者：AAAYNMMM。固定仓库提交：[7b6dfcca7c76](https://github.com/AAAYNMMM/godot-mcp-chatgpt/tree/7b6dfcca7c7634f7392c8027100a81bba186b867)；[项目文档](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/README.md)；[仓库许可](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### UE5 MCP (cutehusky)
+
+维护者：cutehusky。固定仓库提交：[ba4b380be9d6](https://github.com/cutehusky/ue5-mcp/tree/ba4b380be9d6dbe95bea48d46d51e97a31f2da71)；[项目文档](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/README.md)；[仓库许可](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Godot Antigravity MCP (kmaksuut)
+
+维护者：kmaksuut。固定仓库提交：[e0a3c1b5abb2](https://github.com/kmaksuut/godot-antigravity-mcp/tree/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e)；[项目文档](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/README.md)；[仓库许可](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Unity Code MCP Server (Signal Loop)
+
+维护者：Tomasz Borycki。固定仓库提交：[6c278576c7f1](https://github.com/Signal-Loop/UnityCodeMCPServer/tree/6c278576c7f1f32f86902d372aa1ee4f0b45ce51)；[项目文档](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/README.md)；[仓库许可](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Playcaller (takashicompany)
+
+维护者：takashicompany。固定仓库提交：[924b6be11b0e](https://github.com/takashicompany/playcaller/tree/924b6be11b0ecf5369b3930b28f93e81b240be32)；[项目文档](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/README.md)；[仓库许可](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/LICENSE)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。
+
+### Gameplay MCP (nowsprinting)
+
+维护者：Koji Hasegawa。固定仓库提交：[ba2e37767b05](https://github.com/nowsprinting/gameplay-mcp/tree/ba2e37767b05c4eeeee86982612f5d81810f86b2)；[项目文档](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/README.md)；[仓库许可](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt)，MIT。仅收录公开项目与维护者名称，未获取标志、媒体或素材，未安装、登录或执行。

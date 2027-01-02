@@ -95751,5 +95751,425 @@
         "Fixed author manuscript reviewed; release of code and dataset is stated as future work, no public implementation link established from the checked manuscript. No media, code, models or data acquired."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2605-26137",
+    "title": "AssetGen: Deployable 3D Asset Generation at Interactive Speed",
+    "description": "An image-conditioned mesh generation pipeline that combines coarse-to-fine geometry synthesis, GPU mesh processing, UV parameterization, normal baking and multi-view texture synthesis with distinct quality and preview operating points.",
+    "authors": "Dilin Wang, Xiaoyu Xiang, Kihyuk Sohn, Tom Monnier, Yu-Ying Yeh, Thu Nguyen-Phuoc, Jiawen Zhang, Yuchen Fan, Antoine Toisoul, Hyunyoung Jung, Prithviraj Dhar, Michael Bunnell, Nikolaos Sarafianos, Chuhang Zou, Roman Shapovalov, Andrea Vedaldi, Rakesh Ranjan",
+    "year": 2026,
+    "publication": "arXiv preprint (May 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "3D asset generation",
+      "Mesh processing",
+      "UV unwrapping",
+      "Normal baking",
+      "Latency optimization"
+    ],
+    "url": "https://arxiv.org/abs/2605.26137v1",
+    "arxivId": "2605.26137",
+    "pdfUrl": "https://arxiv.org/pdf/2605.26137v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2605.26137v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2605.26137v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 6, 8–9 and 11: asset processing, deployment latency, evaluation and limitations",
+        "url": "https://arxiv.org/html/2605.26137v1"
+      }
+    ],
+    "classification": "The authors report roughly 30 s default and 14 s Flash end-to-end on separate H100 services (one mesh GPU plus two texture GPUs, or one for Flash), averaged over 100 benchmark assets; comparison service hardware is unknown. AssetBench uses 101 reference assets and a 23K polygon target; commercial model B leads its shape metrics, while AssetGen leads reference-fidelity scores. Blind inspection covers 195 assets; the general score is 2.80/5, not universal readiness. Outputs are static triangle meshes without animation topology or rigging guarantees, and hidden surfaces remain ambiguous.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2605.26137v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2605.26137v1"
+        }
+      ],
+      "notes": [
+        "Fixed arXiv v1 manuscript and abstract reviewed (Sections 6, 8.2–8.3, 9.1–9.3, 11); author-reported results, no implementation or checkpoints for this exact 2026 paper established. The separately published 2024 Meta 3D AssetGen is not this work. No models, images, data or runtime acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2411-03709",
+    "title": "AutoGameUI: Constructing High-Fidelity GameUI via Multimodal Correspondence Matching",
+    "description": "A game-interface construction method that aligns aesthetic UI designs with functional UX hierarchies through multimodal representations, grouped cross-attention, constrained integer programming, a portable data protocol and a human review tool.",
+    "authors": "Zhongliang Tang, Qingrong Cheng, Mengchen Tan, Yongxiang Zhang, Fei Xia",
+    "year": 2026,
+    "publication": "AAAI 2026, proceedings pp. 17742–17750",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Game UI construction",
+      "Multimodal correspondence",
+      "Layout hierarchy",
+      "Human-in-the-loop workflow",
+      "UI evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2411.03709v2",
+    "arxivId": "2411.03709",
+    "pdfUrl": "https://arxiv.org/pdf/2411.03709v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2411.03709v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2411.03709v2"
+      },
+      {
+        "label": "AAAI proceedings DOI",
+        "url": "https://doi.org/10.1609/aaai.v40i21.38831"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Experiments: Datasets, Evaluation, Table 1–2, Expert Evaluation; Interactive Construction",
+        "url": "https://arxiv.org/html/2411.03709v2"
+      }
+    ],
+    "classification": "The author reports 1,660 paired annotated UI/UX sets, split 1,162/166/332. Full model Table 1 averages 88.1 F1, 0.21 pixel-intensity RMSE, 0.19 percent error and 1.83 s per pair (RTX 3080 plus Ryzen CPU); removing geometry drops F1 to 42.0. Expert comparison uses nine experienced developers with two distinct pairs each, reporting up to threefold time improvement. These are matching/fidelity and workflow measures, not full game behavior, accessibility or independent runtime validation.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2411.03709v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2411.03709v2"
+        },
+        {
+          "label": "AAAI proceedings DOI",
+          "url": "https://doi.org/10.1609/aaai.v40i21.38831"
+        }
+      ],
+      "notes": [
+        "Fixed revised arXiv v2 (Jan 27, 2026), exact author list, experiments and AAAI-26 official proceedings PDF search record (DOI 10.1609/aaai.v40i21.38831) reviewed. Publisher landing page returned access denied; no retry. No exact public code, dataset license, executable tool or model release established. User tests are reported by authors, not independently reproduced."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2408-01991",
+    "title": "User Experience of Visualizations in Motion: A Case Study and Design Considerations",
+    "description": "A study of moving in-game information displays, combining a cross-genre visualization census and a custom Unity RobotLife testbed that varies how data indicators are embedded on moving game characters.",
+    "authors": "Lijie Yao, Federica Bucchieri, Victoria McArthur, Anastasia Bezerianos, Petra Isenberg",
+    "year": 2025,
+    "publication": "IEEE Transactions on Visualization and Computer Graphics 31(1), 174–184 (Jan 2025)",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Game HUD",
+      "Motion visualization",
+      "Human factors",
+      "Player experience",
+      "UX testing"
+    ],
+    "url": "https://arxiv.org/abs/2408.01991v3",
+    "arxivId": "2408.01991",
+    "pdfUrl": "https://arxiv.org/pdf/2408.01991v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2408.01991v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2408.01991v3"
+      },
+      {
+        "label": "Author project",
+        "url": "https://federicabucchieri.github.io/index.html"
+      },
+      {
+        "label": "Associated journal DOI",
+        "url": "https://doi.org/10.1109/TVCG.2024.3456319"
+      },
+      {
+        "label": "Author-listed supplements",
+        "url": "https://osf.io/3v8wm/"
+      },
+      {
+        "label": "Author-hosted journal copy",
+        "url": "https://lijieyao.com/assets/pdf/User_Experience_of_Visualizations_in_Motion_A_Case_Study_and_Design_Considerations.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 2–6: systematic review, Unity testbed, experiment, findings and design trade-offs",
+        "url": "https://arxiv.org/html/2408.01991v3"
+      }
+    ],
+    "classification": "The authors classified 160 moving visualizations sampled from 50 games across 17 genres and tested three embedding conditions in a Unity FPS with 18 experienced players plus a separate 12-person pilot. No strong evidence of performance differences was reported; conventional detached bars were perceived as more readable while deeper integration could improve perceived contextual fit but impair readability. Seventeen of 18 reported using a visual referent for the 66 percent threshold. Short, single FPS task and experienced, demographically skewed sample limit generalization; not a game-agent benchmark or proof of universal HUD quality.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://federicabucchieri.github.io/index.html"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2408.01991v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2408.01991v3"
+        },
+        {
+          "label": "Author project",
+          "url": "https://federicabucchieri.github.io/index.html"
+        },
+        {
+          "label": "Associated journal DOI",
+          "url": "https://doi.org/10.1109/TVCG.2024.3456319"
+        },
+        {
+          "label": "Author-listed supplements",
+          "url": "https://osf.io/3v8wm/"
+        },
+        {
+          "label": "Author-hosted journal copy",
+          "url": "https://lijieyao.com/assets/pdf/User_Experience_of_Visualizations_in_Motion_A_Case_Study_and_Design_Considerations.pdf"
+        }
+      ],
+      "notes": [
+        "Fixed arXiv v3 (Sept 13, 2024) Sections 2–6 and author-hosted journal copy with January 2025 citation reviewed. Coauthor portfolio confirms Unity C# testbed implementation. The journal DOI, OSF supplement and RobotLife repository lead https://github.com/FedericaBucchieri/RobotLife were inaccessible in web lookup; no retry or repository/license claim. Adjacent human-centered design reference, not AI model research or independent user experiment."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2310-00239",
+    "title": "AdaptNet: Policy Adaptation for Physics-Based Character Control",
+    "description": "A physics-based character-control adaptation approach that preserves a trained policy and learns latent and control-layer residuals for locomotion style, changed morphology, terrain and task targets.",
+    "authors": "Pei Xu, Kaixiang Xie, Sheldon Andrews, Paul G. Kry, Michael Neff, Morgan McGuire, Ioannis Karamouzas, Victor Zordan",
+    "year": 2023,
+    "publication": "ACM Transactions on Graphics 42(6), SIGGRAPH Asia 2023",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Physics-based control",
+      "Policy adaptation",
+      "Locomotion",
+      "Style transfer"
+    ],
+    "url": "https://arxiv.org/abs/2310.00239v3",
+    "arxivId": "2310.00239",
+    "pdfUrl": "https://arxiv.org/pdf/2310.00239v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2310.00239v3"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2310.00239v3"
+      },
+      {
+        "label": "Author project",
+        "url": "https://motion-lab.github.io/AdaptNet/"
+      },
+      {
+        "label": "Journal DOI",
+        "url": "https://doi.org/10.1145/3618375"
+      },
+      {
+        "label": "Pinned implementation",
+        "url": "https://github.com/xupei0610/AdaptNet/blob/6d908e78139d2958793bc0faf2c2551cef30f144/model_adapt.py"
+      },
+      {
+        "label": "Pinned MIT license",
+        "url": "https://github.com/xupei0610/AdaptNet/blob/6d908e78139d2958793bc0faf2c2551cef30f144/LICENSE"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/xupei0610/AdaptNet/blob/6d908e78139d2958793bc0faf2c2551cef30f144/README.md"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–9 and 11: architecture, training, experiments, ablation and limitations",
+        "url": "https://arxiv.org/html/2310.00239v3"
+      }
+    ],
+    "classification": "Author experiments report about 26 hours to train a base locomotion policy and under 30 minutes for tested style adaptations, with longer runs for harder domain changes. Adaptation requires a compatible pretrained policy; transitions between latent embeddings can be incoherent, and a walking controller did not learn an extreme long-flight jump. Pinned model source freezes base actor weights and initializes added residual layers to zero. Results are not independent, general engine integration, or arbitrary motion generation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "xupei0610/AdaptNet",
+          "url": "https://github.com/xupei0610/AdaptNet",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/xupei0610/AdaptNet/blob/6d908e78139d2958793bc0faf2c2551cef30f144/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://motion-lab.github.io/AdaptNet/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2310.00239v3"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2310.00239v3"
+        },
+        {
+          "label": "Author project",
+          "url": "https://motion-lab.github.io/AdaptNet/"
+        },
+        {
+          "label": "Journal DOI",
+          "url": "https://doi.org/10.1145/3618375"
+        },
+        {
+          "label": "Pinned implementation",
+          "url": "https://github.com/xupei0610/AdaptNet/blob/6d908e78139d2958793bc0faf2c2551cef30f144/model_adapt.py"
+        },
+        {
+          "label": "Pinned MIT license",
+          "url": "https://github.com/xupei0610/AdaptNet/blob/6d908e78139d2958793bc0faf2c2551cef30f144/LICENSE"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/xupei0610/AdaptNet/blob/6d908e78139d2958793bc0faf2c2551cef30f144/README.md"
+        }
+      ],
+      "notes": [
+        "Fixed arXiv v3 and published TOG DOI, author project and MIT root source reviewed at exact commit 6d908e78139d2958793bc0faf2c2551cef30f144. Pinned README requires PyTorch 1.12 and Isaac Gym Preview 4 and includes pretrained-model examples; submodule, checkpoint, motion data and engine use rights not verified. No code, simulation, dependency, model or media execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-39566",
+    "title": "HumanBridge: Bridging Dissimilar Human Motions with Contact Planning",
+    "description": "A diffusion motion-transition framework for bridging two distinct existing clips without changing either, using boundary-velocity-aware blending and toe-contact-conditioned generation.",
+    "authors": "Fa-Ting Hong, Xiangjun Tang, Peter Wonka",
+    "year": 2026,
+    "publication": "arXiv preprint (under review), November 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Motion transition",
+      "Foot contact",
+      "Diffusion animation",
+      "Inertialization",
+      "Motion evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2611.39566v1",
+    "arxivId": "2611.39566",
+    "pdfUrl": "https://arxiv.org/pdf/2611.39566v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2611.39566v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2611.39566v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Section 4, Tables 1–3 and Appendices A, D–G: mismatched-clip protocol, metrics, cost and limitations",
+        "url": "https://arxiv.org/html/2611.39566v1"
+      }
+    ],
+    "classification": "The authors test 2,219 LaFAN1 and 6,650 HumanML3D mismatched pairs. For 30-frame LaFAN1 bridges, foot skating is reported as 0.63 versus inertialization 2.91 cm/frame, penetration 0.23 versus 13.47 percent, and discontinuity 0.2 percent. Single A100 generation takes 0.23 s for a 1 s bridge, not a real-time frame budget. The contact model assumes a flat floor and toe contacts only, with conservative contact behavior on HumanML3D. No independent runtime, code or engine integration proof.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.39566v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2611.39566v1"
+        }
+      ],
+      "notes": [
+        "Fixed first-version author paper and appendices reviewed. Under review, no exact official public implementation, license, checkpoint or executable demo found; no models or media retrieved. Metrics are author-reported and protocol-specific."
+      ]
+    }
   }
 ]

@@ -5143,5 +5143,57 @@
   "resource:claude-blender-dev-dani-aisystems": {
     "summary": "包含程序化素材规范、视觉审阅及无界面导出与重新导入核验的 Blender 制作工作区。",
     "detail": "固定验收报告描述一个灯笼示例及作者运行的 7 项测试，未测试目标引擎实际导入。实际重新导入脚本检查网格数、三角面总数、材质名称及排序后的尺寸，不能证明方向、UV、形变或引擎等价。根许可 MIT，Blender 集成及输出素材权利另计。未执行代码、引擎、安装、媒体或模型。"
+  },
+  "resource:blender-strata-naddrzz": {
+    "summary": "分阶段 Blender 场景制作技能包，包含几何、灯光、动画及运行时骨骼的确定性检查脚本。",
+    "detail": "固定检查源码读取应用修改器后的网格边界、验证场景清单、原生多边形拓扑，以及指定帧区间中的接触标记距离；单独骨骼门槛检查变形骨设置。这些局部代理指标不能证明实际表面接触、视觉质量或目标引擎表现。README 展示及 Blender 版本结果为作者报告。根代码 MIT，未安装、执行或获取素材与媒体。"
+  },
+  "resource:assetforge-mcp-ncholis": {
+    "summary": "面向 GLB、glTF、OBJ 素材检查、预算验证和简化的 Rust CLI 及 stdio MCP 工具。",
+    "detail": "固定 MIT 软件包 0.1.1 与优化源码重新检查输出 GLB 并报告三角面目标是否达成。验证对三角面和纹理超预算报错，但几何异常及尺度通常仅为警告。优化主动丢弃蒙皮、动画和变形目标，激进简化可能丢失细小几何。未复验作者基准，不代表引擎兼容或美术质量核验。未构建、安装或获取素材与媒体。"
+  },
+  "resource:stack3d-macwulf": {
+    "summary": "可续接的本地 MCP 三维素材流程，覆盖几何、纹理、绑定、动作、预览及引擎导入检查。",
+    "detail": "固定 MIT 流程文档和原生测试源码描述组件选择、保留尝试记录及明确审阅。原生冒烟测试使用程序化夹具，检查往返三角面数、LOD、Blender 重开和 Godot 导入；脚本化审阅评分明确只测试协议状态，非美术质量。GPU 生成和真实参考验收独立。根代码 MIT，上游模型、权重、数据、生成素材和集成另有条款。未安装、执行或获取模型、媒体与素材。"
+  },
+  "resource:godot-agent-kit-kotaroyamazaki": {
+    "summary": "面向 Godot 的小型 Claude Code 技能包，用于盲测新手引导、截图与脚本诊断。",
+    "detail": "固定技能文档描述中性项目副本的盲测及逐操作预期记录。截图脚本需要项目 Shot autoload，以 Dummy 音频驱动运行 Godot、重放累计输入且有时限；项目无自有检查器时仅进行脚本解析。静帧不能证明动作手感、音效、确定性或完整可玩性。根代码 MIT，未独立安装、执行或运行测试。"
+  },
+  "resource:gameforge-qmertesdorf": {
+    "summary": "以清单为主线的 Godot 移动游戏制作流程，分离设计、实现、验证、玩法深化、素材及打包。",
+    "detail": "固定清单实现与测试校验 schema 和合法状态流转，包括失败与终态；元数据检查不代表真实产物可玩。玩法审计技能指定确定性玩家策略及可胜性指标，手动推进场景逻辑并允许披露过的夹具，不是普通用户输入的端到端测试。作者 Node 测试使用 SDK/网络 mock，真实引擎、GPU、模型及平台仍需额外条件。根代码 MIT，未安装、获取媒体、生成或执行测试。"
+  },
+  "resource:uemcp-atdev": {
+    "summary": "基于 Unreal 现有 Python 远程执行接口的编辑器 MCP 桥接工具，含结构化结果及谨慎的失败处理。",
+    "detail": "固定桥接实现每次使用新结果标记、解析 JSON，并区分尚未发送的错误与结果未知，避免重复执行编辑。协议测试使用模拟编辑器和 socket 对、模拟重连，不是实际 Unreal 会话。引擎远程执行接口无认证且可在编辑器进程执行 Python；只适合用户自行控制的本地环境，不应暴露到网络或共享项目。根代码 MIT，未连接、执行、安装引擎或运行测试。"
+  },
+  "resource:agent-skill-godot-fernforestgames": {
+    "summary": "面向 Godot 4 的开发技能，涵盖文档查询、类型化 GDScript、语法检查和 GUT 测试。",
+    "detail": "固定技能依赖单独的 Godot 文档及编辑器 MCP，描述导入、语法验证与测试。脚本检查非插件目录的 GDScript，通过 Godot headless check-only 与特定错误文本判断结果，但并不检查所有进程退出状态；不能证明运行正确或可玩。根代码 MIT，未安装或独立执行任何依赖、MCP 或引擎。"
+  },
+  "resource:godot-mcp-chatgpt-aaaynmmm": {
+    "summary": "以项目为范围的 Godot 编辑器 MCP 插件，以紧凑工具接口支持场景编辑、检查、试玩与诊断。",
+    "detail": "固定注册表暴露场景、脚本、运行时和诊断接口及分组操作，本地服务仅绑定回环且选择随机路径；隧道 stub 测试验证夹具授权与请求关联，并非真实远端连接器。作者报告 Windows 和 Godot 4.7.2 回归测试，未独立复现。远程编辑桥可修改活动项目，需用户控制凭据及隔离环境。根代码 MIT，未连接、录入凭据、安装或运行引擎与测试。"
+  },
+  "resource:ue5-mcp-cutehusky": {
+    "summary": "Unreal Engine 5 编辑器插件和 Python MCP 集成，面向内容编辑、能力检查及测试流程。",
+    "detail": "固定插件清单标明 beta 状态和引擎插件依赖，Python 启动脚本可能创建虚拟环境并安装依赖。能力冒烟测试断言响应结构与各类别支持标记，不证明任务成功或完整功能覆盖。作者截至 2026 年 11 月 3 日明确记录 60 个未测试、部分验证或受阻的条目，报告 UE 5.7.1 Windows 测试。需隔离编辑器项目；根代码 MIT，未执行引擎、依赖安装及测试。"
+  },
+  "resource:godot-antigravity-mcp-kmaksuut": {
+    "summary": "面向 Google Antigravity 的 Godot 编辑器桥接工具，包含运行观察、项目诊断和本地开发功能。",
+    "detail": "固定 WebSocket 实现默认绑定回环，但可配置监听主机且令牌可选，不代表安全保证。stdio 测试源创建临时夹具，检查工具、诊断、脚本大纲和知识逻辑，不是实际游戏端到端质量验证。Android 部署和编辑器修改需隔离且授权；根代码 MIT，未连接设备、输入凭据、安装或运行测试。"
+  },
+  "resource:unity-code-mcp-server-signal-loop": {
+    "summary": "Unity 编辑器 MCP 工具注册与游戏视图测试桥接，面向脚本执行、编辑操作、输入与观察。",
+    "detail": "固定注册表通过反射发现工具类型并处理类型加载失败。EditMode 测试覆盖夹具工具、提示及资源注册，PlayMode 测试源使用 Unity Input System 设备与 action assets。生成的 C# 具有编辑器权限，只宜用于授权隔离项目。作者报告特定 Unity 版本，未独立运行、安装引擎或执行测试；根代码 MIT。"
+  },
+  "resource:playcaller-takashicompany": {
+    "summary": "面向 Unity 编辑器的 MCP 输入与截图桥接，支持坐标式游戏测试操作。",
+    "detail": "固定包 0.1.4 目标 Unity 2022.3；C# 输入处理要求 Play Mode，将截图左上原点坐标映射到引擎坐标，通过射线检测分发 EventSystem 事件。属于引擎内模拟输入，不证明操作系统级行为。截图输出可接受绝对文件名，需受控路径及隔离项目。根代码 MIT，未执行源码、安装或独立测试。"
+  },
+  "resource:gameplay-mcp-nowsprinting": {
+    "summary": "嵌入 Unity 玩家构建的 MCP 服务，向代理暴露游戏定义的动作、场景检查与截图。",
+    "detail": "固定 HTTP 监听器服务管理会话传输，监听地址可配置；集成测试源以客户端 SDK 连接，检查工具发现和禁用状态，测试使用通配监听。不能据此证明认证安全性或正常玩法覆盖。作者描述 IL2CPP 支持及反射保留要求。运行桥需隔离，未经明确授权不应放入公开构建。根代码 MIT，未连接网络、运行玩家程序、安装或执行测试。"
   }
 }
