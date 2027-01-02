@@ -92359,5 +92359,80 @@
         "Paper and fixed manuscript reviewed. The project page was inaccessible during review; no verified public author implementation or dataset. No retry or alternate access, code execution, model, video, audio or data downloaded."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2611-40922",
+    "title": "Adversarial Procedural Modeling: Learning Programs for Building Interiors",
+    "description": "Develop reusable probabilistic scene programs through generator and discriminator agents, with constraint checks and provenance for interior layout failures.",
+    "authors": "Fedor Rodionov, Christian Stippel, Michael Birsak, Florian Rist, Ivan Viola, John Femiani, Peter Wonka",
+    "year": 2026,
+    "publication": "arXiv preprint (v1 reviewed)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Procedural modeling",
+      "Scene generation",
+      "Constraint verification",
+      "Source provenance"
+    ],
+    "url": "https://arxiv.org/abs/2611.40922v1",
+    "arxivId": "2611.40922",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40922v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2611.40922v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2611.40922v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://olddelorean.github.io/APM/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2611.40922v1"
+      }
+    ],
+    "classification": "The generator and discriminator agents develop a reusable probabilistic program and constraint checks for virtual building interiors. Execution provenance connects failures to emitting source lines, not full dataflow. The authors report 70% preference over Infinigen Indoors and 450-fold faster sampling; the timing excludes one-time development, setup, evaluation and rendering. The evaluated single-storey homes and static interiors do not establish generality across game levels or engine readiness. The reported evaluation has not been independently reproduced.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://olddelorean.github.io/APM/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.40922v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2611.40922v1"
+        },
+        {
+          "label": "Author project (release pending at review)",
+          "url": "https://olddelorean.github.io/APM/"
+        }
+      ],
+      "notes": [
+        "The author project announced code and supplemental materials as forthcoming at review; no confirmed released implementation. Comparison scope is static interiors; two ablations are single runs and Holodeck only partially completed the comparison batch. No implementation, model, data, video or audio downloaded or executed."
+      ]
+    }
   }
 ]

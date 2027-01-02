@@ -116,6 +116,10 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Simwren | Daniel Dewhurst | creator | [Primary source](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE) | No published project mark | Maintainer name only |
 | Susuki | Baylel Games | creator | [Primary source](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE) | No published project mark | Maintainer name only |
 | Game Performance Optimization | skvdhshuk-blip | creator | [Primary source](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/LICENSE) | No published project mark | Maintainer name only |
+| Space3d | SpaceCorps | creator | [Primary source](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/NOTICE) | No published project mark | Maintainer name only |
+| Ponko | Leon Mamić | creator | [Primary source](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/NOTICE) | No published project mark | Maintainer name only |
+| Collider | Lucas Almeida | creator | [Primary source](https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/LICENSE) | No published project mark | Maintainer name only |
+| Kaiju Engine | Brent Farris and Kaiju Engine authors | creator | [Primary source](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -1103,6 +1107,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | godot-assistant | godot-assistant contributors | creator | [Primary source](https://github.com/jmsansan/godot-assistant/blob/f753ed17cefb6e305c7937979a1df3c026dd72bc/LICENSE) | No published project mark | Maintainer name only |
 | Funplay MCP for Godot | FunplayAI | creator | [Primary source](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE) | No published project mark | Maintainer name only |
 | AI Game Jam Starter | AI Game Jam Starter contributors | creator | [Primary source](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE) | No published project mark | Maintainer name only |
+| Claude Code Gamedev Pipeline | Muzzamil Khalid | creator | [Primary source](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/blob/11e05d710dbbeb11e50cd87050ce61f9e1e269a5/LICENSE) | No published project mark | Maintainer name only |
+| WASD Engine Harness | WASDEngine | creator | [Primary source](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/wasdengine/FORK.md) | No published project mark | Maintainer name only |
+| ref2game-godot | nik48rus | creator | [Primary source](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/CHANGES.md) | No published project mark | Maintainer name only |
+| Godot MCP (Vollkorn Games) | Vollkorn-Games | creator | [Primary source](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/README.md) | No published project mark | Maintainer name only |
+| Game MCP (xthenyo) | xthenyo | creator | [Primary source](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -1633,6 +1642,22 @@ Public pinned maintainer MIT code license; creator identity only. No logo, media
 ### Game Performance Optimization
 
 Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.
+
+### Space3d
+
+Pinned NOTICE identifies copyright holder SpaceCorps; Apache-2.0 source license, separate third-party code/assets. Maintainer name only; no media or logo, installation, runtime or benchmark verification.
+
+### Ponko
+
+Pinned NOTICE credits Leon Mamić and contributors; name-only attribution, no logo or media. MIT or Apache-2.0 source licensing; separate dependency and asset terms.
+
+### Collider
+
+Pinned MIT license identifies Lucas Almeida as copyright holder; maintainer name only, no logo or example media, third-party dependency and asset rights not assessed.
+
+### Kaiju Engine
+
+Pinned LICENSE lists Brent Farris and Kaiju Engine authors; name-only attribution. License is labeled MIT with added introductory text. No logo, media, installations or independent verification of third-party terms.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -5581,6 +5606,26 @@ Pinned MIT source attribution; maintainer name only, no logo or media. No instal
 ### AI Game Jam Starter
 
 Pinned MIT source and maintainer attribution; no logo or media. No installation, independent runtime or security verification.
+
+### Claude Code Gamedev Pipeline
+
+Pinned MIT software/documentation attribution; media explicitly excluded; maintainer name only, no logo or media. No execution or compatibility verification.
+
+### WASD Engine Harness
+
+Pinned fork maintenance identifies WASDEngine fork of DeepSeek Harness; GPL-3.0-only fork and upstream MIT notice. Name-only maintainer credit; no media/logo or third-party reuse rights.
+
+### ref2game-godot
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Godot MCP (Vollkorn Games)
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Game MCP (xthenyo)
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 
 ### SWE-Game
 

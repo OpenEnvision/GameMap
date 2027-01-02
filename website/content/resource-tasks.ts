@@ -58,6 +58,10 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "whetstone-galaxygaming9999",
           "simwren-danjdewhurst",
           "susuki-baylel-games",
+          "space3d-engine",
+          "ponko-engine",
+          "collider-go-engine",
+          "kaiju-engine",
         ],
       },
       {
@@ -698,6 +702,11 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-assistant-jmsansan",
           "funplay-mcp-godot",
           "ai-game-jam-starter-mkrn",
+          "claude-code-gamedev-pipeline-maimuzamilhu",
+          "wasd-engine-harness",
+          "ref2game-godot",
+          "vollkorn-godot-mcp",
+          "xthenyo-game-mcp",
         ],
       },
       {

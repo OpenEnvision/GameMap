@@ -765,6 +765,15 @@
 | Funplay MCP for Godot | FunplayAI | 维护者 | [一手来源](https://github.com/FunplayAI/funplay-godot-mcp/blob/ec595d2d9b3e664bf7d15064f140f121c07e7d97/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | AI Game Jam Starter | AI Game Jam Starter contributors | 维护者 | [一手来源](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | 3D Lab Skills | LumosLab-Innovation | 维护者 | [一手来源](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json) | 仅署名维护者 | 仅显示维护者名称 |
+| Claude Code Gamedev Pipeline | Muzzamil Khalid | 维护者 | [一手来源](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/blob/11e05d710dbbeb11e50cd87050ce61f9e1e269a5/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Space3d | SpaceCorps | 维护者 | [一手来源](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/NOTICE) | 仅署名维护者 | 仅显示维护者名称 |
+| Ponko | Leon Mamić | 维护者 | [一手来源](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/NOTICE) | 仅署名维护者 | 仅显示维护者名称 |
+| Collider | Lucas Almeida | 维护者 | [一手来源](https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Kaiju Engine | Brent Farris and Kaiju Engine authors | 维护者 | [一手来源](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| WASD Engine Harness | WASDEngine | 维护者 | [一手来源](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/wasdengine/FORK.md) | 仅署名维护者 | 仅显示维护者名称 |
+| ref2game-godot | nik48rus | 维护者 | [一手来源](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/CHANGES.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP (Vollkorn Games) | Vollkorn-Games | 维护者 | [一手来源](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Game MCP (xthenyo) | xthenyo | 维护者 | [一手来源](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3795,3 +3804,39 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### 3D Lab Skills
 
 维护者：LumosLab-Innovation。固定仓库提交：[6b76a5802384](https://github.com/LumosLab-Innovation/3D-lab-skills/tree/6b76a58023842dfdea9b255b2d8fa4cd4184646b)；[GPL-3.0-only 代码许可](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Claude Code Gamedev Pipeline
+
+维护者：Muzzamil Khalid。固定仓库提交：[11e05d710dbb](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/tree/11e05d710dbbeb11e50cd87050ce61f9e1e269a5)；[MIT 软件及文档许可](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/blob/11e05d710dbbeb11e50cd87050ce61f9e1e269a5/LICENSE)，媒体明确不在许可内。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Space3d
+
+维护者：SpaceCorps。固定仓库提交：[f7a4b601ce05](https://github.com/SpaceCorps/Space3d/tree/f7a4b601ce05628ce97d72876c6dc3f1816aabfa)；[Apache-2.0 许可](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/LICENSE)；[NOTICE](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/NOTICE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装、执行或验证第三方资产权利。
+
+### Ponko
+
+维护者：Leon Mamić。固定仓库提交：[d9ece7e36010](https://github.com/ponkoengine/ponko/tree/d9ece7e36010a77da5d8101d0247a3339e731bee)；[MIT](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/LICENSE-MIT) / [Apache-2.0](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/LICENSE-APACHE) 双许可；[NOTICE](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/NOTICE)。仅收录公开资源和维护者名称，未使用标志、媒体或第三方资产，未安装或执行。
+
+### Collider
+
+维护者：Lucas Almeida。固定仓库提交：[4a5f9135d1cb](https://github.com/LucasAntunesdeAlmeida/Collider/tree/4a5f9135d1cb594fde3978c72a303a6aa1e1022b)；[MIT 许可](https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/LICENSE)。仅收录公开资源及维护者名称，未使用标志、媒体或第三方资产，未安装或执行。
+
+### Kaiju Engine
+
+维护者：Brent Farris 与 Kaiju Engine 作者。固定仓库提交：[68f3e2630363](https://github.com/KaijuEngine/kaiju/tree/68f3e263036331d477ae02699a6a0eb9f15c4701)；[LICENSE](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/LICENSE) 标为 MIT 并含额外开头文字。仅收录公开资源及维护者名称，未使用标志、媒体或第三方资产，未安装或执行。
+
+### WASD Engine Harness
+
+维护者：WASDEngine。固定仓库提交：[c6327a5d95ad](https://github.com/WASDEngine/WASD-Engine/tree/c6327a5d95ad3f4609dbd4ef97790ca32493738b)；[分支及许可说明](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/wasdengine/FORK.md)；[GPL-3.0](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/LICENSE)，上游 DeepSeek Harness 的 MIT 署名保留。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### ref2game-godot
+
+维护者：nik48rus。固定仓库提交：[07f64b788255](https://github.com/nik48rus/ref2game-godot/tree/07f64b788255bf0605cbb6117b84dc1bdf0bb97b)；[项目文档](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/CHANGES.md)；[MIT 许可](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/LICENSE)，studioigor 上游 MIT 署名保留。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Godot MCP (Vollkorn Games)
+
+维护者：Vollkorn-Games。固定仓库提交：[632530638448](https://github.com/Vollkorn-Games/godot-mcp/tree/632530638448ea3e79394fbf74e9a5c92c4b67e5)；[项目文档](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/README.md)；[MIT 许可](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/LICENSE)，Solomon Elias 上游 MIT 署名保留。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Game MCP (xthenyo)
+
+维护者：xthenyo。固定仓库提交：[adb704be3edb](https://github.com/xthenyo/game-mcp/tree/adb704be3edbdd34a01f7a7713a243edb731b16d)；[项目文档](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md)；[MIT 许可](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/LICENSE)，Game MCP Contributors MIT 署名保留。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。

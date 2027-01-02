@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1143 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1152 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,11 +27,11 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
-- [3. 引擎与渲染](#engines) — 170 项资源
+- [3. 引擎与渲染](#engines) — 174 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
 - [5. 3D 资产与动画](#3d) — 274 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 235 项资源
+- [7. 游戏生成与设计](#production) — 240 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -927,6 +927,10 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 | [b2d](https://github.com/bjarneo/b2d) · 2026 | Blood 语言二维/三维游戏引擎及原生/WASM构建链。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 测试验证 |
 | [Corvus](https://github.com/AegisOdin/Corvus) · 2026 | 面向 Agent 的本地优先 Rust/Bevy 游戏引擎，支持文本协议、无窗口脚本物理测试和快照。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
 | [Yantra Engine](https://github.com/sbdhkfl/yantra-engine) · 2026 | Rust/wgpu 三维引擎，支持结构化场景、离屏渲染与脚本化遥测断言。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
+| [Space3d](https://github.com/SpaceCorps/Space3d) · 2027 | 跨平台 Rust 3D 游戏引擎，支持固定步长模拟、无渲染测试及截图对比。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Ponko](https://github.com/ponkoengine/ponko) · 2026 | 面向代码开发的 Rust 2D/3D 游戏引擎，提供 C/C++ 绑定、MCP 控制接口和无头游戏开发验收任务。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Collider](https://github.com/LucasAntunesdeAlmeida/Collider) · 2026 | 以碰撞为核心的 Go 2D 游戏引擎，支持无头模拟及供编程代理使用的结构化观察和动作接口。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Kaiju Engine](https://github.com/KaijuEngine/kaiju) · 2023 | Go 与 Vulkan 2D/3D 游戏引擎，提供可视化编辑器、Lua 自动化及 MCP 游戏状态检查与测试。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | 标志性的开源回合制末世生存 Roguelike 游戏，拥有程序化开放世界（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | 使用 C++ 编写的开源太空探索、星际贸易与舰队战斗沙盒游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | 经典的开源奇幻回合制战术策略游戏，含多条单人战役与在线对战（GPL-2.0+）。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 运行时 AI / 发布 |
@@ -1212,6 +1216,30 @@ Rust 嵌入 Luau 在 Roblox 外加载规则模块，相同seed前后比较，近
 固定版本源码提供 Simulation trait、定时输入、帧截图及对 JSON 遥测路径的条件断言。测试报告和 PNG 帧设计为与正常渲染器共享；未独立验证 GPU、渲染或确定性结果。精确源码树包含启动模板 smoke 与 game-over 测试 JSON；未发现对应 push CI。MIT 源码许可，第三方与模板素材另计。
 
 标签: `Rust` · `wgpu` · `Headless rendering` · `Agent engine` · `Telemetry assertions`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/sbdhkfl/yantra-engine/tree/8ac682bff28a07b1bb724b72fa7afbe634c6bba1) · [Pinned project code license](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE) · [Pinned author documentation](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/README.md) · [Pinned test or implementation source](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/src/script.rs)
+
+**[Space3d](https://github.com/SpaceCorps/Space3d)**
+
+固定工作区版本为 0.5.0，Rust 1.98，Apache-2.0。初始输入测试使用无渲染 TestApp、固定 tick、按键与触摸注入、区域边界以及脚本运行可复现断言。文档还介绍 wgpu 渲染、编辑器与截图对比报告。NOTICE 区分早期专有许可文本及第三方条款；未独立运行、安装、测量性能或核实资产复用。
+
+标签: `Rust` · `Game engine` · `Fixed-step simulation` · `Headless tests` · `wgpu`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/SpaceCorps/Space3d/tree/f7a4b601ce05628ce97d72876c6dc3f1816aabfa) · [Pinned README](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/README.md) · [Pinned Cargo workspace](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/Cargo.toml) · [Pinned starter input tests](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/src/crates/space3d-cli/templates/basic/tests/input.rs) · [Pinned Apache-2.0 LICENSE](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/LICENSE) · [Pinned NOTICE](https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/NOTICE)
+
+**[Ponko](https://github.com/ponkoengine/ponko)**
+
+固定工作区声明版本 0.2.0，README 描述向 0.3.0 的开发进度，源码采用 MIT 或 Apache-2.0 双许可。代理指南介绍固定 tick 输入场景、实时状态检查、截图、性能分析、只读模式及包含脚本解和负对照的 12 项验收任务。固定基线列出 41 项预期检查及 55 项负对照，指南报告 56 项，计数存在差异。这些是仓库记录，并非独立运行结果。指南称尚无用这些工具完成的完整游戏；README 说明没有 CI，编辑器仍属实验性质。未安装、运行引擎、测试性能或使用资产。
+
+标签: `Rust` · `C/C++` · `Game engine` · `MCP` · `Headless testing`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/ponkoengine/ponko/tree/d9ece7e36010a77da5d8101d0247a3339e731bee) · [Pinned README](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/README.md) · [Pinned Cargo manifest](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/Cargo.toml) · [Pinned agent guide](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/book/src/agents.md) · [Pinned acceptance baseline](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/crates/ponko_mcp/tests/suite/baseline.json) · [Pinned MIT license](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/LICENSE-MIT) · [Pinned Apache-2.0 license](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/LICENSE-APACHE) · [Pinned NOTICE](https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/NOTICE)
+
+**[Collider](https://github.com/LucasAntunesdeAlmeida/Collider)**
+
+固定 Go 1.26.5 模块依赖 Ebitengine 2.10.4，引擎源码采用 MIT 许可。README 介绍代码优先场景、对象碰撞、MCP 观察/动作/重置接口，以及可选的人机同场窗口模式。固定代理测试源码包含 9 项测试，覆盖输入、移动、拾取碰撞、场景切换、小型测试场景的重复性、状态观察及禁止代理访问或录制。仅完成静态源码审阅，未独立运行测试、引擎、游戏、性能实验或演示媒体；测试场景的重复性不代表所有游戏均具确定性。
+
+标签: `Go` · `Ebitengine` · `2D game engine` · `MCP` · `Headless testing`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/LucasAntunesdeAlmeida/Collider/tree/4a5f9135d1cb594fde3978c72a303a6aa1e1022b) · [Pinned README](https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/README.md) · [Pinned Go module](https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/go.mod) · [Pinned headless and agent tests](https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/agent_test.go) · [Pinned MIT license](https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/LICENSE)
+
+**[Kaiju Engine](https://github.com/KaijuEngine/kaiju)**
+
+固定 Go 模块声明 1.27.0。README 与自动化文档区分内存无头场景、实时未保存编辑状态和带检测接口的游戏会话。固定 Lua 平台示例断言时间轴长度、采样位置、固定步长运动及暂停后的运动停止。仓库许可标为 MIT，并含额外开头文字；未审计第三方条款。编辑器仍在积极开发，文档列出破坏性变更，旧内容结构没有自动迁移。仅静态源码审阅，未独立安装、运行、执行性能实验或核实资产复用。
+
+标签: `Go` · `Vulkan` · `Game engine` · `Lua` · `MCP`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/KaijuEngine/kaiju/tree/68f3e263036331d477ae02699a6a0eb9f15c4701) · [Pinned README](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/README.md) · [Pinned Go module](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/src/go.mod) · [Pinned MCP automation documentation](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/docs/engine/automation_mcp.md) · [Pinned platform test example](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/docs/examples/automation/check_platform.lua) · [Pinned LICENSE](https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/LICENSE)
 
 **[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
 
@@ -8902,6 +8930,11 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [godot-assistant](https://github.com/jmsansan/godot-assistant) · 2026 | TypeScript MCP 助手，用于 Godot 项目离线检查与可选实时编辑器、游戏证据。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Funplay MCP for Godot](https://github.com/FunplayAI/funplay-godot-mcp) · 2026 | Godot 编辑器内嵌 MCP 服务，覆盖场景、脚本与运行模式流程。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [AI Game Jam Starter](https://github.com/mkrn/ai-game-jam-starter) · 2026 | Three.js 与 Rapier 游戏模板，含小游戏引擎辅助模块及面向智能体的诊断。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Claude Code Gamedev Pipeline](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline) · 2026 | 面向规划、Unity 与 Blender 工作流、量化工单及资产准备的 Agent Skill 文档。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [WASD Engine Harness](https://github.com/WASDEngine/WASD-Engine) · 2026 | 面向游戏开发的 DeepSeek Harness 分支，提供 Blender 集成、游戏运行与检查工具，以及面向其他编程代理的 MCP 连接。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [ref2game-godot](https://github.com/nik48rus/ref2game-godot) · 2026 | 从 MIT ref2game 技能改编的 Blender 与 Godot 3D 游戏切片工作流，包含 GLB 素材、项目模板及游戏状态 QA。 | 工具与平台 | 场景 / 美术资产 / 测试验证 |
+| [Godot MCP (Vollkorn Games)](https://github.com/Vollkorn-Games/godot-mcp) · 2026 | 基于 Coding-Solo 服务的 TypeScript Godot MCP 分支，补充交互式试玩控制、项目编写及 GUT 测试执行。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Game MCP (xthenyo)](https://github.com/xthenyo/game-mcp) · 2026 | 面向 Claude Code 的游戏项目脚手架，支持 Web 和 Unity 2D/3D 项目的任务与角色协调。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9584,6 +9617,36 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定 1.0.0 私有项目模板导出相机、输入、物理与动画工具及 setup/update 循环。check 脚本解析参数、尝试临时 Vite 构建、检查资产路径并启发式检查未导入的引擎标识符；并非完整玩法验证器。作者另描述浏览器快照工具及教学流程。未安装模板、获取资产、媒体或运行游戏。
 
 标签: `Three.js` · `Rapier` · `Template` · `QA`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/mkrn/ai-game-jam-starter/tree/73c08f1ee4cb56ca602751090a1e09cf70df88b2) · [Pinned project documentation](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/README.md) · [Pinned LICENSE](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/LICENSE) · [Pinned package.json](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/package.json) · [Pinned check.mjs](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/scripts/check.mjs) · [Pinned index.js](https://github.com/mkrn/ai-game-jam-starter/blob/73c08f1ee4cb56ca602751090a1e09cf70df88b2/src/engine/index.js)
+
+**[Claude Code Gamedev Pipeline](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline)**
+
+固定版本规划、编辑器连接和工单文档描述灰盒范围、编辑器测试、量化验收标准与批量回归复核。维护者报告用于恐怖游戏，未独立复现。MIT 涵盖软件与文档，仓库明确游戏截图、预告、横幅和标志保留权利。未安装、连接编辑器、执行游戏、获取音视频或验证运行依赖。
+
+标签: `Agent Skills` · `Unity` · `Blender` · `Development workflow`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/tree/11e05d710dbbeb11e50cd87050ce61f9e1e269a5) · [Pinned planning skill](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/blob/11e05d710dbbeb11e50cd87050ce61f9e1e269a5/skills/gamedev-pipeline/SKILL.md) · [Pinned work-order skill](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/blob/11e05d710dbbeb11e50cd87050ce61f9e1e269a5/skills/game-dev-work-orders/SKILL.md) · [Pinned editor skill](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/blob/11e05d710dbbeb11e50cd87050ce61f9e1e269a5/skills/unity-editor-bridge/SKILL.md) · [Pinned LICENSE](https://github.com/Maimuzamilhu/claude-code-gamedev-pipeline/blob/11e05d710dbbeb11e50cd87050ce61f9e1e269a5/LICENSE)
+
+**[WASD Engine Harness](https://github.com/WASDEngine/WASD-Engine)**
+
+固定版本分支文档明确区分上游 DeepSeek Harness 和游戏开发专有包。固定游戏 MCP 包声明 1.3.4 及 GPL-3.0-only，并保留上游 MIT 署名。Godot 包文档描述管理式 LibGodot、每会话独立进程、截图、日志、GDScript 检查及有界游戏运行；游戏开发包组亦说明 Blender 与 Unreal 集成。桌面端需要单独下载运行时，账户服务、反馈遥测及第三方许可有独立边界。未安装、登录、付款、获取模型或媒体、运行引擎或验证运行依赖及功能。
+
+标签: `Agent harness` · `Godot` · `Blender` · `Unreal Engine` · `MCP`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/WASDEngine/WASD-Engine/tree/c6327a5d95ad3f4609dbd4ef97790ca32493738b) · [Pinned fork maintenance and license notes](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/wasdengine/FORK.md) · [Pinned game development packages](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/packages/gamedev/README.md) · [Pinned game MCP package manifest](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/packages/gamedev/game-mcp/package.json) · [Pinned Godot package documentation](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/packages/gamedev/godot/README.md) · [Pinned GPL-3.0 license](https://github.com/WASDEngine/WASD-Engine/blob/c6327a5d95ad3f4609dbd4ef97790ca32493738b/LICENSE)
+
+**[ref2game-godot](https://github.com/nik48rus/ref2game-godot)**
+
+固定版本分支将上游 2D WebGL 引擎替换为 Blender 网格、骨骼及动作制作和 Godot 4.7 游戏模板。审阅的 QA 脚本以固定帧率捕获指定视口状态、采样骨骼位置并估算着地脚部移动，还调用游戏专有 QA 钩子。这是实现和作者文档证据，并非经验证的指标或独立运行。MIT 保留 studioigor 署名；生成器、引擎和媒体权利独立。未安装、执行、访问媒体或使用外部 AI。
+
+标签: `Claude Code` · `Godot` · `Blender` · `GLB` · `Game QA`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/nik48rus/ref2game-godot/tree/07f64b788255bf0605cbb6117b84dc1bdf0bb97b) · [Pinned project documentation](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/README.md) · [Pinned fork changes](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/CHANGES.md) · [Pinned MIT license](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/LICENSE) · [Pinned implementation](https://github.com/nik48rus/ref2game-godot/blob/07f64b788255bf0605cbb6117b84dc1bdf0bb97b/templates/godot/game/qa.gd)
+
+**[Godot MCP (Vollkorn Games)](https://github.com/Vollkorn-Games/godot-mcp)**
+
+固定 README 区分此分支与 Coding-Solo 上游，并记录持久 TCP 桥接、输入和视口检查、状态快照及测试序列。审阅的测试处理器检查项目和 GUT 路径，以超时调用无头 Godot 并解析测试输出；回退解析不是独立测试通过的证明。包保留上游包身份与 MIT 许可署名。未独立验证工具数量或测试覆盖，未安装、执行或访问游戏媒体。
+
+标签: `Godot` · `MCP` · `TypeScript` · `GUT` · `Playtesting`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/Vollkorn-Games/godot-mcp/tree/632530638448ea3e79394fbf74e9a5c92c4b67e5) · [Pinned project documentation](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/README.md) · [固定版本的包清单](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/package.json) · [Pinned MIT license](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/LICENSE) · [Pinned implementation](https://github.com/Vollkorn-Games/godot-mcp/blob/632530638448ea3e79394fbf74e9a5c92c4b67e5/src/handlers/test-handlers.ts)
+
+**[Game MCP (xthenyo)](https://github.com/xthenyo/game-mcp)**
+
+固定仓库包清单声明 game-mcp 1.0.2 和 MIT。模板描述设计文档优先工作流及规划、工程、美术和 QA 角色；审阅的 Python MCP 任务实现检测相似标题、报告文件重叠、检查认领角色及依赖条件并要求完成前自审。文件冲突会被报告，而非全部阻止。可选供应商凭据及素材生成的能力和权利独立。未安装、访问凭据、执行或生成游戏及媒体。
+
+标签: `Claude Code` · `Unity` · `MCP` · `Multi-agent` · `Project scaffolding`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/xthenyo/game-mcp/tree/adb704be3edbdd34a01f7a7713a243edb731b16d) · [Pinned project documentation](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/README.md) · [固定版本的包清单](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/package.json) · [Pinned MIT license](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/LICENSE) · [Pinned implementation](https://github.com/xthenyo/game-mcp/blob/adb704be3edbdd34a01f7a7713a243edb731b16d/templates/common/src/game_mcp/mcp_team/tools/tasks.py)
 
 **[Tiled](https://www.mapeditor.org/)**
 

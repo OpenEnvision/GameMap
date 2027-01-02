@@ -3329,5 +3329,222 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "space3d-engine",
+    "name": "Space3d",
+    "category": "engines",
+    "type": "tool",
+    "summary": "A cross-platform Rust 3D game engine with fixed-step gameplay simulation, headless tests and screenshot comparisons.",
+    "detail": "Pinned workspace reports version 0.5.0, Rust 1.98 and Apache-2.0. The starter input tests use a no-render TestApp, fixed ticks, keyboard and touch injection, arena boundaries and a scripted reproducibility assertion. Documentation also describes wgpu rendering, the editor and screenshot comparison reports. NOTICE distinguishes older proprietary license text and third-party terms; no independent runtime, installation, benchmark or asset reuse verification.",
+    "tags": [
+      "Rust",
+      "Game engine",
+      "Fixed-step simulation",
+      "Headless tests",
+      "wgpu"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/SpaceCorps/Space3d",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/SpaceCorps/Space3d/tree/f7a4b601ce05628ce97d72876c6dc3f1816aabfa"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/README.md"
+      },
+      {
+        "label": "Pinned Cargo workspace",
+        "url": "https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/Cargo.toml"
+      },
+      {
+        "label": "Pinned starter input tests",
+        "url": "https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/src/crates/space3d-cli/templates/basic/tests/input.rs"
+      },
+      {
+        "label": "Pinned Apache-2.0 LICENSE",
+        "url": "https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/LICENSE"
+      },
+      {
+        "label": "Pinned NOTICE",
+        "url": "https://github.com/SpaceCorps/Space3d/blob/f7a4b601ce05628ce97d72876c6dc3f1816aabfa/NOTICE"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "ponko-engine",
+    "name": "Ponko",
+    "category": "engines",
+    "type": "tool",
+    "summary": "A code-first Rust 2D/3D engine with C/C++ bindings, an MCP control surface and headless game-development acceptance tasks.",
+    "detail": "The pinned workspace declares 0.2.0 while its README describes development toward 0.3.0, with MIT or Apache-2.0 source licensing. The agent guide documents fixed-tick input scenarios, live state inspection, screenshots, profiling, read-only mode and a twelve-task acceptance suite with scripted solutions and negative controls. The pinned baseline lists 41 expected checks and 55 controls; the guide reports 56, so the control counts differ. These are repository records, not independently run results. The guide states no complete game has been produced with the tools; the README notes no CI and an experimental editor. No installation or engine, benchmarks or assets run.",
+    "tags": [
+      "Rust",
+      "C/C++",
+      "Game engine",
+      "MCP",
+      "Headless testing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ponkoengine/ponko",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ponkoengine/ponko/tree/d9ece7e36010a77da5d8101d0247a3339e731bee"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/README.md"
+      },
+      {
+        "label": "Pinned Cargo manifest",
+        "url": "https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/Cargo.toml"
+      },
+      {
+        "label": "Pinned agent guide",
+        "url": "https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/book/src/agents.md"
+      },
+      {
+        "label": "Pinned acceptance baseline",
+        "url": "https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/crates/ponko_mcp/tests/suite/baseline.json"
+      },
+      {
+        "label": "Pinned MIT license",
+        "url": "https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/LICENSE-MIT"
+      },
+      {
+        "label": "Pinned Apache-2.0 license",
+        "url": "https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/LICENSE-APACHE"
+      },
+      {
+        "label": "Pinned NOTICE",
+        "url": "https://github.com/ponkoengine/ponko/blob/d9ece7e36010a77da5d8101d0247a3339e731bee/NOTICE"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "collider-go-engine",
+    "name": "Collider",
+    "category": "engines",
+    "type": "tool",
+    "summary": "A collision-first Go 2D game engine with headless simulation and a structured observation and action interface for coding agents.",
+    "detail": "Pinned Go 1.26.5 module uses Ebitengine 2.10.4 and MIT-licensed engine source. The README documents code-first scenes, object collisions, an MCP observe/act/reset interface and optional human-agent windowed play. The pinned agent test source contains nine tests for input, movement, pickup collision, scene transitions, repeatability on a tiny test fixture, state observations and disallowing agent access or recording. This is static source review: no tests, engine, game, benchmark or demonstration media independently run, and fixture repeatability does not establish determinism across all games.",
+    "tags": [
+      "Go",
+      "Ebitengine",
+      "2D game engine",
+      "MCP",
+      "Headless testing"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/LucasAntunesdeAlmeida/Collider",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LucasAntunesdeAlmeida/Collider/tree/4a5f9135d1cb594fde3978c72a303a6aa1e1022b"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/README.md"
+      },
+      {
+        "label": "Pinned Go module",
+        "url": "https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/go.mod"
+      },
+      {
+        "label": "Pinned headless and agent tests",
+        "url": "https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/agent_test.go"
+      },
+      {
+        "label": "Pinned MIT license",
+        "url": "https://github.com/LucasAntunesdeAlmeida/Collider/blob/4a5f9135d1cb594fde3978c72a303a6aa1e1022b/LICENSE"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "kaiju-engine",
+    "name": "Kaiju Engine",
+    "category": "engines",
+    "type": "tool",
+    "summary": "A Go and Vulkan 2D/3D game engine with a visual editor, Lua automation and MCP gameplay inspection and testing.",
+    "detail": "The pinned Go module declares 1.27.0. Its README and automation documentation distinguish an in-memory headless stage, live unsaved editor state and an instrumented game session. The pinned Lua platform example asserts timeline duration, a sampled position, movement over fixed steps and that pausing the timeline stops movement. The repository license is labeled MIT and contains additional introductory text; third-party terms not assessed. The editor is under active development with documented breaking changes and no automatic migration for the older content layout. Static source review only; no independent installation, runtime, benchmark or asset reuse verification.",
+    "tags": [
+      "Go",
+      "Vulkan",
+      "Game engine",
+      "Lua",
+      "MCP"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/KaijuEngine/kaiju",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/KaijuEngine/kaiju/tree/68f3e263036331d477ae02699a6a0eb9f15c4701"
+      },
+      {
+        "label": "Pinned README",
+        "url": "https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/README.md"
+      },
+      {
+        "label": "Pinned Go module",
+        "url": "https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/src/go.mod"
+      },
+      {
+        "label": "Pinned MCP automation documentation",
+        "url": "https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/docs/engine/automation_mcp.md"
+      },
+      {
+        "label": "Pinned platform test example",
+        "url": "https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/docs/examples/automation/check_platform.lua"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/KaijuEngine/kaiju/blob/68f3e263036331d477ae02699a6a0eb9f15c4701/LICENSE"
+      }
+    ],
+    "year": 2023,
+    "verified": "2027-01-02"
   }
 ]
