@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1175 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1189 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1175 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 174 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 280 resources
+- [5. 3D assets & animation](#3d) — 284 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 257 resources
+- [7. Game creation & design](#production) — 267 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5472,6 +5472,8 @@ Tags: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. Sour
 | [Mesh Wizard](https://github.com/millZach/Mesh-Wizard) · 2026 | A Blender character and prop review skill with reference alignment and exported animation intersection checks. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender AI Plugin (Proyecto 26)](https://github.com/proyecto26/blender-ai-plugin) · 2026 | Blender MCP production skills with mesh validation and engine-oriented export guidance. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender Skill (Littleworker)](https://github.com/spacemoonfly/blenderskill) · 2026 | Documentation-first Blender workflow skill for preparing and exporting 3D game assets. | Tools & platforms | Assets / Scenes / Testing |
+| [Blender Agent Skills (EL4CTEO)](https://github.com/EL4CTEO/blender-skills) · 2026 | Blender agent skills for mesh quality review, rigging, animation, asset optimization, export and reimport inspection. | Tools & platforms | Assets / Testing |
+| [Blender Low Poly Modelling Skill](https://github.com/ozanzeng/blender-LPM-skill) · 2026 | A Blender agent workflow for budgeted stylized low-poly props and modular architecture with render reviews and Unity-oriented export. | Tools & platforms | Assets / Testing |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | Builds reusable stylized 3D assets with Godot geometry and validation workflows. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
@@ -5542,6 +5544,18 @@ Tags: `Blender` · `Mesh validation` · `Export` · `MCP`. Source reviewed: 2027
 Pinned skill prioritizes the official Blender manual and developer handbook; asset reference describes collections, pivots, deliberate transform application and post-export hierarchy check. It assumes a separately installed Blender/Godot MCP workflow rather than supplying an engine or validated export. No scene, file export, media, plugin or runtime accessed.
 
 Tags: `Blender` · `Asset pipeline` · `Documentation` · `Export`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/spacemoonfly/blenderskill/tree/9cf9f0986a15ab904d73dcfba924fc82b89eb761) · [Pinned README.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/README.md) · [Pinned LICENSE](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE) · [Pinned SKILL.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/SKILL.md) · [Pinned asset-workflow-3d.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/references/asset-workflow-3d.md)
+
+**[Blender Agent Skills (EL4CTEO)](https://github.com/EL4CTEO/blender-skills)**
+
+Pinned QA and export skills identify version 2.1.4 and distinguish completed execution from a passing review. They describe threshold-based topology checks and partial-coverage limits, plus clean reimport of exported geometry and animation; dimensions alone cannot establish parity. Author comparison experiments are not independently replicated. MIT root license; no Blender, code, media or models acquired or run.
+
+Tags: `Blender` · `Agent skill` · `Asset validation` · `Export verification`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/EL4CTEO/blender-skills/tree/b41afe28b202d88502666979493aaf093e3fccef) · [Pinned README.md](https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/README.md) · [Pinned LICENSE](https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/LICENSE) · [Pinned skills/blender-asset-qa/SKILL.md](https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/skills/blender-asset-qa/SKILL.md) · [Pinned skills/blender-export-pipelines/SKILL.md](https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/skills/blender-export-pipelines/SKILL.md)
+
+**[Blender Low Poly Modelling Skill](https://github.com/ozanzeng/blender-LPM-skill)**
+
+Pinned skill describes procedural model recipes, rendered review and geometry measurements. The actual gate-report script consumes inspection JSON and separates hard failures from warnings; dimensions and visual quality still need independent review. Author examples and Blender version compatibility have not been reproduced. MIT root license; third-party dependencies and output rights separate. No Blender, code, render or asset execution.
+
+Tags: `Blender` · `Agent skill` · `Low-poly` · `Geometry validation`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ozanzeng/blender-LPM-skill/tree/687d0a46f1280bc7d11dbf83539840100ec909dc) · [Pinned README.md](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/README.md) · [Pinned LICENSE](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/LICENSE) · [Pinned skills/blender-lpm-skill/SKILL.md](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/skills/blender-lpm-skill/SKILL.md) · [Pinned skills/blender-lpm-skill/scripts/gate_report.py](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/skills/blender-lpm-skill/scripts/gate_report.py)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -5698,6 +5712,8 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [DCC Buddy for Blender](https://github.com/dcc-mcp/dcc-mcp-blender) · 2026 | In-process MCP adapter for Blender mesh, material and render workflows. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender MCP Studio](https://github.com/LeonardoMeng/Blender-MCP-Studio) · 2026 | Alpha character-asset workflow with motion previews and export checks. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [3D Lab Skills](https://github.com/LumosLab-Innovation/3D-lab-skills) · 2026 | A local model-approval workflow and Three.js animation contract for coding agents. | Tools & platforms | Coding / Scenes / Testing |
+| [Kiln (uilianks)](https://github.com/uilianks/kiln) · 2026 | A code-defined low-poly and voxel asset authoring tool with a GLB-oriented workflow and agent-readable previews. | Tools & platforms | Assets / Testing |
+| [Claude Blender Dev](https://github.com/dani-aisystems/claude-blender-dev) · 2026 | A Blender authoring workspace with procedural asset specifications, visual review and headless export/reimport checks. | Tools & platforms | Assets / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6540,6 +6556,18 @@ Tags: `Blender` · `MCP` · `Character animation` · `GLB`. Source reviewed: 202
 Pinned package 0.3.0 declares GPL-3.0-only. Its procedural example requires a named morph target; the separate behavior module provides parameter changes, updates, picking and reset for the same target. Source validation and render-source heuristics are distinct from actual model quality and runtime tests. Authors describe Blender GLB interoperability but live Blender setup is unverified. Example is a mechanical deformation fixture, not validated physiology. No models, media, install, Blender or browser execution.
 
 Tags: `Three.js` · `Blender` · `Agent Skills` · `Morph targets`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/LumosLab-Innovation/3D-lab-skills/tree/6b76a58023842dfdea9b255b2d8fa4cd4184646b) · [Pinned project documentation](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/README.md) · [Pinned LICENSE](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/LICENSE) · [Pinned package.json](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/package.json) · [Pinned validate.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/validate.mjs) · [Pinned check-threejs-lab.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/scripts/check-threejs-lab.mjs) · [Pinned pulse-model.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-model.mjs) · [Pinned pulse-behavior.mjs](https://github.com/LumosLab-Innovation/3D-lab-skills/blob/6b76a58023842dfdea9b255b2d8fa4cd4184646b/plugins/threejs-lab/skills/threejs-studio/assets/examples/pulse-behavior.mjs)
+
+**[Kiln (uilianks)](https://github.com/uilianks/kiln)**
+
+Pinned private Node package 0.1.0 and a forest kit source example demonstrate palette, voxel and primitive-driven asset definitions. The author documents GLB export, cached builds and optional Blender renders; engine compatibility and author-reported geometry counts have not been reproduced. MIT root license credits both uilianks and crsolver for adapted portions; separate asset and dependency terms may apply. No installation, execution, audio, video or asset acquisition.
+
+Tags: `Code-defined assets` · `Voxel` · `GLB` · `Low-poly`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/uilianks/kiln/tree/48a65ab0b4bbfb956efb916e955be9d79c63b8a9) · [Pinned README.md](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/README.md) · [Pinned LICENSE](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/LICENSE) · [Pinned package.json](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/package.json) · [Pinned showcase/forest_kit.kx.js](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/showcase/forest_kit.kx.js)
+
+**[Claude Blender Dev](https://github.com/dani-aisystems/claude-blender-dev)**
+
+Pinned acceptance report describes a lantern example and 7 author-run tests; destination engine import was not tested. The actual reimport script checks mesh count, total triangles, material names and sorted dimensions; it does not establish orientation, UV, deformation or engine parity. MIT root license, separately licensed Blender integration and output assets. No code, game engine, installation, media or model execution.
+
+Tags: `Blender` · `Asset validation` · `Round-trip import` · `Agent workflow`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/dani-aisystems/claude-blender-dev/tree/7ac1175c6ba27bfcca17140c70b94281961a6f9b) · [Pinned README.md](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/README.md) · [Pinned LICENSE](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE) · [Pinned scripts/validation/reimport_check.py](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/scripts/validation/reimport_check.py) · [Pinned docs/ACCEPTANCE_REPORT.md](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/docs/ACCEPTANCE_REPORT.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8318,6 +8346,7 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
+| [Game Dev Skills (Thiago Lopes)](https://github.com/ThiagoFdaSLopes/game-dev-skills) · 2026 | An engine-neutral set of game-development agent instructions with project profiles and skills for planning, implementation, review, debugging, testing and optimization. | Tools & platforms | Planning / Coding / Testing |
 | [Level Design Book · unofficial design skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design) · 2026 | An unofficial, agent-neutral adaptation of The Level Design Book for level briefs, blockouts, encounters, wayfinding, and evidence-based playtest reviews. | Tools & platforms | Planning / Scenes / Testing / Shipping |
 | [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | A staged agent skillset for game vision, graybox, content, visuals, polish and handoff. | Tools & platforms | Planning / Coding / Assets / Testing / Shipping |
 | [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | Engine-agnostic game agent skill with pre-release play-loop and license checks. | Tools & platforms | Planning / Coding / Testing / Shipping |
@@ -8365,6 +8394,12 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Game Dev Skills (Thiago Lopes)](https://github.com/ThiagoFdaSLopes/game-dev-skills)**
+
+Pinned implementation and testing skills require observable acceptance criteria, isolated test seams, red/green checks and fresh-build first-use evidence. The Godot example profile marks first-use runs as absent. README reports Claude Code testing while confirmation of Codex support remains pending. MIT root license; instructions and illustrative profiles are not an independent engine evaluation. No installation, agent, game or test run.
+
+Tags: `Agent Skills` · `Game development` · `Development workflow` · `Testing`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ThiagoFdaSLopes/game-dev-skills/tree/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445) · [Pinned README.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/README.md) · [Pinned LICENSE](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/LICENSE) · [Pinned skills/game-test/SKILL.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/skills/game-test/SKILL.md) · [Pinned skills/game-implement/SKILL.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/skills/game-implement/SKILL.md) · [Pinned templates/examples/godot.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/templates/examples/godot.md)
 
 **[Level Design Book · unofficial design skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design)**
 
@@ -8994,6 +9029,15 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Godot MCP (zeegzoog)](https://github.com/zeegzoog/godot-mcp) · 2026 | A Rust-based local MCP bridge for live Godot editor inspection, scene edits, project operations and running-game feedback. | Tools & platforms | Coding / Scenes / Testing |
 | [Godot MCP Bridge (AkiraZ1)](https://github.com/AkiraZ1/godot-mcp) · 2026 | A local Godot 4 editor MCP bridge combining live scene, node and script editing with command-line project checks. | Tools & platforms | Coding / Scenes / Testing |
 | [Godot AI MCP (Event Horizon Studio)](https://github.com/event-horizon-studio/godot-ai-mcp) · 2026 | An editor-side Godot MCP bridge exposing scene, resource, input, reflection and viewport inspection workflows. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot MCP (rackrot)](https://github.com/rackrot/godot-mcp) · 2026 | An in-editor Godot 4.7 MCP addon for reading and editing projects, validating scripts and coordinating bounded build and play operations. | Tools & platforms | Coding / Scenes / Testing |
+| [GamED.AI](https://github.com/ShivenA99/GamED-AI) · 2026 | An educational web-game generation framework that maps questions to constrained mechanics and stages generation through typed validation gates. | Tools & platforms | Planning / Coding / Testing |
+| [Godot Runtime Bridge (Aesthetic Engine)](https://github.com/Aesthetic-Engine/godot-runtime-bridge) · 2026 | A Godot editor/runtime bridge with an optional mission-based evidence workflow, separating launch checks, collected runtime artifacts and human experience review. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot MCP Server (Alex Meckes)](https://github.com/alexmeckes/godot-mcp) · 2026 | A Godot 4 MCP server with file-oriented scene, script and resource operations plus an optional editor plugin for live feedback. | Tools & platforms | Coding / Scenes / Testing |
+| [GODOT-MCP (gordidima-rgb)](https://github.com/gordidima-rgb/GODOT-MCP) · 2026 | A local Node MCP server and optional Godot editor bridge describing project inspection, guarded edits, asset job queues and validation. | Tools & platforms | Coding / Scenes / Testing |
+| [Funplay MCP for Unreal](https://github.com/FunplayAI/funplay-unreal-mcp) · 2026 | An editor-only Python Unreal MCP integration with a local HTTP server, stdio bridge, asset operations and Play-In-Editor controls. | Tools & platforms | Coding / Scenes / Testing |
+| [Unity Biome MCP](https://github.com/german-krasnikov/unity-biome-mcp) · 2026 | A Unity 6 editor plugin, Python MCP server and CLI for scene authoring and gameplay verification, with documented test and agent workflows. | Tools & platforms | Coding / Scenes / Testing |
+| [Claireon](https://github.com/believer-oss/Claireon) · 2026 | An Unreal Editor MCP plugin with a compact discovery-and-execution interface and optional persistent proxy for editor lifecycle changes. | Tools & platforms | Coding / Scenes / Testing |
+| [Game Assets MCP (RareWorks)](https://github.com/Rare-Works/game-assets) · 2026 | An MCP asset discovery and placement workflow for visual game placeholders, source tracking and replacement with final assets. | Tools & platforms | Assets / Scenes / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9808,6 +9852,60 @@ Tags: `Godot` · `MCP` · `Editor automation` · `Game development`. Source revi
 Pinned MIT NPM manifest identifies version 1.1.0 and Node 18+; README describes direct editor code execution and undo/redo support for node editing. Arbitrary editor-context code has local process permissions; only review in trusted isolated projects. No install or runtime, security, undo, or game validation.
 
 Tags: `Godot` · `MCP` · `Editor automation` · `Game development`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/event-horizon-studio/godot-ai-mcp/tree/d4775f5a596605f75cf7d6c283e9184ac2d55c89) · [Pinned project documentation](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md) · [Pinned repository license](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/LICENSE) · [Pinned additional source](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/mcp-server/package.json)
+
+**[Godot MCP (rackrot)](https://github.com/rackrot/godot-mcp)**
+
+Pinned version 0.1.1 plugin source wires editor tools, a generated bearer token and local HTTP server. The documented workflow distinguishes unsaved scene edits from files on disk, while Godot error diagnostics matter even after a zero exit code. Linux/macOS and GNU timeout requirements apply to author-documented setup; editor operations and project builds may execute project code. MIT root license. No independent security assessment, install or runtime test.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Game development`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/rackrot/godot-mcp/tree/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4) · [Pinned README.md](https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/README.md) · [Pinned LICENSE](https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/LICENSE) · [Pinned addons/godot_mcp/plugin.cfg](https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/addons/godot_mcp/plugin.cfg) · [Pinned addons/godot_mcp/plugin.gd](https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/addons/godot_mcp/plugin.gd) · [Pinned addons/godot_mcp/SKILL.md](https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/addons/godot_mcp/SKILL.md)
+
+**[GamED.AI](https://github.com/ShivenA99/GamED-AI)**
+
+Pinned version 2.0.0 backend and frontend entry files accompany architecture documentation for a six-phase LangGraph pipeline. Author reports 15 mechanics and a 50-game static demo, with full-generation API keys required. The gate success metrics concern the authors’ evaluation, not independent game quality or universal validation. Root MIT license; generated assets and external model terms separate. No install, provider call, game run, data or asset download.
+
+Tags: `Educational games` · `Game generation` · `Multi-agent workflow` · `Quality gates`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ShivenA99/GamED-AI/tree/41b66882cabba3ff0b82a8d935c5e47fe101cf63) · [Pinned README.md](https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/README.md) · [Pinned LICENSE](https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/LICENSE) · [Pinned docs/ARCHITECTURE.md](https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/docs/ARCHITECTURE.md) · [Pinned backend/app/main.py](https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/backend/app/main.py) · [Pinned frontend/package.json](https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/frontend/package.json) · [Associated research paper](https://arxiv.org/abs/2604.23947) · [Author-described demo collection (not independently run)](https://ShivenA99.github.io/GamED-AI/)
+
+**[Godot Runtime Bridge (Aesthetic Engine)](https://github.com/Aesthetic-Engine/godot-runtime-bridge)**
+
+Pinned plugin configuration identifies 2.1.0; proof bundle source classifies artifacts and the verification source checks report/contract shape. Author documentation requires a full repository for proof missions and a real render context for screenshots. Runtime evidence is not proof of gameplay correctness or perceived quality. MIT root license; no independent security review, installation or agent/game/mission run.
+
+Tags: `Godot` · `MCP` · `Runtime validation` · `Regression evidence`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/Aesthetic-Engine/godot-runtime-bridge/tree/defe486ac6fd229a65ce74f5eb06bfb3f111da2a) · [Pinned README.md](https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/README.md) · [Pinned LICENSE](https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/LICENSE) · [Pinned addons/godot-runtime-bridge/plugin.cfg](https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/addons/godot-runtime-bridge/plugin.cfg) · [Pinned cli/lib/proof_bundle.mjs](https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/cli/lib/proof_bundle.mjs) · [Pinned tools/verify_grb2_product_shape.mjs](https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/tools/verify_grb2_product_shape.mjs)
+
+**[Godot MCP Server (Alex Meckes)](https://github.com/alexmeckes/godot-mcp)**
+
+Pinned Node package @genai-gametools/godot-mcp 0.2.0, optional bridge 0.1.0 and server entry source identify structured scene/script/resource tool registration, editor integration and local HTTP validation helpers. Author documentation separates file editing from live editor input and screenshots. MIT root license. No independent tool-count, security, install or engine execution result.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Game development`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/alexmeckes/godot-mcp/tree/6a10531695da7cf3be4f06962bf3c0c584ecdff4) · [Pinned README.md](https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/README.md) · [Pinned LICENSE](https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/LICENSE) · [Pinned package.json](https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/package.json) · [Pinned addons/godot_ai_bridge/plugin.cfg](https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/addons/godot_ai_bridge/plugin.cfg) · [Pinned src/index.ts](https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/src/index.ts)
+
+**[GODOT-MCP (gordidima-rgb)](https://github.com/gordidima-rgb/GODOT-MCP)**
+
+Pinned private package mcp-godot-local 0.4.1 and matching editor plugin configuration, plus tool-map documentation, distinguish read and mutating operations. The author describes project-local edits and a provider-disabled default that queues generation jobs; these are documented claims rather than audited enforcement. MIT root license; no install, external provider call, security review or editor/game run.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Development workflow`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/gordidima-rgb/GODOT-MCP/tree/d53440b2445825be49a9441ea3ec985a116615fc) · [Pinned README.md](https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/README.md) · [Pinned LICENSE](https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/LICENSE) · [Pinned docs/MCP_CAPABILITIES.md](https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/docs/MCP_CAPABILITIES.md) · [Pinned tools/mcp-godot/package.json](https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/tools/mcp-godot/package.json) · [Pinned addons/ai_mcp_bridge/plugin.cfg](https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/addons/ai_mcp_bridge/plugin.cfg)
+
+**[Funplay MCP for Unreal](https://github.com/FunplayAI/funplay-unreal-mcp)**
+
+Pinned beta plugin and MCP registry both identify version 0.2.0; the Python entry point starts the integration when the enabled addon loads. Author documents loopback token checks and configurable tool profiles, but arbitrary editor Python can override its denylist. MIT root license; supported engine versions are author claims, not independent compatibility or security tests. No install, editor launch or media retrieval.
+
+Tags: `Unreal Engine` · `MCP` · `Editor automation` · `Play-In-Editor`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/FunplayAI/funplay-unreal-mcp/tree/688c21fe7ea0be7c1f698f058161fef2cc659086) · [Pinned README.md](https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/README.md) · [Pinned LICENSE](https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/LICENSE) · [Pinned FunplayMCP/FunplayMCP.uplugin](https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/FunplayMCP/FunplayMCP.uplugin) · [Pinned FunplayMCP/Content/Python/init_unreal.py](https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/FunplayMCP/Content/Python/init_unreal.py) · [Pinned server.json](https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/server.json)
+
+**[Unity Biome MCP](https://github.com/german-krasnikov/unity-biome-mcp)**
+
+Pinned package and Python manifest both identify version 3.1.0 beta, Unity 6 and Python 3.14+. Author example retains failed CLI attempts and subsequent replies. Security documentation states loopback is not authentication, permission controls differ by entry point, and editor C# execution is privileged. MIT root license; third-party dependency terms separate. No independent install, security assessment, game or test run.
+
+Tags: `Unity` · `MCP` · `Editor automation` · `Playtesting`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/german-krasnikov/unity-biome-mcp/tree/7b7469b44590d15ea4e378ef35119ae797b94960) · [Pinned README.md](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/README.md) · [Pinned LICENSE](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/LICENSE) · [Pinned unity-plugin/package.json](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/unity-plugin/package.json) · [Pinned server/pyproject.toml](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/server/pyproject.toml) · [Pinned SECURITY.md](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/SECURITY.md) · [Pinned docs/terminal/claude-code.md](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/docs/terminal/claude-code.md)
+
+**[Claireon](https://github.com/believer-oss/Claireon)**
+
+Pinned beta plugin descriptor 2.2.0 identifies an editor module and engine plugin dependencies; the actual Python proxy source documents connection persistence. The README explains discovery plus arbitrary Python execution, with crash classification only in proxy mode and Windows-only author testing. MIT root license; vendored models and other dependencies may have separate terms. No execution, installation, security review or real editor restart test.
+
+Tags: `Unreal Engine` · `MCP` · `Editor automation` · `Development workflow`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/believer-oss/Claireon/tree/89bee2f4c62d1df625cca71ae66e7c81a415a009) · [Pinned README.md](https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/README.md) · [Pinned LICENSE](https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/LICENSE) · [Pinned Claireon.uplugin](https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/Claireon.uplugin) · [Pinned Content/Python/claireon_proxy.py](https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/Content/Python/claireon_proxy.py)
+
+**[Game Assets MCP (RareWorks)](https://github.com/Rare-Works/game-assets)**
+
+Pinned Python package 0.103.0 and server source document discovery, project placement and scene integration. The actual license classifier rejects ambiguous or conflicting license text and recognizes specified attribution-only terms; this heuristic is not proof of author ownership or per-asset permission. MIT root license; every imported asset and integration requires separate rights and verification. No installation, provider queries, assets, audio, media, or game runtime accessed.
+
+Tags: `MCP` · `Asset sourcing` · `Provenance` · `Placeholder workflow`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/Rare-Works/game-assets/tree/95e644cd25d22a3aa1d060efeed2322267bb769b) · [Pinned README.md](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/README.md) · [Pinned LICENSE](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/LICENSE) · [Pinned pyproject.toml](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/pyproject.toml) · [Pinned game_assets/server.py](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/game_assets/server.py) · [Pinned game_assets/licenses.py](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/game_assets/licenses.py)
 
 **[Tiled](https://www.mapeditor.org/)**
 

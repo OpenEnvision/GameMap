@@ -11775,5 +11775,131 @@
     "logoSourceUrl": null,
     "notes": "Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.",
     "sha256": null
+  },
+  "godot-mcp-rackrot": {
+    "organization": "Buck Brady / voidrot",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/rackrot/godot-mcp/blob/cf5dfbadb1e661f8f1fb6190829d9e363288ebc4/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "game-dev-skills-thiagofdaslopes": {
+    "organization": "Thiago Lopes",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "gamed-ai-shivena99": {
+    "organization": "Shiven Agarwal, Yash Shah, Ashish Raj Shekhar, Priyanuj Bordoloi, Sandipan De, Vivek Gupta",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ShivenA99/GamED-AI/blob/41b66882cabba3ff0b82a8d935c5e47fe101cf63/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-runtime-bridge-aesthetic-engine": {
+    "organization": "Matt Munroe",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Aesthetic-Engine/godot-runtime-bridge/blob/defe486ac6fd229a65ce74f5eb06bfb3f111da2a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-mcp-alexmeckes": {
+    "organization": "Alex Meckes",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/alexmeckes/godot-mcp/blob/6a10531695da7cf3be4f06962bf3c0c584ecdff4/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-mcp-gordidima-rgb": {
+    "organization": "Dmitry",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/gordidima-rgb/GODOT-MCP/blob/d53440b2445825be49a9441ea3ec985a116615fc/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "funplay-mcp-unreal": {
+    "organization": "FunplayAI",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/FunplayAI/funplay-unreal-mcp/blob/688c21fe7ea0be7c1f698f058161fef2cc659086/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "unity-biome-mcp-german-krasnikov": {
+    "organization": "German Krasnikov",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "claireon-believer-oss": {
+    "organization": "The Claireon Contributors / The Believer Company",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "blender-agent-skills-el4cteo": {
+    "organization": "EL4CTEO",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "game-assets-mcp-rareworks": {
+    "organization": "RareWorks",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "blender-low-poly-modelling-skill-ozanzeng": {
+    "organization": "Ozan Zengin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "kiln-3d-assets-uilianks": {
+    "organization": "uilianks; portions adapted from claude-pxl by crsolver",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "claude-blender-dev-dani-aisystems": {
+    "organization": "Daniel Yanchev",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
   }
 }

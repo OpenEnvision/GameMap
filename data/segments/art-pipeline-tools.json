@@ -7561,5 +7561,193 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "blender-agent-skills-el4cteo",
+    "name": "Blender Agent Skills (EL4CTEO)",
+    "category": "3d",
+    "type": "skill",
+    "summary": "Blender agent skills for mesh quality review, rigging, animation, asset optimization, export and reimport inspection.",
+    "detail": "Pinned QA and export skills identify version 2.1.4 and distinguish completed execution from a passing review. They describe threshold-based topology checks and partial-coverage limits, plus clean reimport of exported geometry and animation; dimensions alone cannot establish parity. Author comparison experiments are not independently replicated. MIT root license; no Blender, code, media or models acquired or run.",
+    "tags": [
+      "Blender",
+      "Agent skill",
+      "Asset validation",
+      "Export verification"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/EL4CTEO/blender-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/EL4CTEO/blender-skills/tree/b41afe28b202d88502666979493aaf093e3fccef"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/LICENSE"
+      },
+      {
+        "label": "Pinned skills/blender-asset-qa/SKILL.md",
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/skills/blender-asset-qa/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/blender-export-pipelines/SKILL.md",
+        "url": "https://github.com/EL4CTEO/blender-skills/blob/b41afe28b202d88502666979493aaf093e3fccef/skills/blender-export-pipelines/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "blender-low-poly-modelling-skill-ozanzeng",
+    "name": "Blender Low Poly Modelling Skill",
+    "category": "3d",
+    "type": "skill",
+    "summary": "A Blender agent workflow for budgeted stylized low-poly props and modular architecture with render reviews and Unity-oriented export.",
+    "detail": "Pinned skill describes procedural model recipes, rendered review and geometry measurements. The actual gate-report script consumes inspection JSON and separates hard failures from warnings; dimensions and visual quality still need independent review. Author examples and Blender version compatibility have not been reproduced. MIT root license; third-party dependencies and output rights separate. No Blender, code, render or asset execution.",
+    "tags": [
+      "Blender",
+      "Agent skill",
+      "Low-poly",
+      "Geometry validation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ozanzeng/blender-LPM-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/tree/687d0a46f1280bc7d11dbf83539840100ec909dc"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/LICENSE"
+      },
+      {
+        "label": "Pinned skills/blender-lpm-skill/SKILL.md",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/skills/blender-lpm-skill/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/blender-lpm-skill/scripts/gate_report.py",
+        "url": "https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/skills/blender-lpm-skill/scripts/gate_report.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "kiln-3d-assets-uilianks",
+    "name": "Kiln (uilianks)",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A code-defined low-poly and voxel asset authoring tool with a GLB-oriented workflow and agent-readable previews.",
+    "detail": "Pinned private Node package 0.1.0 and a forest kit source example demonstrate palette, voxel and primitive-driven asset definitions. The author documents GLB export, cached builds and optional Blender renders; engine compatibility and author-reported geometry counts have not been reproduced. MIT root license credits both uilianks and crsolver for adapted portions; separate asset and dependency terms may apply. No installation, execution, audio, video or asset acquisition.",
+    "tags": [
+      "Code-defined assets",
+      "Voxel",
+      "GLB",
+      "Low-poly"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/uilianks/kiln",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/uilianks/kiln/tree/48a65ab0b4bbfb956efb916e955be9d79c63b8a9"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/package.json"
+      },
+      {
+        "label": "Pinned showcase/forest_kit.kx.js",
+        "url": "https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/showcase/forest_kit.kx.js"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "claude-blender-dev-dani-aisystems",
+    "name": "Claude Blender Dev",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A Blender authoring workspace with procedural asset specifications, visual review and headless export/reimport checks.",
+    "detail": "Pinned acceptance report describes a lantern example and 7 author-run tests; destination engine import was not tested. The actual reimport script checks mesh count, total triangles, material names and sorted dimensions; it does not establish orientation, UV, deformation or engine parity. MIT root license, separately licensed Blender integration and output assets. No code, game engine, installation, media or model execution.",
+    "tags": [
+      "Blender",
+      "Asset validation",
+      "Round-trip import",
+      "Agent workflow"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/dani-aisystems/claude-blender-dev",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/tree/7ac1175c6ba27bfcca17140c70b94281961a6f9b"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE"
+      },
+      {
+        "label": "Pinned scripts/validation/reimport_check.py",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/scripts/validation/reimport_check.py"
+      },
+      {
+        "label": "Pinned docs/ACCEPTANCE_REPORT.md",
+        "url": "https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/docs/ACCEPTANCE_REPORT.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
   }
 ]

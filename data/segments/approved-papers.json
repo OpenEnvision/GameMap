@@ -94839,5 +94839,917 @@
         "Fixed v3 manuscript and author-linked public GitHub root and README reviewed; the repository states official implementation and lists source folders but the root listing does not show a license. No pin or reuse rights established, no code/data/weights downloaded or executed. API access block in separate tool scouting was not retried."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-09587",
+    "title": "QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology",
+    "description": "A training-free agentic Blender workflow for rebuilding dense geometry as a structured quad mesh, combining visual edge-flow planning with region-wise construction and inspection.",
+    "authors": "Yuming Zhao, Junhui Hou",
+    "year": 2026,
+    "publication": "arXiv preprint (December 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Mesh retopology",
+      "Agentic modeling",
+      "Blender",
+      "Edge flow"
+    ],
+    "url": "https://arxiv.org/abs/2612.09587v2",
+    "arxivId": "2612.09587",
+    "pdfUrl": "https://arxiv.org/pdf/2612.09587v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2612.09587v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.09587v2"
+      },
+      {
+        "label": "Author project",
+        "url": "https://aidenzhao.github.io/quadloom-page/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/AidenZhao/QuadLoom"
+      },
+      {
+        "label": "Repository license",
+        "url": "https://github.com/AidenZhao/QuadLoom/blob/main/LICENSE"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–6: system, benchmark, comparison and limitations",
+        "url": "https://arxiv.org/html/2612.09587v2"
+      }
+    ],
+    "classification": "The pipeline uses an image-guided plan, an LLM modeling agent and separate visual and deterministic mesh checks. The authors report comparison with seven retopology baselines and identify unresolved facial detail and repeated-render inference cost. The public implementation can finish at its round limit; output requires inspection rather than assuming production-ready topology.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "AidenZhao/QuadLoom",
+          "url": "https://github.com/AidenZhao/QuadLoom",
+          "license": {
+            "name": "MIT root license reviewed; exact revision not pinned",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://aidenzhao.github.io/quadloom-page/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2612.09587v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.09587v2"
+        },
+        {
+          "label": "Author project",
+          "url": "https://aidenzhao.github.io/quadloom-page/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/AidenZhao/QuadLoom"
+        },
+        {
+          "label": "Repository license",
+          "url": "https://github.com/AidenZhao/QuadLoom/blob/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "Fixed manuscript, author project, public implementation README and root license reviewed. The paper license is separate from code. Blender scripting and optional gateway use are author documentation only; no code, models, media or data acquired or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-13563",
+    "title": "Nexus: Native Mesh Generation with Diffusion",
+    "description": "A diffusion pipeline separating triangle-mesh vertex generation from connectivity, using sparse hierarchical voxels and continuous per-vertex topology features.",
+    "authors": "Hanxiao Wang, Ying-Tian Liu, Yuan-Chen Guo, Qi-Yuan Feng, Zi-Xin Zou, Ding Liang, Biao Zhang, Yan-Pei Cao",
+    "year": 2026,
+    "publication": "ACM Transactions on Graphics (SIGGRAPH 2026)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Mesh generation",
+      "Diffusion models",
+      "3D topology",
+      "Octrees"
+    ],
+    "url": "https://arxiv.org/abs/2607.13563v1",
+    "arxivId": "2607.13563",
+    "pdfUrl": "https://arxiv.org/pdf/2607.13563v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2607.13563v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2607.13563v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3811344"
+      },
+      {
+        "label": "Official SIGGRAPH schedule",
+        "url": "https://s2026.conference-schedule.org/presentation/?id=papers_808&sess=sess121"
+      },
+      {
+        "label": "Author publications",
+        "url": "https://hanxiaowang00.github.io/publications"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, experiments and limitations",
+        "url": "https://arxiv.org/html/2607.13563v1"
+      }
+    ],
+    "classification": "Vertices are sampled from coarse to fine and a distinct denoiser estimates continuous topology encodings. The authors report approximately one minute per generation at 512 voxel resolution, with orientation correction and residual detail, surface completeness and grid artifact limitations. The scene-scale example is not an engine performance test.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2607.13563v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2607.13563v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3811344"
+        },
+        {
+          "label": "Official SIGGRAPH schedule",
+          "url": "https://s2026.conference-schedule.org/presentation/?id=papers_808&sess=sess121"
+        },
+        {
+          "label": "Author publications",
+          "url": "https://hanxiaowang00.github.io/publications"
+        }
+      ],
+      "notes": [
+        "Fixed author manuscript, DOI, official conference listing and author publications reviewed. No verified implementation link found in these primary sources. No code, assets, media, weights or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-27329",
+    "title": "SQuadGen: Generating Simple Quad Layouts via Chart Distance Fields",
+    "description": "Geometry-conditioned diffusion for quad remeshing through scalar chart fields, with layout scores that measure the simplicity of edge and face loops.",
+    "authors": "Youkang Kong, Yang Liu, Yue Dong, Xin Tong, Heung-Yeung Shum",
+    "year": 2026,
+    "publication": "ACM Transactions on Graphics (SIGGRAPH 2026)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Quad remeshing",
+      "Mesh editing",
+      "Diffusion models",
+      "Geometry processing"
+    ],
+    "url": "https://arxiv.org/abs/2604.27329v1",
+    "arxivId": "2604.27329",
+    "pdfUrl": "https://arxiv.org/pdf/2604.27329v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2604.27329v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2604.27329v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://youkang-kong.github.io/squadgen/"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3811348"
+      },
+      {
+        "label": "Microsoft Research publication",
+        "url": "https://www.microsoft.com/en-us/research/publication/squadgen-generating-simple-quad-layouts-via-chart-distance-fields/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/microsoft/SQuadGen"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 4–9: representation, training, evaluation and limitations",
+        "url": "https://arxiv.org/html/2604.27329v1"
+      }
+    ],
+    "classification": "The system estimates chart fields over an existing surface and extracts a discrete quad arrangement. The authors note difficulty with elaborate details, stochastic variation across samples, errors in heuristic chart extraction, and geometry-only conditioning. The repository describes research software and distinct dependency terms, not a validated production asset pipeline.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "microsoft/SQuadGen",
+          "url": "https://github.com/microsoft/SQuadGen",
+          "license": {
+            "name": "MIT per official repository README; dependency terms separate; exact revision not pinned",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://youkang-kong.github.io/squadgen/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2604.27329v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2604.27329v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://youkang-kong.github.io/squadgen/"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3811348"
+        },
+        {
+          "label": "Microsoft Research publication",
+          "url": "https://www.microsoft.com/en-us/research/publication/squadgen-generating-simple-quad-layouts-via-chart-distance-fields/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/microsoft/SQuadGen"
+        }
+      ],
+      "notes": [
+        "Fixed manuscript, Microsoft Research publication, project and public implementation README reviewed. Author documents MIT for code and model and separate submodule terms; no pinned revision, dataset rights or checkpoint contents verified. No model, code, media or data downloaded or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2603-01515",
+    "title": "FACE: A Face-based Autoregressive Representation for High-Fidelity and Efficient Mesh Generation",
+    "description": "An autoregressive mesh autoencoder operating at the triangular-face level rather than individual coordinate tokens, with a latent diffusion extension for image-conditioned shape generation.",
+    "authors": "Hanxiao Wang, Yuan-Chen Guo, Ying-Tian Liu, Zi-Xin Zou, Biao Zhang, Weize Quan, Ding Liang, Yan-Pei Cao, Dong-Ming Yan",
+    "year": 2026,
+    "publication": "CVPR 2026",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Mesh generation",
+      "Autoregressive models",
+      "Mesh compression",
+      "Image-to-3D"
+    ],
+    "url": "https://arxiv.org/abs/2603.01515v2",
+    "arxivId": "2603.01515",
+    "pdfUrl": "https://arxiv.org/pdf/2603.01515v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2603.01515v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2603.01515v2"
+      },
+      {
+        "label": "CVF accepted proceedings",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_FACE_A_Face-based_Autoregressive_Representation_for_High-Fidelity_and_Efficient_Mesh_CVPR_2026_paper.pdf"
+      },
+      {
+        "label": "Author publications",
+        "url": "https://hanxiaowang00.github.io/publications"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5: representation, experimental results and limitations",
+        "url": "https://arxiv.org/html/2603.01515v2"
+      }
+    ],
+    "classification": "The authors report a token compression ratio of 0.11 and experiments on reconstruction and single-image generation. The tested discrete grid reaches resolution 1024 but still caps detail; thin geometry can be lost when point cloud sampling is insufficient. These results concern mesh geometry, not materials, animation rigging or engine compatibility.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2603.01515v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2603.01515v2"
+        },
+        {
+          "label": "CVF accepted proceedings",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_FACE_A_Face-based_Autoregressive_Representation_for_High-Fidelity_and_Efficient_Mesh_CVPR_2026_paper.pdf"
+        },
+        {
+          "label": "Author publications",
+          "url": "https://hanxiaowang00.github.io/publications"
+        }
+      ],
+      "notes": [
+        "Fixed manuscript, accepted CVF proceedings and author publications reviewed; no verified official implementation link in the inspected sources. No model data, media, source or runtime acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2512-02402",
+    "title": "TaleFrame: An Interactive Story Generation System with Fine-Grained Control and Large Language Models",
+    "description": "A structured narrative authoring interface combining editable character, event and relationship representations with outline-driven story generation; relevant as an upstream design tool rather than a playable game.",
+    "authors": "Yunchao Wang, Guodao Sun, Zihang Fu, Zhehao Liu, Kaixing Du, Haidong Gao, Ronghua Liang",
+    "year": 2025,
+    "publication": "arXiv preprint (December 2025)",
+    "referenceType": "preprint",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Narrative design",
+      "Structured story generation",
+      "Human-AI authoring",
+      "LLMs"
+    ],
+    "url": "https://arxiv.org/abs/2512.02402v1",
+    "arxivId": "2512.02402",
+    "pdfUrl": "https://arxiv.org/pdf/2512.02402v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2512.02402v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2512.02402v1"
+      },
+      {
+        "label": "Author-linked dataset card",
+        "url": "https://huggingface.co/datasets/guodaosun/tale-frame"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections III–VII: structured input, system, evaluation and limitations",
+        "url": "https://arxiv.org/html/2512.02402v1"
+      }
+    ],
+    "classification": "The authors fine-tune Llama-3-8B from approximately 9,851 structured preference entries and evaluate a graphical authoring workflow. Section VII identifies limited causal reasoning, non-linear narrative handling and complex entity relations. This is story authoring, not a branching game runtime or playability certification.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2512.02402v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2512.02402v1"
+        },
+        {
+          "label": "Author-linked dataset card",
+          "url": "https://huggingface.co/datasets/guodaosun/tale-frame"
+        }
+      ],
+      "notes": [
+        "Fixed manuscript and author-linked Hugging Face dataset card examined; the card displays MIT and 9.85k rows for its dataset, not implementation code or independent underlying data rights. No verified implementation repository identified in checked sources; no model or dataset archive downloaded or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-3390-sym18010113",
+    "title": "Symmetry-Aware LLM-Driven Generation and Repair of Interactive Fiction Graphs in Twine/Twee",
+    "description": "A hybrid narrative-generation and static validation pipeline that annotates branching fiction state before diagnosing and repairing inconsistent transitions in Twine/Twee projects.",
+    "authors": "Marcin Puchalski, Bożena Woźna-Szcześniak",
+    "year": 2026,
+    "publication": "Symmetry, 18(1), 113 (2026)",
+    "referenceType": "journal-paper",
+    "primaryRole": "test",
+    "roles": [
+      "design",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Interactive fiction",
+      "Narrative graph validation",
+      "Twine/Twee",
+      "LLM repair"
+    ],
+    "url": "https://doi.org/10.3390/sym18010113",
+    "doi": "10.3390/sym18010113",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Official open-access article",
+        "url": "https://www.mdpi.com/2073-8994/18/1/113"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.3390/sym18010113"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/nosferathoo/generate_twine"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Materials and methods, results, discussion, and data availability",
+        "url": "https://www.mdpi.com/2073-8994/18/1/113"
+      }
+    ],
+    "classification": "The authors encode important story flags in passage names rather than runtime variables, then use static graph checks to guide iterative LLM revisions of missing links, dead ends and incompatible state merges. The approach can increase passage count; the exploratory evaluation does not measure player-perceived agency or story quality. It is not a general runtime correctness guarantee.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "nosferathoo/generate_twine",
+          "url": "https://github.com/nosferathoo/generate_twine",
+          "license": {
+            "name": "No root license established; public source does not establish reuse permission",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Official open-access article",
+          "url": "https://www.mdpi.com/2073-8994/18/1/113"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.3390/sym18010113"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/nosferathoo/generate_twine"
+        }
+      ],
+      "notes": [
+        "Publisher full article and author-linked public repository root reviewed; Python source, logs and Twee files are visible in the listing, but no root license or exact commit pinned. No source package, story files, models or runtime acquired or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-29372",
+    "title": "Emotion-Aware and Context-Grounded Dialogue Agents for Personalized Video Game Interactions",
+    "description": "A contextual in-game dialogue system combining speech-derived emotion cues, game-event memory and planning for personalized player–NPC exchanges.",
+    "authors": "Michael Adjeisah, Jin Zhang, Pierluigi Vito Amadori, Ryan Spick, Eshani Kawshika Fernando, Kwame Omono Asamoah, Huiwen Zhao, Jian Jun Zhang, Guy Moss, Jian Chang",
+    "year": 2026,
+    "publication": "arXiv preprint (November 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "NPC dialogue",
+      "Game context",
+      "Memory systems",
+      "Player experience"
+    ],
+    "url": "https://arxiv.org/abs/2611.29372v1",
+    "arxivId": "2611.29372",
+    "pdfUrl": "https://arxiv.org/pdf/2611.29372v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2611.29372v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2611.29372v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–6 and limitations: curated dataset, NPC dialogue method, user study and latency",
+        "url": "https://arxiv.org/html/2611.29372v1"
+      }
+    ],
+    "classification": "ChatNPC uses distinct context, memory and response-planning components. The authors report a pilot with 18 participants, 5–8 second response latency, speech-only discrete emotion metadata and genre imbalance. The latency is explicitly too high for time-sensitive interactions, and the pilot does not establish general user-experience gains. Multi-party dialogue and independent engine testing remain unverified.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2611.29372v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2611.29372v1"
+        }
+      ],
+      "notes": [
+        "Fixed arXiv manuscript including evaluation and limitations reviewed. No verified public implementation or dataset release link identified within the checked manuscript. No game data, speech, video, audio, model or code downloaded or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-02931",
+    "title": "LLM-Guided Reinforcement Learning for Adaptive NPC Behavior in Multi-Agent Combat Games",
+    "description": "An experimental comparison of fixed learned NPC behavior and model-assisted higher-level decision selection in a fictional Unity game environment.",
+    "authors": "Hrithika Deepu Nair, Kayvan Karim",
+    "year": 2026,
+    "publication": "arXiv preprint (August 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Game NPCs",
+      "Reinforcement learning",
+      "LLM decision evaluation",
+      "Unity"
+    ],
+    "url": "https://arxiv.org/abs/2609.02931v1",
+    "arxivId": "2609.02931",
+    "pdfUrl": "https://arxiv.org/pdf/2609.02931v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2609.02931v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2609.02931v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Results, discussion and Appendix B: comparisons, failure patterns and reproducibility statement",
+        "url": "https://arxiv.org/html/2609.02931v1"
+      }
+    ],
+    "classification": "The authors compare two agent configurations across 600 game episodes and report heterogeneous results across scripted opponent behaviors. One selection dominated 83.8% of model outputs, limiting behavioral diversity; improvements in one condition did not generalize across all comparisons. This is a fictional game-agent experiment, not an independent runtime result or evidence of real-world applicability.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2609.02931v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2609.02931v1"
+        }
+      ],
+      "notes": [
+        "Fixed author manuscript reviewed. Appendix B reports a companion project repository; its main commit lookup returned not found, so source availability and license are not established. No repeated access attempt, code, model, data or runtime acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2209-11163",
+    "title": "GET3D: A Generative Model of High Quality 3D Textured Shapes Learned from Images",
+    "description": "A generative 3D asset pipeline using differentiable rendering and image-supervised adversarial learning to produce explicitly textured meshes suitable for conventional rendering workflows.",
+    "authors": "Jun Gao, Tianchang Shen, Zian Wang, Wenzheng Chen, Kangxue Yin, Daiqing Li, Or Litany, Zan Gojcic, Sanja Fidler",
+    "year": 2022,
+    "publication": "NeurIPS 2022",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Mesh generation",
+      "Textured meshes",
+      "Differentiable rendering",
+      "Asset generation"
+    ],
+    "url": "https://arxiv.org/abs/2209.11163v1",
+    "arxivId": "2209.11163",
+    "pdfUrl": "https://arxiv.org/pdf/2209.11163v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2209.11163v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2209.11163v1"
+      },
+      {
+        "label": "Author project",
+        "url": "https://nv-tlabs.github.io/GET3D/"
+      },
+      {
+        "label": "Author implementation",
+        "url": "https://github.com/nv-tlabs/GET3D"
+      },
+      {
+        "label": "Repository license",
+        "url": "https://github.com/nv-tlabs/GET3D/blob/master/LICENSE.txt"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5: method, comparisons and limitations",
+        "url": "https://arxiv.org/html/2209.11163v1"
+      }
+    ],
+    "classification": "The model uses image supervision and differentiable surface extraction to generate textured meshes. The paper reports synthetic-data evaluation, known camera distributions and category-specific training. Geometry compatibility does not establish engine-ready topology or rigging; the repository license restricts use to noncommercial research or evaluation.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "nv-tlabs/GET3D",
+          "url": "https://github.com/nv-tlabs/GET3D",
+          "license": {
+            "name": "NVIDIA Source Code License for GET3D; research/evaluation only, exact revision not pinned",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://nv-tlabs.github.io/GET3D/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2209.11163v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2209.11163v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://nv-tlabs.github.io/GET3D/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/nv-tlabs/GET3D"
+        },
+        {
+          "label": "Repository license",
+          "url": "https://github.com/nv-tlabs/GET3D/blob/master/LICENSE.txt"
+        }
+      ],
+      "notes": [
+        "Fixed author manuscript, official implementation documentation and root license reviewed. Public source does not mean unrestricted commercial use. No code, models, assets or runtime acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1810-03599",
+    "title": "SFV: Reinforcement Learning of Physical Skills from Videos",
+    "description": "A character-animation pipeline that reconstructs reference motion from monocular video and trains physically simulated humanoid controllers to imitate that motion.",
+    "authors": "Xue Bin Peng, Angjoo Kanazawa, Jitendra Malik, Pieter Abbeel, Sergey Levine",
+    "year": 2018,
+    "publication": "ACM Transactions on Graphics (SIGGRAPH Asia 2018)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion reconstruction",
+      "Physics simulation",
+      "Reinforcement learning"
+    ],
+    "url": "https://arxiv.org/abs/1810.03599v2",
+    "arxivId": "1810.03599",
+    "pdfUrl": "https://arxiv.org/pdf/1810.03599v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/1810.03599v2"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/1810.03599v2"
+      },
+      {
+        "label": "Author project",
+        "url": "https://xbpeng.github.io/projects/SFV/index.html"
+      },
+      {
+        "label": "Author motion reconstruction component",
+        "url": "https://github.com/akanazawa/motion_reconstruction"
+      },
+      {
+        "label": "Repository-listed license (text inaccessible on review)",
+        "url": "https://github.com/akanazawa/motion_reconstruction/blob/master/LICENSE"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 10–11: evaluation and limitations",
+        "url": "https://arxiv.org/html/1810.03599v2"
+      }
+    ],
+    "classification": "The authors describe pose estimation, temporal reconstruction and physically simulated imitation, including retargeting and motion completion. They report reconstruction failures, stiff movement and limited camera-motion tolerance. The linked public source covers motion reconstruction only, not the full controller pipeline; dataset and dependency rights are separate.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "akanazawa/motion_reconstruction",
+          "url": "https://github.com/akanazawa/motion_reconstruction",
+          "license": {
+            "name": "BSD-3-Clause repository label; full license text inaccessible during review; external dependencies separate",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://xbpeng.github.io/projects/SFV/index.html"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/1810.03599v2"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/1810.03599v2"
+        },
+        {
+          "label": "Author project",
+          "url": "https://xbpeng.github.io/projects/SFV/index.html"
+        },
+        {
+          "label": "Author motion reconstruction component",
+          "url": "https://github.com/akanazawa/motion_reconstruction"
+        },
+        {
+          "label": "Repository-listed license (text inaccessible on review)",
+          "url": "https://github.com/akanazawa/motion_reconstruction/blob/master/LICENSE"
+        }
+      ],
+      "notes": [
+        "Fixed manuscript, author project and component repository documentation reviewed. BSD-3-Clause repository label observed; linked root license text was inaccessible, so no full license verification. Source availability only for the documented motion reconstruction component. No videos, audio, datasets, code or models acquired or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-28394",
+    "title": "Sketch2Motion: Text-driven 2D Sketch to 3D Animation via Diffusion-guided Skeleton Optimization",
+    "description": "A text-conditioned sketch-to-animation method that optimizes explicit skeletal motion using video diffusion guidance, kinematic regularization and secondary spring–mass dynamics.",
+    "authors": "Gaurav Rai, Ojaswa Sharma",
+    "year": 2026,
+    "publication": "arXiv preprint (May 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Sketch animation",
+      "Skeleton optimization",
+      "Motion generation",
+      "Contact constraints"
+    ],
+    "url": "https://arxiv.org/abs/2605.28394v1",
+    "arxivId": "2605.28394",
+    "pdfUrl": "https://arxiv.org/pdf/2605.28394v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv abstract",
+        "url": "https://arxiv.org/abs/2605.28394v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2605.28394v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections III–IV: motion optimization, ablations and limitations",
+        "url": "https://arxiv.org/html/2605.28394v1"
+      }
+    ],
+    "classification": "The authors describe a 100-sketch dataset and a procedurally initialized skeletal motion prior. In Table II, the full method improves reported text alignment over the ablations, but mesh distortion is not uniformly improved. The optimization is expensive, and does not model full physical contact or multi-character interaction; real-time engine performance is not established.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-02",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract",
+          "url": "https://arxiv.org/abs/2605.28394v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2605.28394v1"
+        }
+      ],
+      "notes": [
+        "Fixed author manuscript reviewed; release of code and dataset is stated as future work, no public implementation link established from the checked manuscript. No media, code, models or data acquired."
+      ]
+    }
   }
 ]
