@@ -4915,5 +4915,25 @@
   "resource:assetforge-infanso": {
     "summary": "早期模块化 Blender 资产流水线核心，支持后端选择、阶段出处和校验钩子。",
     "detail": "固定 pipeline 按序运行阶段，记录后端和校验状态，区分引导式阻断与专家式警告；默认校验可直接通过，缺失后端可能被跳过，因此编排成功不等于经过验证的游戏就绪导出。作者开发计划把 MCP 放在后续阶段，描述可选付费模型服务。未访问模型、服务、素材、插件或运行时。"
+  },
+  "resource:swallowtail-regiellis": {
+    "summary": "Godot 命令行优先自动化，可选 MCP，连接编辑器与运行中的游戏。",
+    "detail": "固定 Go 入口提供结构化输出、项目发现、超时及直接运行路由；GDScript 场景命令注册检查、创建、验证、运行和保存操作。作者区分场景 QA、会话报告与发布就绪状态。原名 godot-mcp-go；未复现引擎连接或 QA，未获取二进制或执行第三方代码。"
+  },
+  "resource:godot-dotnet-mcp-luoxuanlove": {
+    "summary": "Godot 4.6+ .NET 项目的编辑器内置 MCP 插件。",
+    "detail": "固定 dev 分支配置标识 1.3.0。EditorPlugin 与服务控制器包含显式服务接入、配置、生命周期与诊断报告。作者描述编辑器证据、C# 检查和运行截图；仅审阅开发源码，并非正式发布或独立安全兼容性测试。未安装、访问凭据或写入编辑器。"
+  },
+  "resource:dcc-mcp-blender-longhao": {
+    "summary": "Blender 内嵌 MCP 适配器，支持网格、材质及渲染流程。",
+    "detail": "固定 0.2.36 包声明受限版本范围的 DCC core 依赖及适配器入口；共享公开 API 在导出服务、就绪检查和项目资源函数前执行宿主与 core 兼容门控。源码/PyPI 为 MIT，Blender Extensions 发行与其他组件条款独立。作者描述类型化操作及可选脚本执行；未安装、访问资产、启动服务或渲染。"
+  },
+  "resource:blender-mcp-studio-leonardomeng": {
+    "summary": "角色资产制作 Alpha 流程，含动作预览与导出检查。",
+    "detail": "固定 Alpha 0.3.0a38 包注册 FastMCP 适配器及读、写、联网操作注解，含资产检查、规划和角色流程。作者描述 GLB/VRM 回读验证及独立后台 Blender；平台测试范围有限，上游骨骼、动作、在线资产和依赖条款独立。未渲染、下载模型或执行导出。"
+  },
+  "resource:gdli-tibormester": {
+    "summary": "通过 CLI 观察 Godot 编辑器与游戏，结合节点引用、输入和视觉证据。",
+    "detail": "固定 0.6.1 插件及 JavaScript CLI 路由编辑器和运行命令，记录运行版本、会话元数据及跟踪隐私选项。作者描述独立启用的 Evolution 插件、冻结验收标准及本地基准夹具。仅审阅源码，未连接编辑器、访问跟踪数据、自主修改、安装二进制或运行基准。"
   }
 }

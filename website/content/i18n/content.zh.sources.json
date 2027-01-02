@@ -26550,5 +26550,150 @@
     "description": "9e776bb6cdaee1b28df7280fdb2a825f4a33422b66e960be8ba89f9c06bb823d",
     "aiUse": "e3b3ff867553299630f58b2a600fd39749764af1ff8935619d9812dafe60df22",
     "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "paper:paper-arxiv-2612-51199": {
+    "description": "8407ae42445bbbdc1533c7bfeda5635f968ea7f5006a36af6147f972e079422a",
+    "topics": "2b6050582428158490fb882efb05bc76dc1cfdaf2c8bdc6b7dc5ee42c6bf42b2",
+    "classification": "fd505fee31fe451e36d19fb8c8b0cf5778e14b1c85a1d32b5d180bbb2380b2d0"
+  },
+  "paper:paper-arxiv-2612-51197": {
+    "description": "722ec5bdae67049cfb50cc6a147c393f5ce1a973492f797082dbb331b0dde93f",
+    "topics": "3e127e3ef928acf80059de85395a6f0baa10c964792c2dc962b61bc7504c46db",
+    "classification": "2c84c9c308dccfc9cb5598da20f4ab46ac0e90386be28440cc60f83f08be62e6"
+  },
+  "paper:paper-arxiv-2612-51122": {
+    "description": "1a0bc68fc5987d03be7390cfb4e97a1aa0b4a1119d8d648e06cf8a13fed8b64a",
+    "topics": "a0d7d9ed8a076d0859e70eeeef98868777e79ee39681f105d487e6ad347bb832",
+    "classification": "518e73fa27d1e4f4cc0c6d75305352d47e306b4c5ae9cedc2de14db9d40ee42b"
+  },
+  "paper:paper-arxiv-2612-50896": {
+    "description": "53a945d22e4b3f5108579ee1a6b2cd5e731fcd57b4f2dd8382e7ee07bed106d3",
+    "topics": "6188ff76a4c8c114ea4772d091567306e92cc8c75c52265cf67ddd0b1112351e",
+    "classification": "8e922f22bbfe854d8bf1e549eefa0eaee75e26681fb87ec66530d27fadafc8d9"
+  },
+  "paper:paper-arxiv-2612-47338": {
+    "description": "92ca50c8e5b9a9e48f7da3956fe875b23ea025470a9c59e2876c5eb2124358e5",
+    "topics": "269715905c3dcd32b1ccff8720f77245c3a49a2fdf7812af03411c3e212f3689",
+    "classification": "aedae73b6ac64c0a69c8c6f11cd71cb6dc99ce7bb6261ddcf33e6d9badc09dbc"
+  },
+  "paper:paper-arxiv-2612-43412": {
+    "description": "8bf6dca6eb5914285222ef47fa86e21a9ddd2251a64a4a6ccfe227d21a2d7d85",
+    "topics": "1cd315beddba15c1f7ae6c8169c9f14f377658eb703e24430d5f9ca95429c421",
+    "classification": "12f62b8c29c1fc467ee9fe852ec5b0c094469254391d125f19db0747901e6a04"
+  },
+  "paper:paper-arxiv-2612-41651": {
+    "description": "2b748634312470004b5a8e1c2131a2323cc20f512a59f78c7d84a989a3a50af1",
+    "topics": "af8fa6d9e525133dd44109c6da8a34075074c092700d52fc266017b8a9349f05",
+    "classification": "b06b2c202b4701b69b66879a1d71dde91d224a3780345edd84310efba4f7f990"
+  },
+  "paper:paper-arxiv-2612-42936": {
+    "description": "a85d89403d8291239a0319d605cac5de2fb95e8deb0e60ebecf4c71b146defb8",
+    "topics": "c4552c38b53c30593f1443dd0bc55813ce051042afc0cf4081cb0e30a7f7d567",
+    "classification": "150440d9922b256a494f318d48f43dad7610d1f660c06f0fb62f0e5a3f67a952"
+  },
+  "paper:paper-arxiv-2612-50941": {
+    "description": "38e2896ad990b7499d528843be076c5078a7eecdeca9779706a0f41d8f235bf3",
+    "topics": "e6950d989493a669600da88af1a476e3f118c432dbdcaf944b73dcafbeb437b8",
+    "classification": "c91b6a1eb924216227989bcf6a6f867114ee09e00dd680a1914bb018d7a13e83"
+  },
+  "paper:paper-arxiv-2612-50984": {
+    "description": "fe2fe46e128b2f5c2a59c3d574f016c00997c17d049f05d3ed2e8e90c293ba8b",
+    "topics": "4b3926065e9e9d83c0837f9cdb1f5ad920d043c32defbf5164d96e49bbafd636",
+    "classification": "cfcfb35bc66ec4591ea49d87adbf38f17491e25f1e19ef94cf2d81254d02da71"
+  },
+  "resource:swallowtail-regiellis": {
+    "summary": "a820ee335abb1797d99da3a3a294edf65eda86fedf14faa52bafd5316bec65f9",
+    "detail": "214d58f3bc8eba40fc8dc720b4d2c3d1d3366ef20ae1c304813ac2fdd092cdb3"
+  },
+  "resource:godot-dotnet-mcp-luoxuanlove": {
+    "summary": "d83a5b2ab256afd7a3a624e3ef6ce3bb3da4112981480e07aec819cbadaa6949",
+    "detail": "bcc3dbba9f0c1a9d9997b1272f3b61adbb14d2eedeccb2e4f2b1cf4b173495e6"
+  },
+  "resource:dcc-mcp-blender-longhao": {
+    "summary": "95b11e4ce122b252a7cc22d7a1373c83956400a967f237b4951b1ff99d14e841",
+    "detail": "780fa8d8f579dd4204486a4da8d3553e8734f9f651c386c2bbf1fc5785d8a791"
+  },
+  "resource:blender-mcp-studio-leonardomeng": {
+    "summary": "dc2b59324c816afa93dfa99ec076df8aace2556c5ec87d0748007b387a1ca497",
+    "detail": "14af51b159946455a322954a6f96999723370567e814a5e2397df3ab0fbf69a4"
+  },
+  "resource:gdli-tibormester": {
+    "summary": "14a8af53eea7dc76cfd2a2b32b95c9f412fc523e0f48ad3d426d1ecc913f398b",
+    "detail": "681425e680a21c151cca65c33529dfc6e63208e3565145421bf31bb95f59d842"
+  },
+  "example:sushi-train-chef-dave-smith": {
+    "description": "2b733fa4304c939dc55f4cf3616b3904df142d8d258094bff571b4ae6bea6880",
+    "aiUse": "da71942ab2c67d917f756b6d4db9583f130118b531d38c5e4b4ee1e7b9469e89",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:mars-red-horizon-jusanudr": {
+    "description": "915dbd20b82d5ce7b2d7943070396ea88dbebcd9568883f77d87c15e21818319",
+    "aiUse": "3eb0de30fdac419a053b01d134290ffaa024776d33fca30855d03e97e16df784",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:take-zero-izhard": {
+    "description": "d08e901232ab3cff27dd269bcbf407252f85da4589f79192a6c65d7561b9a62d",
+    "aiUse": "9f1c2560723a63b03981bd1a10f30ed740dd053ecaf4f8b15e7012a97707401c",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:desert-vac-flokiloki44": {
+    "description": "8206ae7c22dcc8729047dca4963fd6209b613a776ef665a4bbb9e5b9018aad75",
+    "aiUse": "53d2c025cf422b4d1af169d0d7deb67ac2b22ae62c70a72e4354866c44dce664",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:the-hollowing-demo-maxteslia": {
+    "description": "9f56936cfd1431f48245d9a37edee590a5f2147175ecb1c2807c7a32bcdb1c8d",
+    "aiUse": "df5e918b0774194783e75c8acad4bd98d2d1fe80b25591a9baccce0f1e6a9212",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:winion-virus-demo-dawntown": {
+    "description": "feb4b080f10ffd80a07ad4242baff4a2508da60357b1cd12776d982bf98b13f0",
+    "aiUse": "a693734d301ca850a244a66f60178ccce4e2847d5a855c8b9989172a2000ef32",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:pancake-rapids-activeplay": {
+    "description": "088c793c854fd8b55784b7a0b9b6fa282cd65ce475a29b5bd488bb6dcbabdc49",
+    "aiUse": "882472983a22cccc47e211fe8de515eee4ce895aefe1516dca1ae2251bf4a4b2",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:pixel-civilization-goober-games": {
+    "description": "7cc5f888e979dc4a1e94e69b435c2ca3a00dc37aa0ae675cc21afd82e323ef77",
+    "aiUse": "5a990a575b6ff063de236fb11c562dfcd5174ce5a608d343ffa950dcc65faef1",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:swarm-180-amakahizato": {
+    "description": "f152e30f6a3e932394246824b2c79aa4b957fd2ab1ef7d04c11e93edfb0b34e5",
+    "aiUse": "e3bcbc8f76404a46b13395a03a022aeb1cb4f7363298c42df82dc8f245bf3f75",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:truer-shape-arcade-truergames": {
+    "description": "00276b7428ef7f5239164c074794f95e4ce7c328bf1e54f5fef513caa594f817",
+    "aiUse": "bf35129e4f3c6799aa79998bc82b8dc0ec4593a5f0639ef312fbd011953b1842",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:you-are-the-sea-dlate": {
+    "description": "4489211bc6aafde3a9ce113f399f323e5025e8f16067270e7e1f815facbec601",
+    "aiUse": "027e03336e3d0dee18e4b1c306b81b28cce460d91c5fb812be83b2f5e3185b7c",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:foreign-town-before-midnight-town-scholar": {
+    "description": "69165bd38d53f633341d57f31ab30dd6abf13fb117014278ffd136ac2983c94f",
+    "aiUse": "7b5ca26926cac7f64e16b280416be35a209d3756defda34b6c40a0efc4761a7d",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:prayers-web-edition-causal-games": {
+    "description": "f6b982a33627e53a9d9073c50c3af914ac178422d87faaf043b749d9d6dd1066",
+    "aiUse": "ad34bc947718da29a32de7cff5c194b568e78346ec666bb386dc3f58f89b425e",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:shape-up-a-better-life-tausiftt5238": {
+    "description": "f8385b0d87e5f66d5668ac74e6c81cd87e247213f99cfa037da5f7c10f0e764f",
+    "aiUse": "9a58ffdced5c3e5ca28c8ada35a6149de77729cb3b74c7246106b1e70ec4f721",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:shutter-down-just-developer": {
+    "description": "1761009babdd13395b2d7f77fef5a83be0e912589ce1df5a27d0aaacdf7d5317",
+    "aiUse": "a58800840fcc16d6e591b2412b37d3f0e41a4dd5121abc74f3ec3a22df1a46b1",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
   }
 }

@@ -4990,5 +4990,156 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "swallowtail-regiellis",
+    "name": "Swallowtail",
+    "category": "production",
+    "type": "tool",
+    "summary": "CLI-first Godot automation with optional MCP and editor/runtime communication.",
+    "detail": "The pinned Go entry point exposes structured output, project discovery, timeouts and direct game routing; the GDScript scene commands register inspection, creation, validation, play and save operations. The author describes scenario-based QA and session reports separately from release readiness. Formerly godot-mcp-go; actual engine, editor connection and QA results not reproduced. No binaries or third-party execution.",
+    "tags": [
+      "Godot",
+      "CLI",
+      "MCP",
+      "Playtest"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/regiellis/godot-mcp-go",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/regiellis/godot-mcp-go/tree/2093a142061c4cc7e2b08bae1a990c8006918f0a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/LICENSE"
+      },
+      {
+        "label": "Pinned main.go",
+        "url": "https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/cmd/swallowtail/main.go"
+      },
+      {
+        "label": "Pinned scene_commands.gd",
+        "url": "https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/project/addons/swallowtail/commands/scene_commands.gd"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-dotnet-mcp-luoxuanlove",
+    "name": "Godot .NET MCP",
+    "category": "production",
+    "type": "tool",
+    "summary": "Editor-native MCP plugin for Godot 4.6+ .NET projects.",
+    "detail": "Pinned dev-branch plugin configuration identifies version 1.3.0. The EditorPlugin and server runtime controller compose explicit service attach, configuration, lifecycle and diagnostic reporting. Author describes editor evidence, C# inspection and runtime capture; reviewed development source, not a release or independent security/compatibility test. No setup, credentials or editor writes performed.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor tooling",
+      "C#"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/LuoxuanLove/godot-dotnet-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LuoxuanLove/godot-dotnet-mcp/tree/74bc3a75d8ea5e6c189fc70fe2ab715392231405"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/LICENSE"
+      },
+      {
+        "label": "Pinned plugin.cfg",
+        "url": "https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin.cfg"
+      },
+      {
+        "label": "Pinned plugin.gd",
+        "url": "https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin.gd"
+      },
+      {
+        "label": "Pinned server_runtime_controller.gd",
+        "url": "https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin/runtime/server_runtime_controller.gd"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "gdli-tibormester",
+    "name": "GDLI (Godot Agent CLI)",
+    "category": "production",
+    "type": "tool",
+    "summary": "CLI-driven Godot editor and game observation with node references, input and visual evidence.",
+    "detail": "Pinned plugin 0.6.1 and JavaScript CLI route editor/game verbs and track runtime revisions, session metadata and trace-privacy options. Author describes a separate opt-in Evolution add-on with frozen acceptance checks and local benchmark fixtures. This is source review only: no editor connection, trace access, autonomous modification, binary install or benchmark execution.",
+    "tags": [
+      "Godot",
+      "CLI",
+      "MCP",
+      "Playtesting"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/tibormester/godot-agent-cli",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/tibormester/godot-agent-cli/tree/638dd7f2a9b82e8c60e048c74a5b85f54910216c"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE"
+      },
+      {
+        "label": "Pinned gdli.js",
+        "url": "https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/cli/bin/gdli.js"
+      },
+      {
+        "label": "Pinned plugin.cfg",
+        "url": "https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/plugin.cfg"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

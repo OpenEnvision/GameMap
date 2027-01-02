@@ -353,6 +353,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "packsmith-maku85",
           "galatea-unified-source",
           "pennybuff-meshbrief",
+          "dcc-mcp-blender-longhao",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -544,6 +545,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blender-mcp-server-djeada",
           "effigy-rinellasky",
           "assetforge-infanso",
+          "blender-mcp-studio-leonardomeng",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",
@@ -687,6 +689,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-game-dev-studio-powehi",
           "godot-ai-workbench-zemden",
           "game-studio-danicat",
+          "swallowtail-regiellis",
+          "godot-dotnet-mcp-luoxuanlove",
+          "gdli-tibormester",
         ],
       },
       {

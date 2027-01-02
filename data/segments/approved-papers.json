@@ -90593,5 +90593,693 @@
         "Paper-only review; no concrete code or project release confirmed. No videos, audio, model weights, dataset or runtime accessed; metrics not reproduced."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-51199",
+    "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+    "description": "Indoor digital-twin reconstruction combining instance completion, physical relations and Gaussian appearance.",
+    "authors": "Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo, Jonguk Cheon, H. Jin Kim, Youngseok Jang",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Real-to-sim",
+      "3D scene reconstruction",
+      "Physical scene assembly",
+      "Gaussian splatting"
+    ],
+    "url": "https://arxiv.org/abs/2612.51199v1",
+    "arxivId": "2612.51199",
+    "pdfUrl": "https://arxiv.org/pdf/2612.51199v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.51199v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.51199v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.51199v1"
+      }
+    ],
+    "classification": "The method constructs object meshes and a relation graph, completes occluded surfaces using generative priors, refines geometry under contact and support constraints, then fits mesh-anchored Gaussians. The authors evaluate eight ScanNet++ and two Seasoned Place scenes before and after ten seconds of simulation; the reported ScanNet++ completeness error is 1.9 cm versus 4.6 cm for the best comparison. Appendix E gives mean processing of about 21 h 34 min per scene and author-estimated API cost; outside-window geometry is not reconstructed. Not a real-time or general game-engine import result.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project (code forthcoming)",
+          "url": "https://first-real2sim.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.51199v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.51199v1"
+        },
+        {
+          "label": "Author project overview, code status and bounded stability benchmark",
+          "url": "https://first-real2sim.github.io/"
+        }
+      ],
+      "notes": [
+        "Author project text viewed; code marked coming soon. No release, model weights, images, video, interactive viewer or runtime accessed; results author-reported."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-51197",
+    "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+    "description": "A read-write 3D Gaussian memory revised during camera-conditioned world-video generation.",
+    "authors": "Jiahua Dong, Shuai Tang, Yu-Xiong Wang",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "World models",
+      "3D Gaussian splatting",
+      "Long-range consistency",
+      "Scene memory"
+    ],
+    "url": "https://arxiv.org/abs/2612.51197v1",
+    "arxivId": "2612.51197",
+    "pdfUrl": "https://arxiv.org/pdf/2612.51197v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.51197v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.51197v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.51197v1"
+      }
+    ],
+    "classification": "A feedforward updater merges new generated segments and revises overlapping scene content; a generator trained in the loop conditions on the current scene. DL3DV and RealEstate10K evaluate out-and-back consistency; authors report a four-step student around 7 fps on one H100. Appendix C specifies static-only revisit consistency, failure under globally incorrect initial depth, and insufficient latency for strict interactive generation. Previously reconstructed scene rendering is distinct from generating new regions.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.51197v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.51197v1"
+        }
+      ],
+      "notes": [
+        "The manuscript links an author project page, but it was inaccessible in this review; no concrete implementation, model weights or license confirmed. No demo, video or runtime accessed; no timing reproduced."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-51122",
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "description": "Video-first latent-action pretraining followed by limited action-label grounding in simulated benchmarks.",
+    "authors": "Ciem Cornelissen, Sam Leroux, Pieter Simoens",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "World models",
+      "JEPA",
+      "Latent actions",
+      "Planning evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.51122v1",
+    "arxivId": "2612.51122",
+    "pdfUrl": "https://arxiv.org/pdf/2612.51122v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.51122v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.51122v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.51122v1"
+      }
+    ],
+    "classification": "Joint pretraining of encoder, inverse model and dynamics uses a quantized bottleneck and auxiliary decoder; label grounding later discards the inverse model and codebook. The authors report an average benefit with 1% action labels, but same-label performance differs across four benchmarks and Reacher can be worse. A pixel-change target repairs failure with varying episode backgrounds in selected tasks, with a cost on Cube. Simulated control only, not real-world deployment or independent game validation.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.51122v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.51122v1"
+        }
+      ],
+      "notes": [
+        "Appendix G says full pretraining, grounding, planning and evaluation code/configurations will be released with the final paper. No concrete repository or license confirmed; no dataset, weights or execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-50896",
+    "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
+    "description": "Practice-based study of authoring boundaries for LLM-mediated interactive narratives.",
+    "authors": "Shm Garanganao Almeda, Tiffany Wang, Nicholas Jennings, Hongwei Zhou, Yuqian Sun, Melissa Roemmele, Isabel Li, John Joon Young Chung, Yi Wang, Max Kreminski",
+    "year": 2026,
+    "publication": "arXiv preprint (v1); manuscript lists CHI 2027",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Interactive narrative",
+      "Drama management",
+      "Authoring tools",
+      "Playtesting"
+    ],
+    "url": "https://arxiv.org/abs/2612.50896v1",
+    "arxivId": "2612.50896",
+    "pdfUrl": "https://arxiv.org/pdf/2612.50896v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.50896v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.50896v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.50896v1"
+      }
+    ],
+    "classification": "Dramamancer combines a human-authored story schema and state transitions with open-ended player text. The authors analyze eight months of public deployment and a two-month community-of-practice study with seven authors, including three developers. They report use of deterministic scaffolds and higher-level authorial controls to manage unexpected trajectories. This is a qualitative, insider-inclusive study rather than a randomized performance benchmark; the linked community implementation is not verified as the exact deployed study version.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author community implementation (study version not established)",
+          "url": "https://github.com/dramamakers/dramamancer",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/dramamakers/dramamancer/blob/1db056dd33390ef88029a08492d577b65cdc48ad/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.50896v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.50896v1"
+        },
+        {
+          "label": "Pinned community README",
+          "url": "https://github.com/dramamakers/dramamancer/blob/1db056dd33390ef88029a08492d577b65cdc48ad/README.md"
+        },
+        {
+          "label": "Pinned MIT license",
+          "url": "https://github.com/dramamakers/dramamancer/blob/1db056dd33390ef88029a08492d577b65cdc48ad/LICENSE"
+        },
+        {
+          "label": "Pinned project manifest",
+          "url": "https://github.com/dramamakers/dramamancer/blob/1db056dd33390ef88029a08492d577b65cdc48ad/package.json"
+        },
+        {
+          "label": "Pinned authoring view implementation",
+          "url": "https://github.com/dramamakers/dramamancer/blob/1db056dd33390ef88029a08492d577b65cdc48ad/app/landing/views/Create.tsx"
+        }
+      ],
+      "notes": [
+        "Pinned community repository MIT; author README cites earlier Dramamancer papers and documents Anthropic API key for play. Actual landing/create view source reviewed; no assertion of exact study implementation, public availability, playthrough reproduction or API access. No dependency install, audio, video or runtime."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-47338",
+    "title": "Spacetimer: Space-Time Video Reshooting from Correspondence Alone",
+    "description": "Generate video with a new camera path and source-time mapping from monocular footage.",
+    "authors": "Denis Rozumny, Christian Richardt, Romain Prévost, Marco Dal Farra, Peter Kontschieder",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Video reshooting",
+      "Cinematic effects",
+      "Camera control",
+      "Novel view synthesis"
+    ],
+    "url": "https://arxiv.org/abs/2612.47338v1",
+    "arxivId": "2612.47338",
+    "pdfUrl": "https://arxiv.org/pdf/2612.47338v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.47338v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.47338v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.47338v1"
+      }
+    ],
+    "classification": "The model uses re-indexed source frames for time conditioning and estimated-depth token positions for target camera conditioning. Training pairs use synchronized moving crops and multiview footage. Authors report competitive held-out reconstruction and stabilization; each request yields 81 frames at 480p, weak target-view overlap can drift toward the source camera, estimated depth scale can fail, and slow motion beyond source rate depends on interpolation. Not an engine-native or real-time replay solution.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Author inference-only implementation",
+          "url": "https://github.com/facebookresearch/spacetimer",
+          "kind": "partial",
+          "license": {
+            "status": "restricted",
+            "name": "FAIR Noncommercial Research License",
+            "url": "https://github.com/facebookresearch/spacetimer/blob/e6f5ba969a3136851d2f7abcf378432c875fd488/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.47338v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.47338v1"
+        },
+        {
+          "label": "Pinned README, inference scope and dependencies",
+          "url": "https://github.com/facebookresearch/spacetimer/blob/e6f5ba969a3136851d2f7abcf378432c875fd488/README.md"
+        },
+        {
+          "label": "Pinned noncommercial license",
+          "url": "https://github.com/facebookresearch/spacetimer/blob/e6f5ba969a3136851d2f7abcf378432c875fd488/LICENSE"
+        },
+        {
+          "label": "Pinned inference entry point",
+          "url": "https://github.com/facebookresearch/spacetimer/blob/e6f5ba969a3136851d2f7abcf378432c875fd488/spacetimer/cli.py"
+        }
+      ],
+      "notes": [
+        "Pinned inference-only source and license read, not training pipeline; FAIR Noncommercial Research License restricts commercial uses and output. Request builder requires gated VGGT-Omega and third-party terms. Author project unavailable during review. No login, models, videos, audio, installs or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-43412",
+    "title": "Structure-Constrained Low-Rank Temporal Modeling for Efficient 4D Reconstruction",
+    "description": "Training-free sparse query and temporal-anchor computation for frozen feed-forward 4D predictors.",
+    "authors": "Guangli Hu, Yayun Xiao",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "4D reconstruction",
+      "Point tracking",
+      "Inference efficiency",
+      "SE(3) interpolation"
+    ],
+    "url": "https://arxiv.org/abs/2612.43412v1",
+    "arxivId": "2612.43412",
+    "pdfUrl": "https://arxiv.org/pdf/2612.43412v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.43412v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.43412v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.43412v1"
+      }
+    ],
+    "classification": "Query support restriction preserves queried outputs; temporal rank reduction uses the trajectory head’s channel-wise linearity at selected anchors, while intermediate trajectories are interpolated and poses reconstructed on SE(3). Authors report over 6× speedup and about half peak memory on OmniX under selected benchmarks. Sparse temporal anchors are approximate, with errors under rapid motion or occlusion changes. Not lossless whole-scene compression or an engine runtime measurement.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.43412v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.43412v1"
+        }
+      ],
+      "notes": [
+        "Author manuscript links a project page, inaccessible in this pass; concrete source/terms not confirmed. No code, data, models, runtime or media accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-41651",
+    "title": "GaussTrace: Persistent 3D Trajectories for Dynamic Gaussian Reconstruction from Monocular Video",
+    "description": "Dynamic Gaussian reconstruction with persistent trajectory priors and motion-aware refinement.",
+    "authors": "Guangli Hu, Yayun Xiao, Youcheng Cai",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "4D reconstruction",
+      "Gaussian splatting",
+      "Motion trajectories",
+      "Dynamic scene optimization"
+    ],
+    "url": "https://arxiv.org/abs/2612.41651v1",
+    "arxivId": "2612.41651",
+    "pdfUrl": "https://arxiv.org/pdf/2612.41651v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.41651v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.41651v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.41651v1"
+      }
+    ],
+    "classification": "A frozen feed-forward trajectory prior is organized into shared motion groups and local corrections. Tri-state routing handles uncertain boundaries; a temporal coreset and progressive optimization stabilize structure before refining motion. Authors report 2–4-minute optimizer runs, not end-to-end latency including initial reconstruction. Unobserved geometry is not synthesized; fixed routing can miss genuinely moving points, and prior errors remain. Not a complete editable mesh or game-ready motion asset guarantee.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.41651v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.41651v1"
+        }
+      ],
+      "notes": [
+        "The manuscript describes a core-code method supplement, explicitly not runnable end to end; no concrete public artifact URL or license verified. No videos, models, dataset or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-42936",
+    "title": "RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion",
+    "description": "Streaming speech-to-FLAME parameter prediction refined by frozen Gaussian-renderer supervision.",
+    "authors": "Mu-Ruei Tseng, Samir Patro, Xin Li",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Facial animation",
+      "Avatar motion",
+      "Streaming",
+      "Lip synchronization"
+    ],
+    "url": "https://arxiv.org/abs/2612.42936v1",
+    "arxivId": "2612.42936",
+    "pdfUrl": "https://arxiv.org/pdf/2612.42936v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.42936v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.42936v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.42936v1"
+      }
+    ],
+    "classification": "Causal speech features and motion prediction run in 40 ms steps with adjustable look-ahead, and a residual refinement uses rendered lip-sync supervision. Authors report 72–272 ms latency and real-time factor at most 0.80 on one RTX 4090; Table 6 indicates lip-sync and jitter tradeoffs. Multi-view results are qualitative without synchronized ground truth, and precise mouth closure remains difficult. Not full-body animation or general avatar runtime qualification.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.42936v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.42936v1"
+        }
+      ],
+      "notes": [
+        "Paper claims code/demos on author project, which was inaccessible; repository and license not confirmed. No speech, audio, videos, weights or execution. Use authorized character assets and speech."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-50941",
+    "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+    "description": "Calibrated benchmark-verifier auditing with a separate judge and explicit flaw severity rules.",
+    "authors": "Dingjie Song, Yaoyao Qian, Lichao Sun, Tianyu Shi, Eric Yang",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Agent evaluation",
+      "Verifier audit",
+      "Benchmark integrity",
+      "Robustness checks"
+    ],
+    "url": "https://arxiv.org/abs/2612.50941v1",
+    "arxivId": "2612.50941",
+    "pdfUrl": "https://arxiv.org/pdf/2612.50941v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.50941v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.50941v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.50941v1"
+      }
+    ],
+    "classification": "Verifier² reads task statements, tests, reference solutions and traces, then uses separate judgment and fixed severity rules. Authors report retrieving 392 of 558 documented held-out flaws versus 51% with a minimal prompt; findings on new tasks are candidate issues, not independently established prevalence. Hypothetical grade flips are not confirmed by regrading; flagged-task removal is underpowered in simulations. Relevant to game-agent verifier design, not an audit of GameMap or GameLife.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author repository landing page (release planned)",
+          "url": "https://github.com/bbsngg/verifier2"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.50941v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.50941v1"
+        },
+        {
+          "label": "Pinned README and release statement",
+          "url": "https://github.com/bbsngg/verifier2/blob/e4bf6696533a9c110e2f0fb6e708890f2ddaacd6/README.md"
+        }
+      ],
+      "notes": [
+        "Pinned authors’ README at e4bf6696533a9c110e2f0fb6e708890f2ddaacd6 explicitly marks code and dataset coming soon. No executable implementation or license confirmed; no actual task tests, benchmark reruns or dataset accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-50984",
+    "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+    "description": "Finite-sample power limits of two success totals versus task-level paired disagreement.",
+    "authors": "Hongwei Zhang, Xixin Wu, Helen Meng",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Agent evaluation",
+      "Paired comparisons",
+      "Statistical power",
+      "Benchmark reporting"
+    ],
+    "url": "https://arxiv.org/abs/2612.50984v1",
+    "arxivId": "2612.50984",
+    "pdfUrl": "https://arxiv.org/pdf/2612.50984v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.50984v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.50984v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, evaluation and scope limitations",
+        "url": "https://arxiv.org/html/2612.50984v1"
+      }
+    ],
+    "classification": "Under a prespecified model pair and uniform sampling without replacement, the authors derive bounds for tests relying on two success totals and present a monotone paired test. Their 74 non-tied SWE-bench Verified pair analysis reports at least 287 tasks with totals alone to match mean power of the paired test on 160. The bound is specific to fixed binary task outcomes and sampling/error assumptions; not a universal sample-size rule or direct game benchmark result.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.50984v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.50984v1"
+        }
+      ],
+      "notes": [
+        "Fixed paper only. Public executable code or license not confirmed; authors’ archive analysis not independently repeated. Relevant paired reporting method for agent evaluations, not production game validation."
+      ]
+    }
   }
 ]

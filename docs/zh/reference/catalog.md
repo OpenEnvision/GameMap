@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1132 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1137 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 170 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 271 项资源
+- [5. 3D 资产与动画](#3d) — 273 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 227 项资源
+- [7. 游戏生成与设计](#production) — 230 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -5667,6 +5667,8 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Blender MCP Server (djeada)](https://github.com/djeada/blender-mcp-server) · 2026 | Blender MCP 配方与资产流水线，提供可复用项目构建和面向引擎的输出。 | 工具与平台 | 美术资产 / 场景 / 发布 |
 | [Effigy](https://github.com/Rinellasky/effigy) · 2026 | 本地版本化 3D 资产流水线，包含独立后端和面向 MCP 的工作流客户端。 | 工具与平台 | 美术资产 / 场景 / 发布 |
 | [AssetForge (InFaNsO)](https://github.com/InFaNsO/AssetForge) · 2026 | 早期模块化 Blender 资产流水线核心，支持后端选择、阶段出处和校验钩子。 | 工具与平台 | 美术资产 / 测试验证 / 发布 |
+| [DCC Buddy for Blender](https://github.com/dcc-mcp/dcc-mcp-blender) · 2026 | Blender 内嵌 MCP 适配器，支持网格、材质及渲染流程。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Blender MCP Studio](https://github.com/LeonardoMeng/Blender-MCP-Studio) · 2026 | 角色资产制作 Alpha 流程，含动作预览与导出检查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6485,6 +6487,18 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定 pipeline 按序运行阶段，记录后端和校验状态，区分引导式阻断与专家式警告；默认校验可直接通过，缺失后端可能被跳过，因此编排成功不等于经过验证的游戏就绪导出。作者开发计划把 MCP 放在后续阶段，描述可选付费模型服务。未访问模型、服务、素材、插件或运行时。
 
 标签: `Blender` · `Asset pipeline` · `Validation` · `Provenance`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/InFaNsO/AssetForge/tree/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd) · [Pinned README.md](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/README.md) · [Pinned LICENSE](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) · [Pinned pyproject.toml](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/pyproject.toml) · [Pinned pipeline.py](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/assetforge/core/pipeline.py) · [Pinned DEVELOPMENT_PLAN.md](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/DEVELOPMENT_PLAN.md)
+
+**[DCC Buddy for Blender](https://github.com/dcc-mcp/dcc-mcp-blender)**
+
+固定 0.2.36 包声明受限版本范围的 DCC core 依赖及适配器入口；共享公开 API 在导出服务、就绪检查和项目资源函数前执行宿主与 core 兼容门控。源码/PyPI 为 MIT，Blender Extensions 发行与其他组件条款独立。作者描述类型化操作及可选脚本执行；未安装、访问资产、启动服务或渲染。
+
+标签: `Blender` · `MCP` · `DCC` · `Pipeline`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/dcc-mcp/dcc-mcp-blender/tree/d91bd363a49749cc7b46f433b64245bd499fc2af) · [Pinned README.md](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/README.md) · [Pinned LICENSE](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/LICENSE) · [Pinned pyproject.toml](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/pyproject.toml) · [Pinned __init__.py](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/src/dcc_mcp_blender/__init__.py) · [Pinned _public_api.py](https://github.com/dcc-mcp/dcc-mcp-blender/blob/d91bd363a49749cc7b46f433b64245bd499fc2af/src/dcc_mcp_blender/_public_api.py)
+
+**[Blender MCP Studio](https://github.com/LeonardoMeng/Blender-MCP-Studio)**
+
+固定 Alpha 0.3.0a38 包注册 FastMCP 适配器及读、写、联网操作注解，含资产检查、规划和角色流程。作者描述 GLB/VRM 回读验证及独立后台 Blender；平台测试范围有限，上游骨骼、动作、在线资产和依赖条款独立。未渲染、下载模型或执行导出。
+
+标签: `Blender` · `MCP` · `Character animation` · `GLB`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/LeonardoMeng/Blender-MCP-Studio/tree/8f763dbb068a780620a59d61d6681ec13eecb500) · [Pinned README.md](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/README.md) · [Pinned LICENSE](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/LICENSE) · [Pinned pyproject.toml](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/pyproject.toml) · [Pinned server.py](https://github.com/LeonardoMeng/Blender-MCP-Studio/blob/8f763dbb068a780620a59d61d6681ec13eecb500/src/blender_mcp_studio/server.py)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8873,6 +8887,9 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [DCC Buddy for Godot Engine](https://github.com/dcc-mcp/dcc-mcp-godot) · 2026 | DCC Buddy 的 Godot 编辑器适配器，支持场景创作与编辑器内运行检查。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Godot AI Workbench](https://github.com/ZemDen/godot-ai-workbench) · 2026 | 本地 Godot 编辑器插件与 MCP 桥接工具，提供调试和试玩辅助。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Game Studio (danicat)](https://github.com/danicat/game-studio) · 2026 | 面向 Go/Ebitengine 游戏的 Antigravity 插件，提供 WebAssembly 试玩与精灵工具。 | 工具与平台 | 代码开发 / 美术资产 / 测试验证 |
+| [Swallowtail](https://github.com/regiellis/godot-mcp-go) · 2026 | Godot 命令行优先自动化，可选 MCP，连接编辑器与运行中的游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot .NET MCP](https://github.com/LuoxuanLove/godot-dotnet-mcp) · 2026 | Godot 4.6+ .NET 项目的编辑器内置 MCP 插件。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [GDLI (Godot Agent CLI)](https://github.com/tibormester/godot-agent-cli) · 2026 | 通过 CLI 观察 Godot 编辑器与游戏，结合节点引用、输入和视觉证据。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9507,6 +9524,24 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定启动器源码处理插件路径与进程/二进制启动配置；README 描述 WASM 试玩面板、逐帧审阅和可选供应商辅助精灵生成。本地构建和云 AI 功能要求不同；供应商凭据与发行包下载需另行授权。未获取二进制、API、音乐、视频、精灵、编辑器或运行时。
 
 标签: `Ebitengine` · `Go` · `WebAssembly` · `Playtesting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/danicat/game-studio/tree/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e) · [Pinned README.md](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/README.md) · [Pinned LICENSE](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/LICENSE) · [Pinned launch.mjs](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs)
+
+**[Swallowtail](https://github.com/regiellis/godot-mcp-go)**
+
+固定 Go 入口提供结构化输出、项目发现、超时及直接运行路由；GDScript 场景命令注册检查、创建、验证、运行和保存操作。作者区分场景 QA、会话报告与发布就绪状态。原名 godot-mcp-go；未复现引擎连接或 QA，未获取二进制或执行第三方代码。
+
+标签: `Godot` · `CLI` · `MCP` · `Playtest`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/regiellis/godot-mcp-go/tree/2093a142061c4cc7e2b08bae1a990c8006918f0a) · [Pinned README.md](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/README.md) · [Pinned LICENSE](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/LICENSE) · [Pinned main.go](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/cmd/swallowtail/main.go) · [Pinned scene_commands.gd](https://github.com/regiellis/godot-mcp-go/blob/2093a142061c4cc7e2b08bae1a990c8006918f0a/project/addons/swallowtail/commands/scene_commands.gd)
+
+**[Godot .NET MCP](https://github.com/LuoxuanLove/godot-dotnet-mcp)**
+
+固定 dev 分支配置标识 1.3.0。EditorPlugin 与服务控制器包含显式服务接入、配置、生命周期与诊断报告。作者描述编辑器证据、C# 检查和运行截图；仅审阅开发源码，并非正式发布或独立安全兼容性测试。未安装、访问凭据或写入编辑器。
+
+标签: `Godot` · `MCP` · `Editor tooling` · `C#`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/LuoxuanLove/godot-dotnet-mcp/tree/74bc3a75d8ea5e6c189fc70fe2ab715392231405) · [Pinned README.md](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/README.md) · [Pinned LICENSE](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/LICENSE) · [Pinned plugin.cfg](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin.cfg) · [Pinned plugin.gd](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin.gd) · [Pinned server_runtime_controller.gd](https://github.com/LuoxuanLove/godot-dotnet-mcp/blob/74bc3a75d8ea5e6c189fc70fe2ab715392231405/addons/godot_dotnet_mcp/plugin/runtime/server_runtime_controller.gd)
+
+**[GDLI (Godot Agent CLI)](https://github.com/tibormester/godot-agent-cli)**
+
+固定 0.6.1 插件及 JavaScript CLI 路由编辑器和运行命令，记录运行版本、会话元数据及跟踪隐私选项。作者描述独立启用的 Evolution 插件、冻结验收标准及本地基准夹具。仅审阅源码，未连接编辑器、访问跟踪数据、自主修改、安装二进制或运行基准。
+
+标签: `Godot` · `CLI` · `MCP` · `Playtesting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/tibormester/godot-agent-cli/tree/638dd7f2a9b82e8c60e048c74a5b85f54910216c) · [Pinned README.md](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/README.md) · [Pinned LICENSE](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/LICENSE) · [Pinned gdli.js](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/cli/bin/gdli.js) · [Pinned plugin.cfg](https://github.com/tibormester/godot-agent-cli/blob/638dd7f2a9b82e8c60e048c74a5b85f54910216c/addons/godot_agent_cli/plugin.cfg)
 
 **[Tiled](https://www.mapeditor.org/)**
 

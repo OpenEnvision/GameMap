@@ -76077,4 +76077,694 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "sushi-train-chef-dave-smith",
+    "title": "Sushi Train Chef",
+    "description": "A conveyor-belt restaurant puzzle with customer tickets, dish queues and collectible toys.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator says an AI coding assistant helped write the game and code used to render its 3D art; assistant name not confirmed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://itch.io/t/8086667/sushi-train-chef-a-calm-sushi-belt-puzzle-with-a-toy-in-every-level-free-browser",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://dave-smith-89.itch.io/sushi-train-chef",
+      "kind": "reference",
+      "note": "A real active puzzle view with level progress, customer orders and queue counts; not a cover or win overlay. 3D-rendered art, categorized as planar puzzle. Creator-published static gallery frame, personally reviewed in cloud. Author project reference only; source code, license, browser loading, and downloads not independently verified. No install, execution, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://dave-smith-89.itch.io/sushi-train-chef",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://itch.io/t/8086667/sushi-train-chef-a-calm-sushi-belt-puzzle-with-a-toy-in-every-level-free-browser",
+      "note": "The creator says an AI coding assistant helped write the game and code used to render its 3D art; assistant name not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "sushi-train-chef-dave-smith",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "d211fd30e5c022fa1052cdaceaff735751ac585c26d30cbdf26ca69edb4b906a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://dave-smith-89.itch.io/sushi-train-chef"
+    }
+  },
+
+  {
+    "id": "mars-red-horizon-jusanudr",
+    "title": "Mars: Red Horizon",
+    "description": "A browser-based fictional space-program and colony-management simulation with walkable 3D interiors.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator says Claude Code wrote the TypeScript and Three.js game code and many Blender scripts, with Meshy for character assets.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://itch.io/t/8082989/2-months-in-my-browser-space-game-made-with-claude-code-blender-and-meshy-mars-red-horizon",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://jusanudr.itch.io/mars-red-horizon",
+      "kind": "reference",
+      "note": "HUD-free third-person player view with in-world characters and labelled buildings, matching author-described interior exploration. Not asserted as independently played. Test version, not full release. Creator-published static gallery frame, personally reviewed in cloud. Author project reference only; source code, license, browser loading, and downloads not independently verified. No install, execution, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://jusanudr.itch.io/mars-red-horizon",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://itch.io/t/8082989/2-months-in-my-browser-space-game-made-with-claude-code-blender-and-meshy-mars-red-horizon",
+      "note": "The creator says Claude Code wrote the TypeScript and Three.js game code and many Blender scripts, with Meshy for character assets."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "mars-red-horizon-jusanudr",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "cd47afd5b1922400ecd6d561475d75d53762d61bad8718be2824640059d9242b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://jusanudr.itch.io/mars-red-horizon"
+    }
+  },
+
+  {
+    "id": "take-zero-izhard",
+    "title": "TAKE ZERO",
+    "description": "A stylized fictional first-person co-op horror game in a monochrome architectural environment with red lighting and resource progression.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The two-person team discloses AI-assisted code and selected behaviors; their devlog credits Claude Code and the Unreal MCP workflow.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://izhard.itch.io/take-zero/devlog/1780259/we-never-opened-the-unreal-editor-before-how-an-ai-agent-built-take-zero-in-four-days",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://izhard.itch.io/take-zero",
+      "kind": "reference",
+      "note": "Ordinary gameplay frame with the first-person perspective and resource/status HUD, not an art composite, trailer thumbnail or title card. Windows ZIP 479 MB author download listing only, no native download or execution. Creator-published static gallery frame, personally reviewed in cloud. Author project reference only; source code, license, browser loading, and downloads not independently verified. No install, execution, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://izhard.itch.io/take-zero",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://izhard.itch.io/take-zero/devlog/1780259/we-never-opened-the-unreal-editor-before-how-an-ai-agent-built-take-zero-in-four-days",
+      "note": "The two-person team discloses AI-assisted code and selected behaviors; their devlog credits Claude Code and the Unreal MCP workflow."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "take-zero-izhard",
+      "sourceDate": "2026-11-15",
+      "importedAt": "2027-01-01",
+      "sha256": "0340bcf5af37cc4b6793702849ee4431b726c3cc4044bbf4059afc4c2fa66eb7",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://izhard.itch.io/take-zero"
+    }
+  },
+
+  {
+    "id": "desert-vac-flokiloki44",
+    "title": "Desert Vac",
+    "description": "A relaxing first-person digging and resource-progression game in a stylized desert.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator says an AI coding assistant helped write code and text; graphics and sounds are procedurally generated by the code.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://flokiloki44.itch.io/desert-vac",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://flokiloki44.itch.io/desert-vac",
+      "kind": "reference",
+      "note": "Clear active gameplay view, with actual terrain, crosshair, tank, level and inventory; not a title or promotional image. Creator-published static gallery frame personally reviewed in cloud. Author project reference only; source code, license, browser loading, and native downloads not independently verified. No install, runtime, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://flokiloki44.itch.io/desert-vac",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://flokiloki44.itch.io/desert-vac",
+      "note": "Creator says an AI coding assistant helped write code and text; graphics and sounds are procedurally generated by the code."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "desert-vac-flokiloki44",
+      "sourceDate": "2026-12-13",
+      "importedAt": "2027-01-01",
+      "sha256": "21c68018ef66a6123d97d41c047bbd9fd81ab6a07098f81dbeb2611a27817ea7",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://flokiloki44.itch.io/desert-vac"
+    }
+  },
+
+  {
+    "id": "the-hollowing-demo-maxteslia",
+    "title": "The Hollowing incremental DEMO",
+    "description": "A first-person voxel excavation demo with material collection, layers and incremental progression.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses an AI coding assistant during development and AI editing of capsule artwork; the selected frame is ordinary gameplay, not capsule art.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://maxteslia.itch.io/the-hollowing-demo",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://maxteslia.itch.io/the-hollowing-demo",
+      "kind": "reference",
+      "note": "An ordinary active voxel excavation scene with explicit objective and progression indicators; demo only, no full release claimed. Creator-published static gallery frame personally reviewed in cloud. Author project reference only; source code, license, browser loading, and native downloads not independently verified. No install, runtime, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://maxteslia.itch.io/the-hollowing-demo",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://maxteslia.itch.io/the-hollowing-demo",
+      "note": "Creator discloses an AI coding assistant during development and AI editing of capsule artwork; the selected frame is ordinary gameplay, not capsule art."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "the-hollowing-demo-maxteslia",
+      "sourceDate": "2026-12-08",
+      "importedAt": "2027-01-01",
+      "sha256": "ed75ed1fa0e221843439c30cdfe25cfed46196abf8fc21a99adecf6bee55e54a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://maxteslia.itch.io/the-hollowing-demo"
+    }
+  },
+
+  {
+    "id": "winion-virus-demo-dawntown",
+    "title": "Winion Virus Demo",
+    "description": "A retro desktop-themed narrative game with digital creatures, conversations and story puzzles.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude Code for development code and identifies separate AI-assisted sound effects purchased from a third-party library.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://dawntown.itch.io/winion-virus-demo",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://dawntown.itch.io/winion-virus-demo",
+      "kind": "reference",
+      "note": "Actual visual-novel dialogue frame, not a loading screen or title; the author describes mixed 2D/3D content, the verified frame is 2D and the demo is categorized conservatively. Creator-published static gallery frame personally reviewed in cloud. Author project reference only; source code, license, browser loading, and native downloads not independently verified. No install, runtime, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://dawntown.itch.io/winion-virus-demo",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://dawntown.itch.io/winion-virus-demo",
+      "note": "Creator credits Claude Code for development code and identifies separate AI-assisted sound effects purchased from a third-party library."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "winion-virus-demo-dawntown",
+      "sourceDate": "2026-12-04",
+      "importedAt": "2027-01-01",
+      "sha256": "1c976f52ecdafdabcfba131c70fe7d04e748262330a06cfc7c3d1db3c2d15fc0",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://dawntown.itch.io/winion-virus-demo"
+    }
+  },
+
+  {
+    "id": "pancake-rapids-activeplay",
+    "title": "Pancake Rapids",
+    "description": "A 90-second motion-controlled surfing game through a whimsical pancake and syrup river.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator says Claude wrote code rendering the 3D world and text, plus Google Flow Music for music. The author describes Three.js and MediaPipe inputs; no camera permission or audio accessed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://activeplay.itch.io/pancake-rapids",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://activeplay.itch.io/pancake-rapids",
+      "kind": "reference",
+      "note": "HUD-free in-game scene matching author description of this code-rendered third-person ride, without webcam footage; no independent runtime or camera granted. Creator states this version was rebuilt in 3D from earlier 2D concept. Creator-published static gallery frame personally reviewed in cloud. Author project reference only; source code, license, browser loading and downloads not verified. No installation, runtime, device permission, audio or video access. No full-play claim. Author credits Three.js, MediaPipe, Poly Haven cliff texture and MakeHuman body shape (both CC0), RoboMoCap (BitRobot Foundation and MAGICLab NUS, CC BY 4.0); separate component terms, no project license inferred."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://activeplay.itch.io/pancake-rapids",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://activeplay.itch.io/pancake-rapids",
+      "note": "Creator says Claude wrote code rendering the 3D world and text, plus Google Flow Music for music. The author describes Three.js and MediaPipe inputs; no camera permission or audio accessed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "pancake-rapids-activeplay",
+      "sourceDate": "2026-12-28",
+      "importedAt": "2027-01-01",
+      "sha256": "127b10a4a62dc7759e4568ea7f89536835370ad0be2ad91ff64c9c5d0d579839",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://activeplay.itch.io/pancake-rapids"
+    }
+  },
+
+  {
+    "id": "pixel-civilization-goober-games",
+    "title": "Pixel Civilization",
+    "description": "A pixel-art simulated civilization sandbox with settlements, trade, research and era progression.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Hark AI for code, in-code pixel art, cover, text and procedural sounds; the developer directed the game.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://loganoster.itch.io/pixel-civilization",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://loganoster.itch.io/pixel-civilization",
+      "kind": "reference",
+      "note": "Ordinary in-game simulation with time, population, map, speed controls and active event; not the cover or world-size menu. Creator-published static gallery frame personally reviewed in cloud. Author project reference only; source code, license, browser loading and downloads not verified. No installation, runtime, device permission, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://loganoster.itch.io/pixel-civilization",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://loganoster.itch.io/pixel-civilization",
+      "note": "Creator credits Hark AI for code, in-code pixel art, cover, text and procedural sounds; the developer directed the game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "pixel-civilization-goober-games",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "e958097d72bc3c74654de1f19acf25eae989d54223acad552b78b40f0d0582f9",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://loganoster.itch.io/pixel-civilization"
+    }
+  },
+
+  {
+    "id": "swarm-180-amakahizato",
+    "title": "Swarm 180",
+    "description": "A short geometric arena survival game with increasingly dense waves and upgrade progression.",
+    "engine": "HTML5 Canvas",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator says Claude Code wrote the HTML5 Canvas code, generated procedural assets and helped tune difficulty with simulated bots; creator-directed and author-playtested.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://amakahizato.itch.io/swarm-180",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://amakahizato.itch.io/swarm-180",
+      "kind": "reference",
+      "note": "Real active arena gameplay view with procedural graphics and progress indicators; author bot testing is not independent review. Creator-published static gallery frame personally reviewed in cloud. Author project reference only; source code, license, browser loading and downloads not verified. No installation, runtime, device permission, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://amakahizato.itch.io/swarm-180",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://amakahizato.itch.io/swarm-180",
+      "note": "The creator says Claude Code wrote the HTML5 Canvas code, generated procedural assets and helped tune difficulty with simulated bots; creator-directed and author-playtested."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "swarm-180-amakahizato",
+      "sourceDate": "2026-12-21",
+      "importedAt": "2027-01-01",
+      "sha256": "c82f759d7ad837b91a2ec0deb7dc6c43411c2a48687f6d2d8368a138c423c8a1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://amakahizato.itch.io/swarm-180"
+    }
+  },
+
+  {
+    "id": "truer-shape-arcade-truergames",
+    "title": "Truer Shape Arcade",
+    "description": "Four retro shape-based minigames in a first-person neon arcade hub.",
+    "engine": "Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude Code with Blender, Aseprite and Godot in the jam disclosure; page discloses AI-assisted code, art, music and sound.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://truergames.itch.io/truer-shape-arcade",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://truergames.itch.io/truer-shape-arcade",
+      "kind": "reference",
+      "note": "Actual planar minigame frame, not first-person hub entry prompt or title. Author confirms navigable first-person hub; conservative 2D track for the four minigames. Creator-published static gallery frame personally reviewed in cloud. Author project reference only; source code, license, browser loading and downloads not verified. No installation, runtime, device permission, audio or video access. No full-play claim. Creator credits Godot MIT, Pixel Operator by Jayvee Enaguas CC0, Kenney footsteps CC0; no project license inferred."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://truergames.itch.io/truer-shape-arcade",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://truergames.itch.io/truer-shape-arcade",
+      "note": "Creator credits Claude Code with Blender, Aseprite and Godot in the jam disclosure; page discloses AI-assisted code, art, music and sound."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "truer-shape-arcade-truergames",
+      "sourceDate": "2026-12-24",
+      "importedAt": "2027-01-01",
+      "sha256": "7fd3e20107eeb8ea865f7515fbbc56eb94b2d284f9a1e75242792cd27ad59000",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://truergames.itch.io/truer-shape-arcade"
+    }
+  },
+
+  {
+    "id": "you-are-the-sea-dlate",
+    "title": "You Are the Sea",
+    "description": "A 3D browser game in which players disturb a fictional ferry while a learned robot tries to balance and deliver soup; an author-described replay compares checkpoints of the policy.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for game code and text, and describes training the balance policy in MuJoCo themselves.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator technical write-up",
+      "url": "https://devpost.com/software/you-are-the-sea",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View source repository",
+      "url": "https://github.com/DLAte-1201/you-are-the-sea",
+      "kind": "source",
+      "note": "Actual ordinary author-published game frame with robot, soup bowl, objective, progress and continuous control UI. Not the three-robot comparison, opening still, results, or scripted footage. Pinned repository has MIT code and model policy declaration and actual Three.js entry and test code. Author explains older itch listing was reused; the project was built Dec 22–23. Source reviewed only; no repository checkout, weights, audio, video, runtime or play tested. No real robot or physical-world safety claim. Source code test prints endpoint-match counts without a failing assertion, so exit status does not prove replay parity. No complete deployed asset or downloaded-build claim. Author-hosted studio URL reported but not run; source only. Reused itch listing predates development."
+    },
+    "source": {
+      "label": "Author-linked source repository",
+      "url": "https://github.com/DLAte-1201/you-are-the-sea",
+      "scope": "unverified-project",
+      "note": "Public source inspected at revision aed807d6277208ee70caeaa18943561a6a446eb4; MIT code and separate component terms reviewed; complete deployed asset equivalence and runtime not verified. Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Pinned LICENSE and THIRD_PARTY.md distinguish MIT code/model/weights, MuJoCo Apache 2.0, Three.js MIT, CC0 recordings, and unavailable deployed effects. No weights or audio fetched. Source test prints endpoint mismatch count without an assertion; no parity claim."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://itch.io/jam/ai-jam-6/rate/5596174",
+      "note": "The creator credits Claude Code for game code and text, and describes training the balance policy in MuJoCo themselves."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "you-are-the-sea-dlate",
+      "sourceDate": "2026-12-22",
+      "importedAt": "2027-01-01",
+      "sha256": "b8421fe339a6f1968dc7387a70b4413b8643cf064393b0bd2a57635ce00a6793",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://dlate-1201.itch.io/you-are-the-sea"
+    }
+  },
+
+  {
+    "id": "foreign-town-before-midnight-town-scholar",
+    "title": "Foreign Town: Before Midnight",
+    "description": "A folklore point-and-click mystery and escape-room puzzle prototype set in a small town.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator page discloses AI-assisted code, graphics, sounds and text; specific model not identified.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://david-wei.itch.io/foreign-town-before-midnight",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://david-wei.itch.io/foreign-town-before-midnight",
+      "kind": "reference",
+      "note": "A circular stained-glass puzzle with illuminated colored segments and symbolic tokens, with a Back control. The creator gallery shows a puzzle interface consistent with the author-described point-and-click game; no independent interaction."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://david-wei.itch.io/foreign-town-before-midnight",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://david-wei.itch.io/foreign-town-before-midnight",
+      "note": "Creator page discloses AI-assisted code, graphics, sounds and text; specific model not identified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "foreign-town-before-midnight-town-scholar",
+      "sourceDate": "2026-12-31",
+      "importedAt": "2027-01-01",
+      "sha256": "17f8cb43fb5963636dbd86a8dd4bf46a131bcf51587d33acd29abc36a568dade",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://david-wei.itch.io/foreign-town-before-midnight"
+    }
+  },
+
+  {
+    "id": "prayers-web-edition-causal-games",
+    "title": "Prayers — Web Edition",
+    "description": "A papercraft narrative puzzle about combining elements and answering prayers across four ages, plus a creative mode.",
+    "engine": "Three.js",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits OpenAI Codex for code, writing and tests, Claude and Logos for story editing, ImageGen for portraits and UI, and Tripo Studio for miniatures; author-designed and author-playtested.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://causal-games.itch.io/prayers-web",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://causal-games.itch.io/prayers-web",
+      "kind": "reference",
+      "note": "A papercraft lighthouse bay, lit brazier, and Toby dialogue with a next button and game controls. The author describes Three.js and 3D miniatures; the demonstrated play is board and dialogue based, conservatively placed in 2D. No analytics consent, independent play or audio access."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://causal-games.itch.io/prayers-web",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://causal-games.itch.io/prayers-web",
+      "note": "Creator credits OpenAI Codex for code, writing and tests, Claude and Logos for story editing, ImageGen for portraits and UI, and Tripo Studio for miniatures; author-designed and author-playtested."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "prayers-web-edition-causal-games",
+      "sourceDate": "2026-12-28",
+      "importedAt": "2027-01-01",
+      "sha256": "a795a73f612b860921447ff9716f0cb1a8d0ebd1a693b73560f6372c58cc3f58",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://causal-games.itch.io/prayers-web"
+    }
+  },
+
+  {
+    "id": "shape-up-a-better-life-tausiftt5238",
+    "title": "Shape Up A Better Life",
+    "description": "A low-poly fitness and social simulation with timing-based gym minigames and dialogue choices.",
+    "engine": "raylib",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator says Claude assisted code, models, sounds and writing; C with raylib and models built from code in Blender.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://tausiftt5238.itch.io/shape-up-a-better-life",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://tausiftt5238.itch.io/shape-up-a-better-life",
+      "kind": "reference",
+      "note": "A low-poly gym character lifting a weight, with 11 reps, stamina level 5, a PERFECT cue and 22 in a row. The gallery shows an active workout minigame and scoring interface. The author lists an Android APK; no download, installation, or runtime verified."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://tausiftt5238.itch.io/shape-up-a-better-life",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://tausiftt5238.itch.io/shape-up-a-better-life",
+      "note": "Creator says Claude assisted code, models, sounds and writing; C with raylib and models built from code in Blender."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "shape-up-a-better-life-tausiftt5238",
+      "sourceDate": "2026-12-24",
+      "importedAt": "2027-01-01",
+      "sha256": "97ffd1a4a07c2180643e34c640c3e65b7f1c65eaefe172419d3feae5519653ee",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://tausiftt5238.itch.io/shape-up-a-better-life"
+    }
+  },
+
+  {
+    "id": "shutter-down-just-developer",
+    "title": "Shutter Down",
+    "description": "A first-person low-poly mall escape adventure about exploring corridors, finding items and solving puzzles.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude for code and scripting and lists Three.js in project tags.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://just-developer-1.itch.io/shutter-down",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://just-developer-1.itch.io/shutter-down",
+      "kind": "reference",
+      "note": "A first-person view of a neon-lit mall interior with escalators, benches, shop signs and reflective tiled flooring. Creator gallery depicts the ordinary explorable game environment described by the creator; no HUD in this view and no independent runtime validation."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://just-developer-1.itch.io/shutter-down",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://just-developer-1.itch.io/shutter-down",
+      "note": "Creator credits Claude for code and scripting and lists Three.js in project tags."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "shutter-down-just-developer",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2027-01-01",
+      "sha256": "d8782dfee2c3e1760638b63964113626fb922ab1491aee7b4e5bddb2ad32676e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://just-developer-1.itch.io/shutter-down"
+    }
+  },
+
 ]

@@ -15930,5 +15930,125 @@
       "查阅作者披露与原始游戏截图。",
       "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
     ]
+  },
+  "example:sushi-train-chef-dave-smith": {
+    "description": "传送带餐厅谜题，包含顾客订单、餐盘队列和可收集玩具。",
+    "aiUse": "作者说明 AI 编码助手协助游戏代码及 3D 美术渲染代码，具体助手未确认。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:mars-red-horizon-jusanudr": {
+    "description": "浏览器中的虚构太空项目与殖民地管理模拟，包含可行走的 3D 室内场景。",
+    "aiUse": "作者说明 Claude Code 编写 TypeScript 与 Three.js 游戏代码及多项 Blender 脚本，Meshy 协助角色资产。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:take-zero-izhard": {
+    "description": "风格化虚构第一人称合作恐怖游戏，以单色建筑空间、红色光照和资源进度为特色。",
+    "aiUse": "两人团队披露 AI 协助代码及部分游戏行为；开发日志署名 Claude Code 和 Unreal MCP 工作流。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:desert-vac-flokiloki44": {
+    "description": "风格化沙漠中的休闲第一人称挖掘与资源成长游戏。",
+    "aiUse": "作者说明 AI 编码助手协助代码与文本，图像和声音由代码程序化生成。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:the-hollowing-demo-maxteslia": {
+    "description": "第一人称体素挖掘演示，包含材料收集、地层与增量成长。",
+    "aiUse": "作者披露开发中使用 AI 编码助手，以及 AI 编辑商店封面；本次所选为真实局内画面而非封面。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:winion-virus-demo-dawntown": {
+    "description": "复古桌面主题叙事游戏，有数字生物、对话及故事谜题。",
+    "aiUse": "作者署名 Claude Code 协助开发代码，并披露独立购入第三方 AI 辅助音效。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:pancake-rapids-activeplay": {
+    "description": "90 秒体感冲浪游戏，在奇幻煎饼及糖浆河流中移动。",
+    "aiUse": "作者说明 Claude 编写 3D 世界渲染代码及文本，音乐使用 Google Flow Music；采用 Three.js 及 MediaPipe 输入，未授权摄像头或访问音频。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:pixel-civilization-goober-games": {
+    "description": "像素风文明模拟沙盒，包含聚落、贸易、研究及时代进度。",
+    "aiUse": "作者署名 Hark AI 协助代码、程序化像素美术、封面、文本及声音，开发者负责指导。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:swarm-180-amakahizato": {
+    "description": "短时几何图形竞技场生存游戏，敌群逐步密集并有升级进度。",
+    "aiUse": "作者说明 Claude Code 编写 HTML5 Canvas 代码、程序化素材，并用模拟机器人协助平衡；作者指导并自行试玩。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:truer-shape-arcade-truergames": {
+    "description": "第一人称霓虹街机大厅内的四款复古几何小游戏。",
+    "aiUse": "作者在比赛披露 Claude Code 与 Blender、Aseprite、Godot；页面说明 AI 协助代码、美术、音乐及声音。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:you-are-the-sea-dlate": {
+    "description": "3D 浏览器游戏，玩家扰动虚构渡轮，学习型机器人努力保持平衡并递送汤；作者描述的回放可比较策略检查点。",
+    "aiUse": "作者署名 Claude Code 协助游戏代码和文本，并说明自行使用 MuJoCo 训练平衡策略。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:foreign-town-before-midnight-town-scholar": {
+    "description": "小镇民俗题材的点击式悬疑与密室解谜原型。",
+    "aiUse": "作者页面披露 AI 协助代码、图像、声音及文本，未指明具体模型。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:prayers-web-edition-causal-games": {
+    "description": "纸艺风叙事解谜：组合元素、回应四个时代的祈愿，另有创意模式。",
+    "aiUse": "作者署名 OpenAI Codex 协助代码、写作、测试，Claude 和 Logos 协助剧情编辑，ImageGen 协助头像和界面，Tripo Studio 协助微缩模型；作者设计及自行试玩。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:shape-up-a-better-life-tausiftt5238": {
+    "description": "低多边形健身与社交模拟，包含节奏健身小游戏和对话选择。",
+    "aiUse": "作者说明 Claude 协助代码、模型、声音与文本；使用 C、raylib，并通过代码在 Blender 构建模型。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:shutter-down-just-developer": {
+    "description": "第一人称低多边形商场逃脱冒险，探索走廊、寻找物品及解谜。",
+    "aiUse": "作者署名 Claude 协助代码与脚本，项目标签列出 Three.js。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
   }
 }
