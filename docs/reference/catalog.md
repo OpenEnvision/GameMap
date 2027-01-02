@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1189 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1202 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1189 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 174 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 284 resources
+- [5. 3D assets & animation](#3d) — 287 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 267 resources
+- [7. Game creation & design](#production) — 277 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5714,6 +5714,9 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [3D Lab Skills](https://github.com/LumosLab-Innovation/3D-lab-skills) · 2026 | A local model-approval workflow and Three.js animation contract for coding agents. | Tools & platforms | Coding / Scenes / Testing |
 | [Kiln (uilianks)](https://github.com/uilianks/kiln) · 2026 | A code-defined low-poly and voxel asset authoring tool with a GLB-oriented workflow and agent-readable previews. | Tools & platforms | Assets / Testing |
 | [Claude Blender Dev](https://github.com/dani-aisystems/claude-blender-dev) · 2026 | A Blender authoring workspace with procedural asset specifications, visual review and headless export/reimport checks. | Tools & platforms | Assets / Testing |
+| [Blender Strata](https://github.com/naddrzz/blender-strata) · 2026 | A staged Blender scene-authoring skill pack with deterministic geometry, lighting, animation and runtime-rig auditing scripts. | Tools & platforms | Assets / Scenes / Testing |
+| [AssetForge MCP](https://github.com/ncholis/assetforge-mcp) · 2026 | A Rust CLI and stdio MCP tool for inspecting, budget-validating and simplifying GLB, glTF and OBJ assets. | Tools & platforms | Assets / Testing |
+| [Stack3D](https://github.com/MacWulf/3dmodelingstack) · 2026 | A resumable MCP-oriented local 3D asset workflow spanning geometry, texture, rigging, motion, preview and engine-import checks. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6568,6 +6571,24 @@ Tags: `Code-defined assets` · `Voxel` · `GLB` · `Low-poly`. Source reviewed: 
 Pinned acceptance report describes a lantern example and 7 author-run tests; destination engine import was not tested. The actual reimport script checks mesh count, total triangles, material names and sorted dimensions; it does not establish orientation, UV, deformation or engine parity. MIT root license, separately licensed Blender integration and output assets. No code, game engine, installation, media or model execution.
 
 Tags: `Blender` · `Asset validation` · `Round-trip import` · `Agent workflow`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/dani-aisystems/claude-blender-dev/tree/7ac1175c6ba27bfcca17140c70b94281961a6f9b) · [Pinned README.md](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/README.md) · [Pinned LICENSE](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE) · [Pinned scripts/validation/reimport_check.py](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/scripts/validation/reimport_check.py) · [Pinned docs/ACCEPTANCE_REPORT.md](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/docs/ACCEPTANCE_REPORT.md)
+
+**[Blender Strata](https://github.com/naddrzz/blender-strata)**
+
+Pinned audit code reads evaluated mesh bounds, validates the scene manifest, checks native polygon topology and samples declared contact-marker distances over a frame range; a separate rigging gate inspects deform-bone settings. These are scoped proxies, not proof of surface contact, visual quality or destination-engine behavior. The README showcase and Blender version results are author-reported. MIT root code; no installation, assets, media or execution.
+
+Tags: `Blender` · `Scene authoring` · `Asset validation` · `Animation QA`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/naddrzz/blender-strata/tree/ade43dceb75601edd9e39ea93d64b3c08eb15b7d) · [Pinned README.md](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/README.md) · [Pinned LICENSE](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/LICENSE) · [Pinned skills/strata/scripts/stage_gate_audit.py](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/skills/strata/scripts/stage_gate_audit.py)
+
+**[AssetForge MCP](https://github.com/ncholis/assetforge-mcp)**
+
+Pinned MIT package 0.1.1 and optimizer source re-inspect emitted GLB and report whether triangle target is reached. Validation fails over triangle/texture budgets, but geometry anomalies and scale often remain warnings. Optimization deliberately drops skins, animation and morph targets; aggressive simplification can lose thin geometry. Author benchmark not reproduced; not engine compatibility or artistic validation. No build, installation, media or assets acquired.
+
+Tags: `glTF` · `GLB` · `Mesh optimization` · `Asset validation` · `MCP`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ncholis/assetforge-mcp/tree/8cd38f167aadbc4343ea0b24057c7a60c4f95c73) · [Pinned README.md](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/README.md) · [Pinned LICENSE](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/LICENSE) · [Pinned Cargo.toml](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/Cargo.toml) · [Pinned src/core/optimizer.rs](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/src/core/optimizer.rs) · [Pinned src/core/validator.rs](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/src/core/validator.rs)
+
+**[Stack3D](https://github.com/MacWulf/3dmodelingstack)**
+
+Pinned MIT workflow and native-test source describe component selection, retained attempts and explicit review. The native smoke test uses procedural fixtures, roundtrip triangle checks, LODs, Blender reopen and Godot import; its scripted review scores explicitly test protocol state, not aesthetics. GPU-generation and real-reference acceptance are separate. Root code MIT; upstream models, weights, data, generated assets and integrations retain separate terms. No install, assets, model, audio/video or runtime execution.
+
+Tags: `Blender` · `Godot` · `Rigging` · `Animation` · `Asset validation` · `MCP`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/MacWulf/3dmodelingstack/tree/18bca21e0b04d94c26f1279d1c57266353f16a1d) · [Pinned README.md](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/README.md) · [Pinned LICENSE](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/LICENSE) · [Pinned docs/verification.md](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/docs/verification.md) · [Pinned docs/workflow-reference.md](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/docs/workflow-reference.md) · [Pinned tests/native/native_smoke.py](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/tests/native/native_smoke.py)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8238,6 +8259,58 @@ Tags: `Wwise 2024.1` · `Unity` · `Spatial audio` · `Reverb zones`. Source rev
 
 ## Game creation & design
 
+### MCP server
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [godot-mcp-chatgpt (AAAYNMMM)](https://github.com/AAAYNMMM/godot-mcp-chatgpt) · 2026 | A project-scoped Godot editor MCP addon with a compact public tool surface for scene edits, inspection, playtesting and diagnostics. | Tools & platforms | Coding / Scenes / Testing |
+| [UE5 MCP (cutehusky)](https://github.com/cutehusky/ue5-mcp) · 2026 | An Unreal Engine 5 editor-plugin and Python MCP integration for authoring, capability inspection and test workflows. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot Antigravity MCP (kmaksuut)](https://github.com/kmaksuut/godot-antigravity-mcp) · 2026 | A Godot editor bridge for Google Antigravity with runtime observation, project diagnostics and local development tooling. | Tools & platforms | Coding / Scenes / Testing |
+| [Unity Code MCP Server (Signal Loop)](https://github.com/Signal-Loop/UnityCodeMCPServer) · 2026 | A Unity Editor MCP tool registry and game-view test bridge for script execution, editor operations, input and observations. | Tools & platforms | Coding / Scenes / Testing |
+| [Playcaller (takashicompany)](https://github.com/takashicompany/playcaller) · 2026 | A Unity Editor MCP input-and-screenshot bridge for coordinate-based playtest actions. | Tools & platforms | Testing / Coding |
+| [Gameplay MCP (nowsprinting)](https://github.com/nowsprinting/gameplay-mcp) · 2026 | An embedded Unity player-side MCP server exposing game-defined actions, scene inspection and screenshots to agents. | Tools & platforms | Testing / Coding |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[godot-mcp-chatgpt (AAAYNMMM)](https://github.com/AAAYNMMM/godot-mcp-chatgpt)**
+
+Pinned registry exposes direct scene, script, runtime and diagnostics operations plus grouped domains. The local server binds loopback and selects a random path; a tunnel stub test checks authorization and correlation against a fixture, not a real remote connector. Author reports Windows and Godot 4.7.2 regression testing; not independently reproduced. The remote editor bridge can mutate a live project and requires workspace-controlled credentials and careful isolation. MIT root code; no connection, credential entry, installation, engine execution or runtime test performed.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Runtime observation` · `Security boundaries`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/AAAYNMMM/godot-mcp-chatgpt/tree/7b6dfcca7c7634f7392c8027100a81bba186b867) · [Pinned LICENSE](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/LICENSE) · [Pinned README.md](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/README.md) · [Pinned SECURITY.md](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/SECURITY.md) · [Pinned addons/godot_mcp_chatgpt/core/public_tool_surface.gd](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/addons/godot_mcp_chatgpt/core/public_tool_surface.gd) · [Pinned addons/godot_mcp_chatgpt/web/local_mcp_server.gd](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/addons/godot_mcp_chatgpt/web/local_mcp_server.gd) · [Pinned server/test/secureTunnelStub.test.ts](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/server/test/secureTunnelStub.test.ts)
+
+**[UE5 MCP (cutehusky)](https://github.com/cutehusky/ue5-mcp)**
+
+Pinned plugin manifest declares a beta editor integration and engine plugin dependencies; the Python bootstrap may create a virtual environment and install dependencies. The capability smoke test asserts response schemas and per-family support flags, not task success or complete feature parity. The author documents 60 untested, partial or blocked feature entries as of November 3, 2026, and reports UE 5.7.1 Windows testing. Requires an isolated editor project; MIT root code, no engine, dependency or test execution performed.
+
+Tags: `Unreal Engine` · `MCP` · `Capability matrix` · `Editor tools` · `Test boundaries`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/cutehusky/ue5-mcp/tree/ba4b380be9d6dbe95bea48d46d51e97a31f2da71) · [Pinned LICENSE](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/LICENSE) · [Pinned Python/MCP/mcp_server.py](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/Python/MCP/mcp_server.py) · [Pinned Python/MCP/tests/smoke_capabilities_live.py](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/Python/MCP/tests/smoke_capabilities_live.py) · [Pinned README.md](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/README.md) · [Pinned UE5_MCP.uplugin](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/UE5_MCP.uplugin) · [Pinned UNTESTED_FEATURES.md](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/UNTESTED_FEATURES.md)
+
+**[Godot Antigravity MCP (kmaksuut)](https://github.com/kmaksuut/godot-antigravity-mcp)**
+
+Pinned WebSocket implementation defaults to loopback but accepts a configurable bind host and optional token; it is not a security guarantee. The stdio test source creates a temporary fixture and checks tool schema, diagnostics and script outline/knowledge behavior, not end-to-end real game quality. Android deployment and editor mutation capabilities require isolated authorized environments; MIT root source, no device, credentials, installs, connections or tests performed.
+
+Tags: `Godot` · `MCP` · `Antigravity` · `Editor diagnostics` · `Runtime observation`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/kmaksuut/godot-antigravity-mcp/tree/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e) · [Pinned LICENSE](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/LICENSE) · [Pinned README.md](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/README.md) · [Pinned addons/godot_antigravity_mcp/core/ws_server.gd](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/addons/godot_antigravity_mcp/core/ws_server.gd) · [Pinned scripts/test-mcp.mjs](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/scripts/test-mcp.mjs)
+
+**[Unity Code MCP Server (Signal Loop)](https://github.com/Signal-Loop/UnityCodeMCPServer)**
+
+Pinned registry implementation discovers tool types through reflection and handles type-load failures. EditMode tests cover registration of fixture tools, prompts and resources; PlayMode test source uses Unity Input System devices and action assets. Generated C# executes with editor privileges, so use only on an isolated authorized project. Author reports specific Unity versions, no independent engine run, install or test. MIT root code.
+
+Tags: `Unity` · `MCP` · `Editor reflection` · `Input System` · `Test coverage`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/Signal-Loop/UnityCodeMCPServer/tree/6c278576c7f1f32f86902d372aa1ee4f0b45ce51) · [Pinned Assets/Plugins/UnityCodeMcpServer/Editor/Registry/McpRegistry.cs](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Plugins/UnityCodeMcpServer/Editor/Registry/McpRegistry.cs) · [Pinned Assets/Tests/EditMode/McpRegistryTests.cs](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Tests/EditMode/McpRegistryTests.cs) · [Pinned Assets/Tests/PlayMode/PlayUnityGameToolTests.cs](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Tests/PlayMode/PlayUnityGameToolTests.cs) · [Pinned LICENSE](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/LICENSE) · [Pinned README.md](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/README.md)
+
+**[Playcaller (takashicompany)](https://github.com/takashicompany/playcaller)**
+
+Pinned package 0.1.4 targets Unity 2022.3; C# input handler checks Play Mode and maps top-left screenshot coordinates to engine coordinates, then dispatches EventSystem events through raycasts. This is an in-engine simulated input path, not proof of OS-level behavior. Screenshot output may accept an absolute filename; use controlled paths and an isolated project. Root MIT; no source execution, installation or independent tests.
+
+Tags: `Unity` · `MCP` · `Input simulation` · `Game-view capture` · `Playtesting`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/takashicompany/playcaller/tree/924b6be11b0ecf5369b3930b28f93e81b240be32) · [Pinned Editor/Handlers/InputSimulationHandler.cs](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/Editor/Handlers/InputSimulationHandler.cs) · [Pinned Editor/Handlers/ScreenshotHandler.cs](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/Editor/Handlers/ScreenshotHandler.cs) · [Pinned LICENSE](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/LICENSE) · [Pinned README.md](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/README.md) · [Pinned package.json](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/package.json)
+
+**[Gameplay MCP (nowsprinting)](https://github.com/nowsprinting/gameplay-mcp)**
+
+Pinned HTTP listener server holds per-session transports and uses a configurable listening prefix; integration-test source connects a client SDK and checks tool discovery and disabled tools, with a test wildcard bind. This does not establish hardened authentication or normal gameplay coverage. Author describes IL2CPP support with reflection-preservation requirements. Keep runtime bridge isolated and disabled from public builds unless deliberately authorized. MIT root code; no live network, player, install or test run.
+
+Tags: `Unity` · `MCP` · `Runtime tooling` · `IL2CPP` · `Semantic game actions`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/nowsprinting/gameplay-mcp/tree/ba2e37767b05c4eeeee86982612f5d81810f86b2) · [Pinned LICENSE.txt](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt) · [Pinned README.md](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/README.md) · [Pinned Runtime/McpServer.cs](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/Runtime/McpServer.cs) · [Pinned Tests/Runtime/McpServerTest.cs](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/Tests/Runtime/McpServerTest.cs)
+
+</details>
+
 ### Agent
 
 | Resource | Purpose and scope | Collection | Stages |
@@ -8347,6 +8420,9 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
 | [Game Dev Skills (Thiago Lopes)](https://github.com/ThiagoFdaSLopes/game-dev-skills) · 2026 | An engine-neutral set of game-development agent instructions with project profiles and skills for planning, implementation, review, debugging, testing and optimization. | Tools & platforms | Planning / Coding / Testing |
+| [Godot Agent Kit (Kotaro Yamazaki)](https://github.com/kotaroyamazaki/godot-agent-kit) · 2026 | A compact Godot-oriented Claude Code skill pack for blind onboarding playtests, screenshot capture and script diagnostics. | Tools & platforms | Coding / Testing |
+| [GameForge (Quinten Mertesdorf)](https://github.com/qmertesdorf/GameForge) · 2026 | A manifest-driven Godot mobile-game production workflow that separates design, implementation, validation, iterative depth, assets and packaging. | Tools & platforms | Planning / Coding / Testing / Shipping |
+| [Godot Agent Skill (Fern Forest Games)](https://github.com/fernforestgames/agent-skill-godot) · 2026 | A Godot 4 development skill for documentation lookup, typed GDScript, syntax checks and GUT-oriented testing. | Tools & platforms | Coding / Testing |
 | [Level Design Book · unofficial design skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design) · 2026 | An unofficial, agent-neutral adaptation of The Level Design Book for level briefs, blockouts, encounters, wayfinding, and evidence-based playtest reviews. | Tools & platforms | Planning / Scenes / Testing / Shipping |
 | [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | A staged agent skillset for game vision, graybox, content, visuals, polish and handoff. | Tools & platforms | Planning / Coding / Assets / Testing / Shipping |
 | [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | Engine-agnostic game agent skill with pre-release play-loop and license checks. | Tools & platforms | Planning / Coding / Testing / Shipping |
@@ -8400,6 +8476,24 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 Pinned implementation and testing skills require observable acceptance criteria, isolated test seams, red/green checks and fresh-build first-use evidence. The Godot example profile marks first-use runs as absent. README reports Claude Code testing while confirmation of Codex support remains pending. MIT root license; instructions and illustrative profiles are not an independent engine evaluation. No installation, agent, game or test run.
 
 Tags: `Agent Skills` · `Game development` · `Development workflow` · `Testing`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ThiagoFdaSLopes/game-dev-skills/tree/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445) · [Pinned README.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/README.md) · [Pinned LICENSE](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/LICENSE) · [Pinned skills/game-test/SKILL.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/skills/game-test/SKILL.md) · [Pinned skills/game-implement/SKILL.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/skills/game-implement/SKILL.md) · [Pinned templates/examples/godot.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/templates/examples/godot.md)
+
+**[Godot Agent Kit (Kotaro Yamazaki)](https://github.com/kotaroyamazaki/godot-agent-kit)**
+
+Pinned skill describes neutral-copy blind onboarding trials and per-action expectations. The screenshot script requires the project Shot autoload, runs Godot with a dummy audio driver, replays cumulative input and bounds capture time; fallback check only parses scripts unless the project supplies its own checker. Still frames cannot establish motion feel, audio, determinism or full playability. MIT root code; no tests, installation or game runtime independently performed.
+
+Tags: `Godot` · `Claude Code` · `Blind playtesting` · `Screenshot capture` · `Onboarding QA`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/kotaroyamazaki/godot-agent-kit/tree/7d2c791d36b010284d7b1df64e53207175e4b85c) · [Pinned README.md](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/README.md) · [Pinned LICENSE](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/LICENSE) · [Pinned skills/playtest/SKILL.md](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/skills/playtest/SKILL.md) · [Pinned scripts/shot.sh](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/scripts/shot.sh) · [Pinned scripts/check.sh](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/scripts/check.sh)
+
+**[GameForge (Quinten Mertesdorf)](https://github.com/qmertesdorf/GameForge)**
+
+Pinned manifest implementation and tests check schema and legal forward status transitions, including failed and terminal states; these are metadata tests, not proof of playable artifacts. The playtest-audit skill specifies a deterministic competent-player loop and explicit winnability metrics, manually stepping scene logic and allowing disclosed fixture setup, rather than normal end-to-end input. Author Node suite uses mocked SDK/network; real engine, GPU, model and platform prerequisites remain separate. MIT code; no installs, media, generation or tests run.
+
+Tags: `Godot` · `Claude Code` · `Manifest workflow` · `Playability invariants` · `Game prototyping`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/qmertesdorf/GameForge/tree/4b34d6dd56a5854c6c853d55a7276ac33154bca1) · [Pinned README.md](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/README.md) · [Pinned LICENSE](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/LICENSE) · [Pinned .claude/skills/playtest-audit/SKILL.md](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/.claude/skills/playtest-audit/SKILL.md) · [Pinned tools/manifest.mjs](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/tools/manifest.mjs) · [Pinned tools/manifest.test.mjs](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/tools/manifest.test.mjs)
+
+**[Godot Agent Skill (Fern Forest Games)](https://github.com/fernforestgames/agent-skill-godot)**
+
+Pinned skill requires separate Godot documentation and editor MCP integrations and describes import, syntax validation and testing. Its shell checker invokes headless Godot check-only for non-addon scripts and detects specific error strings, but does not validate every process exit status. It is not a complete runtime test or proof of gameplay. MIT root code; dependencies, external MCP servers and engine not installed or independently tested.
+
+Tags: `Godot` · `Agent skills` · `GDScript` · `Syntax validation`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/fernforestgames/agent-skill-godot/tree/e584a973fcf0590a4cbc6697fa5daa3d11585dbe) · [Pinned LICENSE](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/LICENSE) · [Pinned SKILL.md](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/SKILL.md) · [Pinned scripts/check_syntax.sh](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/scripts/check_syntax.sh)
 
 **[Level Design Book · unofficial design skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design)**
 
@@ -9038,6 +9132,7 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Unity Biome MCP](https://github.com/german-krasnikov/unity-biome-mcp) · 2026 | A Unity 6 editor plugin, Python MCP server and CLI for scene authoring and gameplay verification, with documented test and agent workflows. | Tools & platforms | Coding / Scenes / Testing |
 | [Claireon](https://github.com/believer-oss/Claireon) · 2026 | An Unreal Editor MCP plugin with a compact discovery-and-execution interface and optional persistent proxy for editor lifecycle changes. | Tools & platforms | Coding / Scenes / Testing |
 | [Game Assets MCP (RareWorks)](https://github.com/Rare-Works/game-assets) · 2026 | An MCP asset discovery and placement workflow for visual game placeholders, source tracking and replacement with final assets. | Tools & platforms | Assets / Scenes / Testing |
+| [UEMCP (ATDev)](https://github.com/ATDev-Inc/uemcp) · 2026 | An Unreal Engine editor MCP bridge built on the engine’s existing Python remote-execution interface, with structured results and conservative failure handling. | Tools & platforms | Coding / Scenes / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9906,6 +10001,12 @@ Tags: `Unreal Engine` · `MCP` · `Editor automation` · `Development workflow`.
 Pinned Python package 0.103.0 and server source document discovery, project placement and scene integration. The actual license classifier rejects ambiguous or conflicting license text and recognizes specified attribution-only terms; this heuristic is not proof of author ownership or per-asset permission. MIT root license; every imported asset and integration requires separate rights and verification. No installation, provider queries, assets, audio, media, or game runtime accessed.
 
 Tags: `MCP` · `Asset sourcing` · `Provenance` · `Placeholder workflow`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/Rare-Works/game-assets/tree/95e644cd25d22a3aa1d060efeed2322267bb769b) · [Pinned README.md](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/README.md) · [Pinned LICENSE](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/LICENSE) · [Pinned pyproject.toml](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/pyproject.toml) · [Pinned game_assets/server.py](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/game_assets/server.py) · [Pinned game_assets/licenses.py](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/game_assets/licenses.py)
+
+**[UEMCP (ATDev)](https://github.com/ATDev-Inc/uemcp)**
+
+Pinned bridge uses fresh result markers, parses JSON payloads and distinguishes unsent errors from uncertain outcomes to avoid replaying edits. Protocol tests use a fake editor over socket pairs and stubbed reconnects, not a live Unreal session. Built-in remote execution is unauthenticated and executes Python in the editor; use only in controlled local environments by the owner, not a live/shared project or exposed network. MIT root code; no connection, execution, engine installation or runtime test was performed.
+
+Tags: `Unreal Engine` · `MCP` · `Editor bridge` · `Protocol tests` · `Result provenance`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ATDev-Inc/uemcp/tree/b6e4406f8275ace8ffde3f780742d35cd818a2a6) · [Pinned README.md](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/README.md) · [Pinned LICENSE](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/LICENSE) · [Pinned src/uemcp/bridge.py](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/src/uemcp/bridge.py) · [Pinned tests/test_bridge.py](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/tests/test_bridge.py) · [Pinned tests/test_protocol.py](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/tests/test_protocol.py)
 
 **[Tiled](https://www.mapeditor.org/)**
 

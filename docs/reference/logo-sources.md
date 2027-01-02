@@ -715,6 +715,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Blender Low Poly Modelling Skill | Ozan Zengin | creator | [Primary source](https://github.com/ozanzeng/blender-LPM-skill/blob/687d0a46f1280bc7d11dbf83539840100ec909dc/LICENSE) | No published project mark | Maintainer name only |
 | Kiln (uilianks) | uilianks; portions adapted from claude-pxl by crsolver | creator | [Primary source](https://github.com/uilianks/kiln/blob/48a65ab0b4bbfb956efb916e955be9d79c63b8a9/LICENSE) | No published project mark | Maintainer name only |
 | Claude Blender Dev | Daniel Yanchev | creator | [Primary source](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE) | No published project mark | Maintainer name only |
+| Blender Strata | Nadi | creator | [Primary source](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/LICENSE) | No published project mark | Maintainer name only |
+| AssetForge MCP | ncholis | creator | [Primary source](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/LICENSE) | No published project mark | Maintainer name only |
+| Stack3D | Gábor Paksi | creator | [Primary source](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1149,6 +1152,16 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Unity Biome MCP | German Krasnikov | creator | [Primary source](https://github.com/german-krasnikov/unity-biome-mcp/blob/7b7469b44590d15ea4e378ef35119ae797b94960/LICENSE) | No published project mark | Maintainer name only |
 | Claireon | The Claireon Contributors / The Believer Company | creator | [Primary source](https://github.com/believer-oss/Claireon/blob/89bee2f4c62d1df625cca71ae66e7c81a415a009/LICENSE) | No published project mark | Maintainer name only |
 | Game Assets MCP (RareWorks) | RareWorks | creator | [Primary source](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/LICENSE) | No published project mark | Maintainer name only |
+| Godot Agent Kit (Kotaro Yamazaki) | Kotaro Yamazaki | creator | [Primary source](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/LICENSE) | No published project mark | Maintainer name only |
+| GameForge (Quinten Mertesdorf) | Quinten Mertesdorf | creator | [Primary source](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/LICENSE) | No published project mark | Maintainer name only |
+| UEMCP (ATDev) | ATDev | creator | [Primary source](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/LICENSE) | No published project mark | Maintainer name only |
+| Godot Agent Skill (Fern Forest Games) | Fern Forest Games Ltd | creator | [Primary source](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/LICENSE) | No published project mark | Maintainer name only |
+| godot-mcp-chatgpt (AAAYNMMM) | AAAYNMMM | creator | [Primary source](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/LICENSE) | No published project mark | Maintainer name only |
+| UE5 MCP (cutehusky) | cutehusky | creator | [Primary source](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/LICENSE) | No published project mark | Maintainer name only |
+| Godot Antigravity MCP (kmaksuut) | kmaksuut | creator | [Primary source](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/LICENSE) | No published project mark | Maintainer name only |
+| Unity Code MCP Server (Signal Loop) | Tomasz Borycki | creator | [Primary source](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/LICENSE) | No published project mark | Maintainer name only |
+| Playcaller (takashicompany) | takashicompany | creator | [Primary source](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/LICENSE) | No published project mark | Maintainer name only |
+| Gameplay MCP (nowsprinting) | Koji Hasegawa | creator | [Primary source](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -4076,6 +4089,18 @@ Name-only maintainer credit; pinned MIT repository license notice. No logo, medi
 
 Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
 
+### Blender Strata
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### AssetForge MCP
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### Stack3D
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5809,6 +5834,46 @@ Name-only maintainer credit; pinned MIT repository license notice. No logo, medi
 Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
 
 ### Game Assets MCP (RareWorks)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### Godot Agent Kit (Kotaro Yamazaki)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### GameForge (Quinten Mertesdorf)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### UEMCP (ATDev)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### Godot Agent Skill (Fern Forest Games)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### godot-mcp-chatgpt (AAAYNMMM)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### UE5 MCP (cutehusky)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### Godot Antigravity MCP (kmaksuut)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### Unity Code MCP Server (Signal Loop)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### Playcaller (takashicompany)
+
+Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
+
+### Gameplay MCP (nowsprinting)
 
 Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.
 

@@ -7000,5 +7000,533 @@
     ],
     "year": 2026,
     "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-agent-kit-kotaroyamazaki",
+    "name": "Godot Agent Kit (Kotaro Yamazaki)",
+    "category": "production",
+    "type": "skill",
+    "summary": "A compact Godot-oriented Claude Code skill pack for blind onboarding playtests, screenshot capture and script diagnostics.",
+    "detail": "Pinned skill describes neutral-copy blind onboarding trials and per-action expectations. The screenshot script requires the project Shot autoload, runs Godot with a dummy audio driver, replays cumulative input and bounds capture time; fallback check only parses scripts unless the project supplies its own checker. Still frames cannot establish motion feel, audio, determinism or full playability. MIT root code; no tests, installation or game runtime independently performed.",
+    "tags": [
+      "Godot",
+      "Claude Code",
+      "Blind playtesting",
+      "Screenshot capture",
+      "Onboarding QA"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/kotaroyamazaki/godot-agent-kit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kotaroyamazaki/godot-agent-kit/tree/7d2c791d36b010284d7b1df64e53207175e4b85c"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/LICENSE"
+      },
+      {
+        "label": "Pinned skills/playtest/SKILL.md",
+        "url": "https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/skills/playtest/SKILL.md"
+      },
+      {
+        "label": "Pinned scripts/shot.sh",
+        "url": "https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/scripts/shot.sh"
+      },
+      {
+        "label": "Pinned scripts/check.sh",
+        "url": "https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/scripts/check.sh"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "gameforge-qmertesdorf",
+    "name": "GameForge (Quinten Mertesdorf)",
+    "category": "production",
+    "type": "skill",
+    "summary": "A manifest-driven Godot mobile-game production workflow that separates design, implementation, validation, iterative depth, assets and packaging.",
+    "detail": "Pinned manifest implementation and tests check schema and legal forward status transitions, including failed and terminal states; these are metadata tests, not proof of playable artifacts. The playtest-audit skill specifies a deterministic competent-player loop and explicit winnability metrics, manually stepping scene logic and allowing disclosed fixture setup, rather than normal end-to-end input. Author Node suite uses mocked SDK/network; real engine, GPU, model and platform prerequisites remain separate. MIT code; no installs, media, generation or tests run.",
+    "tags": [
+      "Godot",
+      "Claude Code",
+      "Manifest workflow",
+      "Playability invariants",
+      "Game prototyping"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/qmertesdorf/GameForge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/qmertesdorf/GameForge/tree/4b34d6dd56a5854c6c853d55a7276ac33154bca1"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/LICENSE"
+      },
+      {
+        "label": "Pinned .claude/skills/playtest-audit/SKILL.md",
+        "url": "https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/.claude/skills/playtest-audit/SKILL.md"
+      },
+      {
+        "label": "Pinned tools/manifest.mjs",
+        "url": "https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/tools/manifest.mjs"
+      },
+      {
+        "label": "Pinned tools/manifest.test.mjs",
+        "url": "https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/tools/manifest.test.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "uemcp-atdev",
+    "name": "UEMCP (ATDev)",
+    "category": "production",
+    "type": "tool",
+    "summary": "An Unreal Engine editor MCP bridge built on the engine’s existing Python remote-execution interface, with structured results and conservative failure handling.",
+    "detail": "Pinned bridge uses fresh result markers, parses JSON payloads and distinguishes unsent errors from uncertain outcomes to avoid replaying edits. Protocol tests use a fake editor over socket pairs and stubbed reconnects, not a live Unreal session. Built-in remote execution is unauthenticated and executes Python in the editor; use only in controlled local environments by the owner, not a live/shared project or exposed network. MIT root code; no connection, execution, engine installation or runtime test was performed.",
+    "tags": [
+      "Unreal Engine",
+      "MCP",
+      "Editor bridge",
+      "Protocol tests",
+      "Result provenance"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ATDev-Inc/uemcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ATDev-Inc/uemcp/tree/b6e4406f8275ace8ffde3f780742d35cd818a2a6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/LICENSE"
+      },
+      {
+        "label": "Pinned src/uemcp/bridge.py",
+        "url": "https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/src/uemcp/bridge.py"
+      },
+      {
+        "label": "Pinned tests/test_bridge.py",
+        "url": "https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/tests/test_bridge.py"
+      },
+      {
+        "label": "Pinned tests/test_protocol.py",
+        "url": "https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/tests/test_protocol.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "agent-skill-godot-fernforestgames",
+    "name": "Godot Agent Skill (Fern Forest Games)",
+    "category": "production",
+    "type": "skill",
+    "summary": "A Godot 4 development skill for documentation lookup, typed GDScript, syntax checks and GUT-oriented testing.",
+    "detail": "Pinned skill requires separate Godot documentation and editor MCP integrations and describes import, syntax validation and testing. Its shell checker invokes headless Godot check-only for non-addon scripts and detects specific error strings, but does not validate every process exit status. It is not a complete runtime test or proof of gameplay. MIT root code; dependencies, external MCP servers and engine not installed or independently tested.",
+    "tags": [
+      "Godot",
+      "Agent skills",
+      "GDScript",
+      "Syntax validation"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/fernforestgames/agent-skill-godot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/fernforestgames/agent-skill-godot/tree/e584a973fcf0590a4cbc6697fa5daa3d11585dbe"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/SKILL.md"
+      },
+      {
+        "label": "Pinned scripts/check_syntax.sh",
+        "url": "https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/scripts/check_syntax.sh"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-mcp-chatgpt-aaaynmmm",
+    "name": "godot-mcp-chatgpt (AAAYNMMM)",
+    "category": "production",
+    "type": "mcp",
+    "summary": "A project-scoped Godot editor MCP addon with a compact public tool surface for scene edits, inspection, playtesting and diagnostics.",
+    "detail": "Pinned registry exposes direct scene, script, runtime and diagnostics operations plus grouped domains. The local server binds loopback and selects a random path; a tunnel stub test checks authorization and correlation against a fixture, not a real remote connector. Author reports Windows and Godot 4.7.2 regression testing; not independently reproduced. The remote editor bridge can mutate a live project and requires workspace-controlled credentials and careful isolation. MIT root code; no connection, credential entry, installation, engine execution or runtime test performed.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Runtime observation",
+      "Security boundaries"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/AAAYNMMM/godot-mcp-chatgpt",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AAAYNMMM/godot-mcp-chatgpt/tree/7b6dfcca7c7634f7392c8027100a81bba186b867"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/README.md"
+      },
+      {
+        "label": "Pinned SECURITY.md",
+        "url": "https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/SECURITY.md"
+      },
+      {
+        "label": "Pinned addons/godot_mcp_chatgpt/core/public_tool_surface.gd",
+        "url": "https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/addons/godot_mcp_chatgpt/core/public_tool_surface.gd"
+      },
+      {
+        "label": "Pinned addons/godot_mcp_chatgpt/web/local_mcp_server.gd",
+        "url": "https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/addons/godot_mcp_chatgpt/web/local_mcp_server.gd"
+      },
+      {
+        "label": "Pinned server/test/secureTunnelStub.test.ts",
+        "url": "https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/server/test/secureTunnelStub.test.ts"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "ue5-mcp-cutehusky",
+    "name": "UE5 MCP (cutehusky)",
+    "category": "production",
+    "type": "mcp",
+    "summary": "An Unreal Engine 5 editor-plugin and Python MCP integration for authoring, capability inspection and test workflows.",
+    "detail": "Pinned plugin manifest declares a beta editor integration and engine plugin dependencies; the Python bootstrap may create a virtual environment and install dependencies. The capability smoke test asserts response schemas and per-family support flags, not task success or complete feature parity. The author documents 60 untested, partial or blocked feature entries as of November 3, 2026, and reports UE 5.7.1 Windows testing. Requires an isolated editor project; MIT root code, no engine, dependency or test execution performed.",
+    "tags": [
+      "Unreal Engine",
+      "MCP",
+      "Capability matrix",
+      "Editor tools",
+      "Test boundaries"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/cutehusky/ue5-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/cutehusky/ue5-mcp/tree/ba4b380be9d6dbe95bea48d46d51e97a31f2da71"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/LICENSE"
+      },
+      {
+        "label": "Pinned Python/MCP/mcp_server.py",
+        "url": "https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/Python/MCP/mcp_server.py"
+      },
+      {
+        "label": "Pinned Python/MCP/tests/smoke_capabilities_live.py",
+        "url": "https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/Python/MCP/tests/smoke_capabilities_live.py"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/README.md"
+      },
+      {
+        "label": "Pinned UE5_MCP.uplugin",
+        "url": "https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/UE5_MCP.uplugin"
+      },
+      {
+        "label": "Pinned UNTESTED_FEATURES.md",
+        "url": "https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/UNTESTED_FEATURES.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-antigravity-mcp-kmaksuut",
+    "name": "Godot Antigravity MCP (kmaksuut)",
+    "category": "production",
+    "type": "mcp",
+    "summary": "A Godot editor bridge for Google Antigravity with runtime observation, project diagnostics and local development tooling.",
+    "detail": "Pinned WebSocket implementation defaults to loopback but accepts a configurable bind host and optional token; it is not a security guarantee. The stdio test source creates a temporary fixture and checks tool schema, diagnostics and script outline/knowledge behavior, not end-to-end real game quality. Android deployment and editor mutation capabilities require isolated authorized environments; MIT root source, no device, credentials, installs, connections or tests performed.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Antigravity",
+      "Editor diagnostics",
+      "Runtime observation"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/kmaksuut/godot-antigravity-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kmaksuut/godot-antigravity-mcp/tree/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/README.md"
+      },
+      {
+        "label": "Pinned addons/godot_antigravity_mcp/core/ws_server.gd",
+        "url": "https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/addons/godot_antigravity_mcp/core/ws_server.gd"
+      },
+      {
+        "label": "Pinned scripts/test-mcp.mjs",
+        "url": "https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/scripts/test-mcp.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "unity-code-mcp-server-signal-loop",
+    "name": "Unity Code MCP Server (Signal Loop)",
+    "category": "production",
+    "type": "mcp",
+    "summary": "A Unity Editor MCP tool registry and game-view test bridge for script execution, editor operations, input and observations.",
+    "detail": "Pinned registry implementation discovers tool types through reflection and handles type-load failures. EditMode tests cover registration of fixture tools, prompts and resources; PlayMode test source uses Unity Input System devices and action assets. Generated C# executes with editor privileges, so use only on an isolated authorized project. Author reports specific Unity versions, no independent engine run, install or test. MIT root code.",
+    "tags": [
+      "Unity",
+      "MCP",
+      "Editor reflection",
+      "Input System",
+      "Test coverage"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Signal-Loop/UnityCodeMCPServer",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Signal-Loop/UnityCodeMCPServer/tree/6c278576c7f1f32f86902d372aa1ee4f0b45ce51"
+      },
+      {
+        "label": "Pinned Assets/Plugins/UnityCodeMcpServer/Editor/Registry/McpRegistry.cs",
+        "url": "https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Plugins/UnityCodeMcpServer/Editor/Registry/McpRegistry.cs"
+      },
+      {
+        "label": "Pinned Assets/Tests/EditMode/McpRegistryTests.cs",
+        "url": "https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Tests/EditMode/McpRegistryTests.cs"
+      },
+      {
+        "label": "Pinned Assets/Tests/PlayMode/PlayUnityGameToolTests.cs",
+        "url": "https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Tests/PlayMode/PlayUnityGameToolTests.cs"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/README.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "playcaller-takashicompany",
+    "name": "Playcaller (takashicompany)",
+    "category": "production",
+    "type": "mcp",
+    "summary": "A Unity Editor MCP input-and-screenshot bridge for coordinate-based playtest actions.",
+    "detail": "Pinned package 0.1.4 targets Unity 2022.3; C# input handler checks Play Mode and maps top-left screenshot coordinates to engine coordinates, then dispatches EventSystem events through raycasts. This is an in-engine simulated input path, not proof of OS-level behavior. Screenshot output may accept an absolute filename; use controlled paths and an isolated project. Root MIT; no source execution, installation or independent tests.",
+    "tags": [
+      "Unity",
+      "MCP",
+      "Input simulation",
+      "Game-view capture",
+      "Playtesting"
+    ],
+    "stages": [
+      "test",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/takashicompany/playcaller",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/takashicompany/playcaller/tree/924b6be11b0ecf5369b3930b28f93e81b240be32"
+      },
+      {
+        "label": "Pinned Editor/Handlers/InputSimulationHandler.cs",
+        "url": "https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/Editor/Handlers/InputSimulationHandler.cs"
+      },
+      {
+        "label": "Pinned Editor/Handlers/ScreenshotHandler.cs",
+        "url": "https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/Editor/Handlers/ScreenshotHandler.cs"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/package.json"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "gameplay-mcp-nowsprinting",
+    "name": "Gameplay MCP (nowsprinting)",
+    "category": "production",
+    "type": "mcp",
+    "summary": "An embedded Unity player-side MCP server exposing game-defined actions, scene inspection and screenshots to agents.",
+    "detail": "Pinned HTTP listener server holds per-session transports and uses a configurable listening prefix; integration-test source connects a client SDK and checks tool discovery and disabled tools, with a test wildcard bind. This does not establish hardened authentication or normal gameplay coverage. Author describes IL2CPP support with reflection-preservation requirements. Keep runtime bridge isolated and disabled from public builds unless deliberately authorized. MIT root code; no live network, player, install or test run.",
+    "tags": [
+      "Unity",
+      "MCP",
+      "Runtime tooling",
+      "IL2CPP",
+      "Semantic game actions"
+    ],
+    "stages": [
+      "test",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/nowsprinting/gameplay-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nowsprinting/gameplay-mcp/tree/ba2e37767b05c4eeeee86982612f5d81810f86b2"
+      },
+      {
+        "label": "Pinned LICENSE.txt",
+        "url": "https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/README.md"
+      },
+      {
+        "label": "Pinned Runtime/McpServer.cs",
+        "url": "https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/Runtime/McpServer.cs"
+      },
+      {
+        "label": "Pinned Tests/Runtime/McpServerTest.cs",
+        "url": "https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/Tests/Runtime/McpServerTest.cs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
   }
 ]

@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1189 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1202 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 174 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 284 项资源
+- [5. 3D 资产与动画](#3d) — 287 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 267 项资源
+- [7. 游戏生成与设计](#production) — 277 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -5714,6 +5714,9 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [3D Lab Skills](https://github.com/LumosLab-Innovation/3D-lab-skills) · 2026 | 面向编程智能体的本地模型审阅流程及 Three.js 动画契约。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Kiln (uilianks)](https://github.com/uilianks/kiln) · 2026 | 采用代码定义低多边形和体素素材的工具，面向 GLB 导出及智能体可读预览流程。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Claude Blender Dev](https://github.com/dani-aisystems/claude-blender-dev) · 2026 | 包含程序化素材规范、视觉审阅及无界面导出与重新导入核验的 Blender 制作工作区。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Blender Strata](https://github.com/naddrzz/blender-strata) · 2026 | 分阶段 Blender 场景制作技能包，包含几何、灯光、动画及运行时骨骼的确定性检查脚本。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [AssetForge MCP](https://github.com/ncholis/assetforge-mcp) · 2026 | 面向 GLB、glTF、OBJ 素材检查、预算验证和简化的 Rust CLI 及 stdio MCP 工具。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Stack3D](https://github.com/MacWulf/3dmodelingstack) · 2026 | 可续接的本地 MCP 三维素材流程，覆盖几何、纹理、绑定、动作、预览及引擎导入检查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6568,6 +6571,24 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定验收报告描述一个灯笼示例及作者运行的 7 项测试，未测试目标引擎实际导入。实际重新导入脚本检查网格数、三角面总数、材质名称及排序后的尺寸，不能证明方向、UV、形变或引擎等价。根许可 MIT，Blender 集成及输出素材权利另计。未执行代码、引擎、安装、媒体或模型。
 
 标签: `Blender` · `Asset validation` · `Round-trip import` · `Agent workflow`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/dani-aisystems/claude-blender-dev/tree/7ac1175c6ba27bfcca17140c70b94281961a6f9b) · [Pinned README.md](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/README.md) · [Pinned LICENSE](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/LICENSE) · [Pinned scripts/validation/reimport_check.py](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/scripts/validation/reimport_check.py) · [Pinned docs/ACCEPTANCE_REPORT.md](https://github.com/dani-aisystems/claude-blender-dev/blob/7ac1175c6ba27bfcca17140c70b94281961a6f9b/docs/ACCEPTANCE_REPORT.md)
+
+**[Blender Strata](https://github.com/naddrzz/blender-strata)**
+
+固定检查源码读取应用修改器后的网格边界、验证场景清单、原生多边形拓扑，以及指定帧区间中的接触标记距离；单独骨骼门槛检查变形骨设置。这些局部代理指标不能证明实际表面接触、视觉质量或目标引擎表现。README 展示及 Blender 版本结果为作者报告。根代码 MIT，未安装、执行或获取素材与媒体。
+
+标签: `Blender` · `Scene authoring` · `Asset validation` · `Animation QA`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/naddrzz/blender-strata/tree/ade43dceb75601edd9e39ea93d64b3c08eb15b7d) · [Pinned README.md](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/README.md) · [Pinned LICENSE](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/LICENSE) · [Pinned skills/strata/scripts/stage_gate_audit.py](https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/skills/strata/scripts/stage_gate_audit.py)
+
+**[AssetForge MCP](https://github.com/ncholis/assetforge-mcp)**
+
+固定 MIT 软件包 0.1.1 与优化源码重新检查输出 GLB 并报告三角面目标是否达成。验证对三角面和纹理超预算报错，但几何异常及尺度通常仅为警告。优化主动丢弃蒙皮、动画和变形目标，激进简化可能丢失细小几何。未复验作者基准，不代表引擎兼容或美术质量核验。未构建、安装或获取素材与媒体。
+
+标签: `glTF` · `GLB` · `Mesh optimization` · `Asset validation` · `MCP`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/ncholis/assetforge-mcp/tree/8cd38f167aadbc4343ea0b24057c7a60c4f95c73) · [Pinned README.md](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/README.md) · [Pinned LICENSE](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/LICENSE) · [Pinned Cargo.toml](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/Cargo.toml) · [Pinned src/core/optimizer.rs](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/src/core/optimizer.rs) · [Pinned src/core/validator.rs](https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/src/core/validator.rs)
+
+**[Stack3D](https://github.com/MacWulf/3dmodelingstack)**
+
+固定 MIT 流程文档和原生测试源码描述组件选择、保留尝试记录及明确审阅。原生冒烟测试使用程序化夹具，检查往返三角面数、LOD、Blender 重开和 Godot 导入；脚本化审阅评分明确只测试协议状态，非美术质量。GPU 生成和真实参考验收独立。根代码 MIT，上游模型、权重、数据、生成素材和集成另有条款。未安装、执行或获取模型、媒体与素材。
+
+标签: `Blender` · `Godot` · `Rigging` · `Animation` · `Asset validation` · `MCP`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/MacWulf/3dmodelingstack/tree/18bca21e0b04d94c26f1279d1c57266353f16a1d) · [Pinned README.md](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/README.md) · [Pinned LICENSE](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/LICENSE) · [Pinned docs/verification.md](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/docs/verification.md) · [Pinned docs/workflow-reference.md](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/docs/workflow-reference.md) · [Pinned tests/native/native_smoke.py](https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/tests/native/native_smoke.py)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8238,6 +8259,58 @@ FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打�
 
 ## 游戏生成与设计
 
+### MCP 服务
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [godot-mcp-chatgpt (AAAYNMMM)](https://github.com/AAAYNMMM/godot-mcp-chatgpt) · 2026 | 以项目为范围的 Godot 编辑器 MCP 插件，以紧凑工具接口支持场景编辑、检查、试玩与诊断。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [UE5 MCP (cutehusky)](https://github.com/cutehusky/ue5-mcp) · 2026 | Unreal Engine 5 编辑器插件和 Python MCP 集成，面向内容编辑、能力检查及测试流程。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot Antigravity MCP (kmaksuut)](https://github.com/kmaksuut/godot-antigravity-mcp) · 2026 | 面向 Google Antigravity 的 Godot 编辑器桥接工具，包含运行观察、项目诊断和本地开发功能。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Unity Code MCP Server (Signal Loop)](https://github.com/Signal-Loop/UnityCodeMCPServer) · 2026 | Unity 编辑器 MCP 工具注册与游戏视图测试桥接，面向脚本执行、编辑操作、输入与观察。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Playcaller (takashicompany)](https://github.com/takashicompany/playcaller) · 2026 | 面向 Unity 编辑器的 MCP 输入与截图桥接，支持坐标式游戏测试操作。 | 工具与平台 | 测试验证 / 代码开发 |
+| [Gameplay MCP (nowsprinting)](https://github.com/nowsprinting/gameplay-mcp) · 2026 | 嵌入 Unity 玩家构建的 MCP 服务，向代理暴露游戏定义的动作、场景检查与截图。 | 工具与平台 | 测试验证 / 代码开发 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[godot-mcp-chatgpt (AAAYNMMM)](https://github.com/AAAYNMMM/godot-mcp-chatgpt)**
+
+固定注册表暴露场景、脚本、运行时和诊断接口及分组操作，本地服务仅绑定回环且选择随机路径；隧道 stub 测试验证夹具授权与请求关联，并非真实远端连接器。作者报告 Windows 和 Godot 4.7.2 回归测试，未独立复现。远程编辑桥可修改活动项目，需用户控制凭据及隔离环境。根代码 MIT，未连接、录入凭据、安装或运行引擎与测试。
+
+标签: `Godot` · `MCP` · `Editor automation` · `Runtime observation` · `Security boundaries`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/AAAYNMMM/godot-mcp-chatgpt/tree/7b6dfcca7c7634f7392c8027100a81bba186b867) · [Pinned LICENSE](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/LICENSE) · [Pinned README.md](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/README.md) · [Pinned SECURITY.md](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/SECURITY.md) · [Pinned addons/godot_mcp_chatgpt/core/public_tool_surface.gd](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/addons/godot_mcp_chatgpt/core/public_tool_surface.gd) · [Pinned addons/godot_mcp_chatgpt/web/local_mcp_server.gd](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/addons/godot_mcp_chatgpt/web/local_mcp_server.gd) · [Pinned server/test/secureTunnelStub.test.ts](https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/server/test/secureTunnelStub.test.ts)
+
+**[UE5 MCP (cutehusky)](https://github.com/cutehusky/ue5-mcp)**
+
+固定插件清单标明 beta 状态和引擎插件依赖，Python 启动脚本可能创建虚拟环境并安装依赖。能力冒烟测试断言响应结构与各类别支持标记，不证明任务成功或完整功能覆盖。作者截至 2026 年 11 月 3 日明确记录 60 个未测试、部分验证或受阻的条目，报告 UE 5.7.1 Windows 测试。需隔离编辑器项目；根代码 MIT，未执行引擎、依赖安装及测试。
+
+标签: `Unreal Engine` · `MCP` · `Capability matrix` · `Editor tools` · `Test boundaries`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/cutehusky/ue5-mcp/tree/ba4b380be9d6dbe95bea48d46d51e97a31f2da71) · [Pinned LICENSE](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/LICENSE) · [Pinned Python/MCP/mcp_server.py](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/Python/MCP/mcp_server.py) · [Pinned Python/MCP/tests/smoke_capabilities_live.py](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/Python/MCP/tests/smoke_capabilities_live.py) · [Pinned README.md](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/README.md) · [Pinned UE5_MCP.uplugin](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/UE5_MCP.uplugin) · [Pinned UNTESTED_FEATURES.md](https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/UNTESTED_FEATURES.md)
+
+**[Godot Antigravity MCP (kmaksuut)](https://github.com/kmaksuut/godot-antigravity-mcp)**
+
+固定 WebSocket 实现默认绑定回环，但可配置监听主机且令牌可选，不代表安全保证。stdio 测试源创建临时夹具，检查工具、诊断、脚本大纲和知识逻辑，不是实际游戏端到端质量验证。Android 部署和编辑器修改需隔离且授权；根代码 MIT，未连接设备、输入凭据、安装或运行测试。
+
+标签: `Godot` · `MCP` · `Antigravity` · `Editor diagnostics` · `Runtime observation`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/kmaksuut/godot-antigravity-mcp/tree/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e) · [Pinned LICENSE](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/LICENSE) · [Pinned README.md](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/README.md) · [Pinned addons/godot_antigravity_mcp/core/ws_server.gd](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/addons/godot_antigravity_mcp/core/ws_server.gd) · [Pinned scripts/test-mcp.mjs](https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/scripts/test-mcp.mjs)
+
+**[Unity Code MCP Server (Signal Loop)](https://github.com/Signal-Loop/UnityCodeMCPServer)**
+
+固定注册表通过反射发现工具类型并处理类型加载失败。EditMode 测试覆盖夹具工具、提示及资源注册，PlayMode 测试源使用 Unity Input System 设备与 action assets。生成的 C# 具有编辑器权限，只宜用于授权隔离项目。作者报告特定 Unity 版本，未独立运行、安装引擎或执行测试；根代码 MIT。
+
+标签: `Unity` · `MCP` · `Editor reflection` · `Input System` · `Test coverage`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/Signal-Loop/UnityCodeMCPServer/tree/6c278576c7f1f32f86902d372aa1ee4f0b45ce51) · [Pinned Assets/Plugins/UnityCodeMcpServer/Editor/Registry/McpRegistry.cs](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Plugins/UnityCodeMcpServer/Editor/Registry/McpRegistry.cs) · [Pinned Assets/Tests/EditMode/McpRegistryTests.cs](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Tests/EditMode/McpRegistryTests.cs) · [Pinned Assets/Tests/PlayMode/PlayUnityGameToolTests.cs](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/Assets/Tests/PlayMode/PlayUnityGameToolTests.cs) · [Pinned LICENSE](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/LICENSE) · [Pinned README.md](https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/README.md)
+
+**[Playcaller (takashicompany)](https://github.com/takashicompany/playcaller)**
+
+固定包 0.1.4 目标 Unity 2022.3；C# 输入处理要求 Play Mode，将截图左上原点坐标映射到引擎坐标，通过射线检测分发 EventSystem 事件。属于引擎内模拟输入，不证明操作系统级行为。截图输出可接受绝对文件名，需受控路径及隔离项目。根代码 MIT，未执行源码、安装或独立测试。
+
+标签: `Unity` · `MCP` · `Input simulation` · `Game-view capture` · `Playtesting`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/takashicompany/playcaller/tree/924b6be11b0ecf5369b3930b28f93e81b240be32) · [Pinned Editor/Handlers/InputSimulationHandler.cs](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/Editor/Handlers/InputSimulationHandler.cs) · [Pinned Editor/Handlers/ScreenshotHandler.cs](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/Editor/Handlers/ScreenshotHandler.cs) · [Pinned LICENSE](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/LICENSE) · [Pinned README.md](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/README.md) · [Pinned package.json](https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/package.json)
+
+**[Gameplay MCP (nowsprinting)](https://github.com/nowsprinting/gameplay-mcp)**
+
+固定 HTTP 监听器服务管理会话传输，监听地址可配置；集成测试源以客户端 SDK 连接，检查工具发现和禁用状态，测试使用通配监听。不能据此证明认证安全性或正常玩法覆盖。作者描述 IL2CPP 支持及反射保留要求。运行桥需隔离，未经明确授权不应放入公开构建。根代码 MIT，未连接网络、运行玩家程序、安装或执行测试。
+
+标签: `Unity` · `MCP` · `Runtime tooling` · `IL2CPP` · `Semantic game actions`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/nowsprinting/gameplay-mcp/tree/ba2e37767b05c4eeeee86982612f5d81810f86b2) · [Pinned LICENSE.txt](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt) · [Pinned README.md](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/README.md) · [Pinned Runtime/McpServer.cs](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/Runtime/McpServer.cs) · [Pinned Tests/Runtime/McpServerTest.cs](https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/Tests/Runtime/McpServerTest.cs)
+
+</details>
+
 ### 智能体
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
@@ -8347,6 +8420,9 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [Game Dev Skills (Thiago Lopes)](https://github.com/ThiagoFdaSLopes/game-dev-skills) · 2026 | 跨引擎游戏开发智能体指令集，提供项目配置及规划、实现、审查、调试、测试和优化技能。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Godot Agent Kit (Kotaro Yamazaki)](https://github.com/kotaroyamazaki/godot-agent-kit) · 2026 | 面向 Godot 的小型 Claude Code 技能包，用于盲测新手引导、截图与脚本诊断。 | 工具与平台 | 代码开发 / 测试验证 |
+| [GameForge (Quinten Mertesdorf)](https://github.com/qmertesdorf/GameForge) · 2026 | 以清单为主线的 Godot 移动游戏制作流程，分离设计、实现、验证、玩法深化、素材及打包。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 / 发布 |
+| [Godot Agent Skill (Fern Forest Games)](https://github.com/fernforestgames/agent-skill-godot) · 2026 | 面向 Godot 4 的开发技能，涵盖文档查询、类型化 GDScript、语法检查和 GUT 测试。 | 工具与平台 | 代码开发 / 测试验证 |
 | [The Level Design Book · 社区关卡设计 Skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design) · 2026 | 基于 The Level Design Book 的非官方通用技能包，覆盖关卡简报、灰盒、遭遇、引导和基于试玩记录的评审。 | 工具与平台 | 需求规划 / 场景 / 测试验证 / 发布 |
 | [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | 覆盖游戏愿景、灰盒、内容、视觉、打磨和交付的分阶段智能体技能集。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 测试验证 / 发布 |
 | [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | 具备发布前试玩循环及许可证检查的跨引擎游戏智能体技能。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 / 发布 |
@@ -8400,6 +8476,24 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 固定实现和测试技能要求可观测验收条件、独立测试边界、红绿测试及基于新构建的首次使用证据。Godot 配置示例明确尚无首次使用测试记录；README 报告已用 Claude Code 测试，而 Codex 支持尚待确认。根许可 MIT；说明和示例配置并非独立引擎评估，未安装或运行智能体、游戏及测试。
 
 标签: `Agent Skills` · `Game development` · `Development workflow` · `Testing`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/ThiagoFdaSLopes/game-dev-skills/tree/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445) · [Pinned README.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/README.md) · [Pinned LICENSE](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/LICENSE) · [Pinned skills/game-test/SKILL.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/skills/game-test/SKILL.md) · [Pinned skills/game-implement/SKILL.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/skills/game-implement/SKILL.md) · [Pinned templates/examples/godot.md](https://github.com/ThiagoFdaSLopes/game-dev-skills/blob/0b57f930cee5fcb5fb4b3f90cf6e41b180e43445/templates/examples/godot.md)
+
+**[Godot Agent Kit (Kotaro Yamazaki)](https://github.com/kotaroyamazaki/godot-agent-kit)**
+
+固定技能文档描述中性项目副本的盲测及逐操作预期记录。截图脚本需要项目 Shot autoload，以 Dummy 音频驱动运行 Godot、重放累计输入且有时限；项目无自有检查器时仅进行脚本解析。静帧不能证明动作手感、音效、确定性或完整可玩性。根代码 MIT，未独立安装、执行或运行测试。
+
+标签: `Godot` · `Claude Code` · `Blind playtesting` · `Screenshot capture` · `Onboarding QA`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/kotaroyamazaki/godot-agent-kit/tree/7d2c791d36b010284d7b1df64e53207175e4b85c) · [Pinned README.md](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/README.md) · [Pinned LICENSE](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/LICENSE) · [Pinned skills/playtest/SKILL.md](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/skills/playtest/SKILL.md) · [Pinned scripts/shot.sh](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/scripts/shot.sh) · [Pinned scripts/check.sh](https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/scripts/check.sh)
+
+**[GameForge (Quinten Mertesdorf)](https://github.com/qmertesdorf/GameForge)**
+
+固定清单实现与测试校验 schema 和合法状态流转，包括失败与终态；元数据检查不代表真实产物可玩。玩法审计技能指定确定性玩家策略及可胜性指标，手动推进场景逻辑并允许披露过的夹具，不是普通用户输入的端到端测试。作者 Node 测试使用 SDK/网络 mock，真实引擎、GPU、模型及平台仍需额外条件。根代码 MIT，未安装、获取媒体、生成或执行测试。
+
+标签: `Godot` · `Claude Code` · `Manifest workflow` · `Playability invariants` · `Game prototyping`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/qmertesdorf/GameForge/tree/4b34d6dd56a5854c6c853d55a7276ac33154bca1) · [Pinned README.md](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/README.md) · [Pinned LICENSE](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/LICENSE) · [Pinned .claude/skills/playtest-audit/SKILL.md](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/.claude/skills/playtest-audit/SKILL.md) · [Pinned tools/manifest.mjs](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/tools/manifest.mjs) · [Pinned tools/manifest.test.mjs](https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/tools/manifest.test.mjs)
+
+**[Godot Agent Skill (Fern Forest Games)](https://github.com/fernforestgames/agent-skill-godot)**
+
+固定技能依赖单独的 Godot 文档及编辑器 MCP，描述导入、语法验证与测试。脚本检查非插件目录的 GDScript，通过 Godot headless check-only 与特定错误文本判断结果，但并不检查所有进程退出状态；不能证明运行正确或可玩。根代码 MIT，未安装或独立执行任何依赖、MCP 或引擎。
+
+标签: `Godot` · `Agent skills` · `GDScript` · `Syntax validation`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/fernforestgames/agent-skill-godot/tree/e584a973fcf0590a4cbc6697fa5daa3d11585dbe) · [Pinned LICENSE](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/LICENSE) · [Pinned SKILL.md](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/SKILL.md) · [Pinned scripts/check_syntax.sh](https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/scripts/check_syntax.sh)
 
 **[The Level Design Book · 社区关卡设计 Skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design)**
 
@@ -9038,6 +9132,7 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Unity Biome MCP](https://github.com/german-krasnikov/unity-biome-mcp) · 2026 | Unity 6 编辑器插件、Python MCP 服务及 CLI，用于场景制作与玩法验证，附测试及智能体工作流。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Claireon](https://github.com/believer-oss/Claireon) · 2026 | Unreal 编辑器 MCP 插件，具有精简工具发现和执行接口，以及处理编辑器生命周期变化的可选持久代理。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Game Assets MCP (RareWorks)](https://github.com/Rare-Works/game-assets) · 2026 | 面向游戏视觉占位素材的 MCP 搜索与放置流程，支持来源追踪和正式素材替换。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [UEMCP (ATDev)](https://github.com/ATDev-Inc/uemcp) · 2026 | 基于 Unreal 现有 Python 远程执行接口的编辑器 MCP 桥接工具，含结构化结果及谨慎的失败处理。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9906,6 +10001,12 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定 Python 软件包 0.103.0 和服务源码记录搜索、项目放置及场景集成。实际许可分类器拒绝含糊或冲突的许可文本，并识别特定仅署名条款，但该启发式不能证明作者权属或单项许可。根许可 MIT；各素材与其他集成需单独核验权利。未安装、调用服务或获取素材、音视频及游戏运行。
 
 标签: `MCP` · `Asset sourcing` · `Provenance` · `Placeholder workflow`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/Rare-Works/game-assets/tree/95e644cd25d22a3aa1d060efeed2322267bb769b) · [Pinned README.md](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/README.md) · [Pinned LICENSE](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/LICENSE) · [Pinned pyproject.toml](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/pyproject.toml) · [Pinned game_assets/server.py](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/game_assets/server.py) · [Pinned game_assets/licenses.py](https://github.com/Rare-Works/game-assets/blob/95e644cd25d22a3aa1d060efeed2322267bb769b/game_assets/licenses.py)
+
+**[UEMCP (ATDev)](https://github.com/ATDev-Inc/uemcp)**
+
+固定桥接实现每次使用新结果标记、解析 JSON，并区分尚未发送的错误与结果未知，避免重复执行编辑。协议测试使用模拟编辑器和 socket 对、模拟重连，不是实际 Unreal 会话。引擎远程执行接口无认证且可在编辑器进程执行 Python；只适合用户自行控制的本地环境，不应暴露到网络或共享项目。根代码 MIT，未连接、执行、安装引擎或运行测试。
+
+标签: `Unreal Engine` · `MCP` · `Editor bridge` · `Protocol tests` · `Result provenance`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/ATDev-Inc/uemcp/tree/b6e4406f8275ace8ffde3f780742d35cd818a2a6) · [Pinned README.md](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/README.md) · [Pinned LICENSE](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/LICENSE) · [Pinned src/uemcp/bridge.py](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/src/uemcp/bridge.py) · [Pinned tests/test_bridge.py](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/tests/test_bridge.py) · [Pinned tests/test_protocol.py](https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/tests/test_protocol.py)
 
 **[Tiled](https://www.mapeditor.org/)**
 

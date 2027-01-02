@@ -11901,5 +11901,122 @@
     "logoSourceUrl": null,
     "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
     "sha256": null
+  },
+  "blender-strata-naddrzz": {
+    "organization": "Nadi",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "assetforge-mcp-ncholis": {
+    "organization": "ncholis",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "stack3d-macwulf": {
+    "organization": "Gábor Paksi",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-agent-kit-kotaroyamazaki": {
+    "organization": "Kotaro Yamazaki",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "gameforge-qmertesdorf": {
+    "organization": "Quinten Mertesdorf",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/qmertesdorf/GameForge/blob/4b34d6dd56a5854c6c853d55a7276ac33154bca1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "uemcp-atdev": {
+    "organization": "ATDev",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ATDev-Inc/uemcp/blob/b6e4406f8275ace8ffde3f780742d35cd818a2a6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "agent-skill-godot-fernforestgames": {
+    "organization": "Fern Forest Games Ltd",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/fernforestgames/agent-skill-godot/blob/e584a973fcf0590a4cbc6697fa5daa3d11585dbe/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-mcp-chatgpt-aaaynmmm": {
+    "organization": "AAAYNMMM",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AAAYNMMM/godot-mcp-chatgpt/blob/7b6dfcca7c7634f7392c8027100a81bba186b867/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "ue5-mcp-cutehusky": {
+    "organization": "cutehusky",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/cutehusky/ue5-mcp/blob/ba4b380be9d6dbe95bea48d46d51e97a31f2da71/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "godot-antigravity-mcp-kmaksuut": {
+    "organization": "kmaksuut",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/kmaksuut/godot-antigravity-mcp/blob/e0a3c1b5abb2cf9f82f4254e9dd25a5ee494ca9e/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "unity-code-mcp-server-signal-loop": {
+    "organization": "Tomasz Borycki",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Signal-Loop/UnityCodeMCPServer/blob/6c278576c7f1f32f86902d372aa1ee4f0b45ce51/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "playcaller-takashicompany": {
+    "organization": "takashicompany",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/takashicompany/playcaller/blob/924b6be11b0ecf5369b3930b28f93e81b240be32/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
+  },
+  "gameplay-mcp-nowsprinting": {
+    "organization": "Koji Hasegawa",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/nowsprinting/gameplay-mcp/blob/ba2e37767b05c4eeeee86982612f5d81810f86b2/LICENSE.txt",
+    "logoSourceUrl": null,
+    "notes": "Name-only maintainer credit; pinned MIT repository license notice. No logo, media or third-party reuse rights.",
+    "sha256": null
   }
 }

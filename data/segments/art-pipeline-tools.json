@@ -7749,5 +7749,155 @@
     ],
     "year": 2026,
     "verified": "2027-01-02"
+  },
+  {
+    "id": "blender-strata-naddrzz",
+    "name": "Blender Strata",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A staged Blender scene-authoring skill pack with deterministic geometry, lighting, animation and runtime-rig auditing scripts.",
+    "detail": "Pinned audit code reads evaluated mesh bounds, validates the scene manifest, checks native polygon topology and samples declared contact-marker distances over a frame range; a separate rigging gate inspects deform-bone settings. These are scoped proxies, not proof of surface contact, visual quality or destination-engine behavior. The README showcase and Blender version results are author-reported. MIT root code; no installation, assets, media or execution.",
+    "tags": [
+      "Blender",
+      "Scene authoring",
+      "Asset validation",
+      "Animation QA"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/naddrzz/blender-strata",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/naddrzz/blender-strata/tree/ade43dceb75601edd9e39ea93d64b3c08eb15b7d"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/LICENSE"
+      },
+      {
+        "label": "Pinned skills/strata/scripts/stage_gate_audit.py",
+        "url": "https://github.com/naddrzz/blender-strata/blob/ade43dceb75601edd9e39ea93d64b3c08eb15b7d/skills/strata/scripts/stage_gate_audit.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "assetforge-mcp-ncholis",
+    "name": "AssetForge MCP",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A Rust CLI and stdio MCP tool for inspecting, budget-validating and simplifying GLB, glTF and OBJ assets.",
+    "detail": "Pinned MIT package 0.1.1 and optimizer source re-inspect emitted GLB and report whether triangle target is reached. Validation fails over triangle/texture budgets, but geometry anomalies and scale often remain warnings. Optimization deliberately drops skins, animation and morph targets; aggressive simplification can lose thin geometry. Author benchmark not reproduced; not engine compatibility or artistic validation. No build, installation, media or assets acquired.",
+    "tags": [
+      "glTF",
+      "GLB",
+      "Mesh optimization",
+      "Asset validation",
+      "MCP"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ncholis/assetforge-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ncholis/assetforge-mcp/tree/8cd38f167aadbc4343ea0b24057c7a60c4f95c73"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/LICENSE"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/Cargo.toml"
+      },
+      {
+        "label": "Pinned src/core/optimizer.rs",
+        "url": "https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/src/core/optimizer.rs"
+      },
+      {
+        "label": "Pinned src/core/validator.rs",
+        "url": "https://github.com/ncholis/assetforge-mcp/blob/8cd38f167aadbc4343ea0b24057c7a60c4f95c73/src/core/validator.rs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "stack3d-macwulf",
+    "name": "Stack3D",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A resumable MCP-oriented local 3D asset workflow spanning geometry, texture, rigging, motion, preview and engine-import checks.",
+    "detail": "Pinned MIT workflow and native-test source describe component selection, retained attempts and explicit review. The native smoke test uses procedural fixtures, roundtrip triangle checks, LODs, Blender reopen and Godot import; its scripted review scores explicitly test protocol state, not aesthetics. GPU-generation and real-reference acceptance are separate. Root code MIT; upstream models, weights, data, generated assets and integrations retain separate terms. No install, assets, model, audio/video or runtime execution.",
+    "tags": [
+      "Blender",
+      "Godot",
+      "Rigging",
+      "Animation",
+      "Asset validation",
+      "MCP"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/MacWulf/3dmodelingstack",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/MacWulf/3dmodelingstack/tree/18bca21e0b04d94c26f1279d1c57266353f16a1d"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/LICENSE"
+      },
+      {
+        "label": "Pinned docs/verification.md",
+        "url": "https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/docs/verification.md"
+      },
+      {
+        "label": "Pinned docs/workflow-reference.md",
+        "url": "https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/docs/workflow-reference.md"
+      },
+      {
+        "label": "Pinned tests/native/native_smoke.py",
+        "url": "https://github.com/MacWulf/3dmodelingstack/blob/18bca21e0b04d94c26f1279d1c57266353f16a1d/tests/native/native_smoke.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
   }
 ]
