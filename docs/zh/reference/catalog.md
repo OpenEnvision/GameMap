@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1171 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1175 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 174 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 279 项资源
+- [5. 3D 资产与动画](#3d) — 280 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 254 项资源
+- [7. 游戏生成与设计](#production) — 257 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -5818,6 +5818,7 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Kimodo MCP & Motion Studio](https://github.com/jon-jc/kimodo-mcp) · 2026 | 独立本地动画工作台，将 Kimodo 和 FreeMoCap 流程连接 MCP 客户端及编辑器交接。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Mojulo](https://github.com/zombico/mojulo) · 2026 | 可通过 MCP 使用的本地配方式 3D 资产和世界制作系统，提供引擎导出路径。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [ToonLab](https://github.com/call-me-sensei-app/toonlab) · 2026 | 面向 Three.js 的动漫风渲染与内容集成工具库，包含可复用材质、环境及风格预设。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
+| [Human Lab](https://github.com/ndr3svt/humanLab) · 2026 | 基于浏览器的参数化游戏角色原型，提供紧凑 JSON 配方、动作、体型和服装控制。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | 按版本提供文生模型能力，分别控制几何和纹理随机种子。 | 工具与平台 | 美术资产 |
 | [Adobe Mixamo](https://www.mixamo.com/) | 为人形角色自动绑定骨骼，并将动作库中的动画适配到模型，接入游戏资产制作流程。 | 工具与平台 | 美术资产 |
 | [Blockbench](https://blockbench.net/) | 用桌面或网页编辑器制作低多边形 3D 道具和角色，绘制贴图并添加动画。 | 工具与平台 | 美术资产 |
@@ -7680,6 +7681,12 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 
 标签: `Three.js` · `Toon shading` · `WebGPU` · `Materials` · `Style presets`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/call-me-sensei-app/toonlab/tree/0a62e2e7a5c15669b902fb00731a84d7ac617afb) · [Pinned project documentation](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) · [Pinned repository license](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/LICENSE) · [Pinned implementation](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/NPM-LIBRARY.md)
 
+**[Human Lab](https://github.com/ndr3svt/humanLab)**
+
+固定 Apache-2.0 根代码许可及 README 描述 Claude Opus 5.6 辅助开发的 Three.js 静态角色系统，包含 MHR 身体、动作及服装控制。配方需配合代码和数据使用，不保留拖动姿势、位置、当前动作或相机。README 列出 Meta MHR、CMU 动作（不得转售）、MediaPipe、BodyParts3D 图片及 Three.js 的各自条款，根许可不覆盖其他许可。未获取模型、动作、图片、相机、安装包或运行；性能及兼容性为作者主张。
+
+标签: `Three.js` · `Character creation` · `Character animation` · `Parametric avatars` · `Motion capture`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/ndr3svt/humanLab/tree/8da39571b844560aeea13fbef2a3b02ab4881acd) · [Pinned project documentation](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md) · [Pinned repository license](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/LICENSE) · [Pinned security policy](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/SECURITY.md)
+
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 
 H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹理种子及 PBR 控制。保存 model_version 与任务 ID，使用提交请求的 API Key 查询，并及时下载成功输出：文件 URL 默认五分钟过期。复杂输入可能导致低多边形生成失败；跨版本复现、输出权利、取消端点和重试费用仍需确认。
@@ -8984,6 +8991,9 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Codex Game Studios](https://github.com/WebWork-rrs/Codex-Game-Studios) · 2026 | Claude Code Game Studios 的独立 Codex 改编，提供面向 Godot、Unity 和 Unreal 项目的角色、流程技能及兼容工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Three.js Editor MCP](https://github.com/creativedswork/threejs-editor-mcp) · 2026 | 面向 Three.js 的版本感知本地 MCP 编辑应用，关联源码、场景检查、参数与运行预览。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Open Game Studio](https://github.com/GrinZero/open-game-studio) · 2026 | 面向 Codex 的本地游戏制作工作台，用于组织参考资料、资产版本、画布及可追溯导出。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
+| [Godot MCP (zeegzoog)](https://github.com/zeegzoog/godot-mcp) · 2026 | 基于 Rust 的本地 Godot MCP 桥接器，提供实时编辑器检查、场景编辑、项目操作及运行中游戏的反馈。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot MCP Bridge (AkiraZ1)](https://github.com/AkiraZ1/godot-mcp) · 2026 | 本地 Godot 4 编辑器 MCP 桥接器，结合实时场景、节点及脚本编辑与命令行项目检查。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot AI MCP (Event Horizon Studio)](https://github.com/event-horizon-studio/godot-ai-mcp) · 2026 | Godot 编辑器端 MCP 桥接器，提供场景、资源、输入、反射及视口检查流程。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9780,6 +9790,24 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定 Alpha README 区分已有工作流与尚未完成的内建服务、自动扫描和引擎验证 worker。根许可证明确工作台为 MIT，Monster 模块及生成技能为 AGPL-3.0-only，上游权利另行适用。并非整个仓库均为 MIT，亦非已认证端到端制作系统。未安装、登录或生成资产。
 
 标签: `Codex` · `Asset provenance` · `Production workflow` · `Versioning`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/GrinZero/open-game-studio/tree/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3) · [Pinned project documentation](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md) · [Pinned repository license](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/LICENSE) · [Pinned implementation](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/packages/monster/LICENSING.md)
+
+**[Godot MCP (zeegzoog)](https://github.com/zeegzoog/godot-mcp)**
+
+固定 MIT README 与安全文档描述仅本机通信、令牌认证、项目路径限制和可撤销的节点编辑；这些是作者记录的控制措施，非独立安全审计。编辑器脚本与项目构建可能执行项目代码；未安装、运行编辑器、游戏或网络服务。
+
+标签: `Godot` · `MCP` · `Editor automation` · `Game development`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/zeegzoog/godot-mcp/tree/59676d069e0fda268f122b87aba42907283520eb) · [Pinned project documentation](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/README.md) · [Pinned repository license](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/LICENSE) · [Pinned additional source](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/docs/security.md)
+
+**[Godot MCP Bridge (AkiraZ1)](https://github.com/AkiraZ1/godot-mcp)**
+
+固定 MIT 包清单标明 godot-mcp-bridge 1.1.1。README 说明本机 TCP 连接、编辑改动不进入撤销历史、缺少 LSP 诊断及无头截图局限。启动检查不等同完整静态分析；未安装、执行项目或独立安全及运行验证。
+
+标签: `Godot` · `MCP` · `Editor automation` · `Game development`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/AkiraZ1/godot-mcp/tree/e7d18035899363941ec744da3c8db10e65f4c231) · [Pinned project documentation](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/README.md) · [Pinned repository license](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/LICENSE) · [Pinned additional source](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/server/package.json)
+
+**[Godot AI MCP (Event Horizon Studio)](https://github.com/event-horizon-studio/godot-ai-mcp)**
+
+固定 MIT NPM 清单标明版本 1.1.0 及 Node 18+；README 描述编辑器上下文中的直接代码执行，以及节点编辑撤销重做支持。任意编辑器代码具有本地进程权限，仅宜在可信隔离项目评估；未安装或独立验证运行、安全、撤销或游戏表现。
+
+标签: `Godot` · `MCP` · `Editor automation` · `Game development`. 资料审阅日期: 2027-01-02. 延伸阅读: [Pinned original source](https://github.com/event-horizon-studio/godot-ai-mcp/tree/d4775f5a596605f75cf7d6c283e9184ac2d55c89) · [Pinned project documentation](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md) · [Pinned repository license](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/LICENSE) · [Pinned additional source](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/mcp-server/package.json)
 
 **[Tiled](https://www.mapeditor.org/)**
 

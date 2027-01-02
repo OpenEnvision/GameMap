@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1171 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1175 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1171 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 174 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 279 resources
+- [5. 3D assets & animation](#3d) — 280 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 254 resources
+- [7. Game creation & design](#production) — 257 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5818,6 +5818,7 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Kimodo MCP & Motion Studio](https://github.com/jon-jc/kimodo-mcp) · 2026 | An independent local animation workbench that connects Kimodo and FreeMoCap workflows to MCP clients and editor handoffs. | Tools & platforms | Assets / Scenes / Testing |
 | [Mojulo](https://github.com/zombico/mojulo) · 2026 | A local recipe-driven 3D asset and world authoring system with MCP access and engine export paths. | Tools & platforms | Assets / Scenes / Coding |
 | [ToonLab](https://github.com/call-me-sensei-app/toonlab) · 2026 | A Three.js anime-style rendering and content-integration toolkit with reusable material, environment and style presets. | Tools & platforms | Assets / Scenes / Coding |
+| [Human Lab](https://github.com/ndr3svt/humanLab) · 2026 | A browser-based parametric game-character prototype with compact JSON recipes, controllable actions, body shapes and clothing. | Tools & platforms | Assets / Scenes / Coding |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | Versioned text-to-model generation with separate geometry and texture seeds. | Tools & platforms | Assets |
 | [Adobe Mixamo](https://www.mixamo.com/) | Automatically rigs humanoid characters and transfers motion-library animations to models for game asset workflows. | Tools & platforms | Assets |
 | [Blockbench](https://blockbench.net/) | Model, texture and animate low-poly 3D props and characters in a desktop or browser editor. | Tools & platforms | Assets |
@@ -7680,6 +7681,12 @@ Pinned MIT npm guide for version 0.5.1 describes WebGPU-first rendering with Web
 
 Tags: `Three.js` · `Toon shading` · `WebGPU` · `Materials` · `Style presets`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/call-me-sensei-app/toonlab/tree/0a62e2e7a5c15669b902fb00731a84d7ac617afb) · [Pinned project documentation](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) · [Pinned repository license](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/LICENSE) · [Pinned implementation](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/NPM-LIBRARY.md)
 
+**[Human Lab](https://github.com/ndr3svt/humanLab)**
+
+Pinned Apache-2.0 root code and README describe a Three.js static character system created with Claude Opus 5.6, with MHR body, motion and wardrobe controls. The recipe requires the code and data and does not store dragged poses, position, current action or camera. The README lists separate terms for Meta MHR, CMU motion (no resale), MediaPipe, BodyParts3D images and Three.js; root license does not override those terms. No models, motion, images, camera, package or runtime accessed; performance and compatibility are author claims.
+
+Tags: `Three.js` · `Character creation` · `Character animation` · `Parametric avatars` · `Motion capture`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/ndr3svt/humanLab/tree/8da39571b844560aeea13fbef2a3b02ab4881acd) · [Pinned project documentation](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md) · [Pinned repository license](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/LICENSE) · [Pinned security policy](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/SECURITY.md)
+
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 
 H3 text-to-model requests (v3.1-20260211 and v3.0-20250812) expose separate geometry and texture seeds plus PBR controls. Persist model_version and task ID, query with the submitting API key, and download successful output files promptly: their URLs expire after five minutes by default. Low-poly generation can fail on complex inputs. Cross-version reproducibility, output rights, cancellation endpoints and retry charges remain unverified.
@@ -8984,6 +8991,9 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Codex Game Studios](https://github.com/WebWork-rrs/Codex-Game-Studios) · 2026 | An independent Codex adaptation of Claude Code Game Studios, with generated project roles, workflow skills and compatibility tooling for Godot, Unity and Unreal projects. | Tools & platforms | Coding / Scenes / Testing |
 | [Three.js Editor MCP](https://github.com/creativedswork/threejs-editor-mcp) · 2026 | A revision-aware local Three.js editing MCP App connecting source, scene inspection, parameters and runtime previews. | Tools & platforms | Coding / Scenes / Testing |
 | [Open Game Studio](https://github.com/GrinZero/open-game-studio) · 2026 | A local game production workbench for Codex organizing references, asset versions, canvases and traceable exports. | Tools & platforms | Planning / Assets / Testing |
+| [Godot MCP (zeegzoog)](https://github.com/zeegzoog/godot-mcp) · 2026 | A Rust-based local MCP bridge for live Godot editor inspection, scene edits, project operations and running-game feedback. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot MCP Bridge (AkiraZ1)](https://github.com/AkiraZ1/godot-mcp) · 2026 | A local Godot 4 editor MCP bridge combining live scene, node and script editing with command-line project checks. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot AI MCP (Event Horizon Studio)](https://github.com/event-horizon-studio/godot-ai-mcp) · 2026 | An editor-side Godot MCP bridge exposing scene, resource, input, reflection and viewport inspection workflows. | Tools & platforms | Coding / Scenes / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9780,6 +9790,24 @@ Tags: `Three.js` · `MCP` · `Editor` · `Runtime inspection`. Source reviewed: 
 Pinned alpha README identifies workflow coverage and unfinished built-in services, automatic scanning and independent engine validation workers. Root license explicitly scopes MIT to the workbench while Monster module and generated skill are AGPL-3.0-only, with separate upstream rights. Not an entirely MIT repository or a certified end-to-end production system. No installation, account or asset generation.
 
 Tags: `Codex` · `Asset provenance` · `Production workflow` · `Versioning`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/GrinZero/open-game-studio/tree/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3) · [Pinned project documentation](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md) · [Pinned repository license](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/LICENSE) · [Pinned implementation](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/packages/monster/LICENSING.md)
+
+**[Godot MCP (zeegzoog)](https://github.com/zeegzoog/godot-mcp)**
+
+Pinned MIT README and security documentation describe a loopback-only token-authenticated bridge, project path checks and undoable editor node edits. These are author-documented controls, not an independent security audit; editor scripts and project builds can execute project code. No install, editor, game, or network runtime tested.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Game development`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/zeegzoog/godot-mcp/tree/59676d069e0fda268f122b87aba42907283520eb) · [Pinned project documentation](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/README.md) · [Pinned repository license](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/LICENSE) · [Pinned additional source](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/docs/security.md)
+
+**[Godot MCP Bridge (AkiraZ1)](https://github.com/AkiraZ1/godot-mcp)**
+
+Pinned MIT package manifest identifies godot-mcp-bridge 1.1.1. README documents a local TCP bridge, editor actions that do not enter the undo history, missing LSP-backed diagnostics, and headless screenshot limitations. Boot checking is not full static analysis. No install, project execution or independent security/runtime assessment.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Game development`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/AkiraZ1/godot-mcp/tree/e7d18035899363941ec744da3c8db10e65f4c231) · [Pinned project documentation](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/README.md) · [Pinned repository license](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/LICENSE) · [Pinned additional source](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/server/package.json)
+
+**[Godot AI MCP (Event Horizon Studio)](https://github.com/event-horizon-studio/godot-ai-mcp)**
+
+Pinned MIT NPM manifest identifies version 1.1.0 and Node 18+; README describes direct editor code execution and undo/redo support for node editing. Arbitrary editor-context code has local process permissions; only review in trusted isolated projects. No install or runtime, security, undo, or game validation.
+
+Tags: `Godot` · `MCP` · `Editor automation` · `Game development`. Source reviewed: 2027-01-02. Further reading: [Pinned original source](https://github.com/event-horizon-studio/godot-ai-mcp/tree/d4775f5a596605f75cf7d6c283e9184ac2d55c89) · [Pinned project documentation](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md) · [Pinned repository license](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/LICENSE) · [Pinned additional source](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/mcp-server/package.json)
 
 **[Tiled](https://www.mapeditor.org/)**
 

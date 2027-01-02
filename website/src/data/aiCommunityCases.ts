@@ -80631,4 +80631,740 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "save-the-sandcastle-pinch-games",
+    "title": "Save the Sandcastle",
+    "description": "A 3D coastal terrain and water puzzle: sculpt beaches, construct sand barriers and channels, test how tides reach the castle, and pursue timed campaign goals or relax in sandbox beaches.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports using Claude and ChatGPT to create the game, assets and code. The specific model versions, coding products, source, engine and individual asset permissions are not independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5511850/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5511850/",
+      "kind": "reference",
+      "note": "Official gallery #3 depicts a timed gameplay state at 3:28, the sea at the castle base, and a gold countdown of four seconds, with sculpted terrain and incoming water. The companion gallery #2 independently depicts another timed challenge. No independent simulation or runtime verification. Official Steam release November 22, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5511850/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Pinch Games; publisher is Pinch Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5511850/",
+      "note": "The developer reports using Claude and ChatGPT to create the game, assets and code. The specific model versions, coding products, source, engine and individual asset permissions are not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "save-the-sandcastle-pinch-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "c778c45aafe5a653477a1fe6cb835f845904dad5c437b976e0e43a0b1e61152d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5511850/"
+    }
+  },
+
+  {
+    "id": "chess-kingdom-pinch-games",
+    "title": "Chess Kingdom",
+    "description": "A chess game with computer opponents, asynchronous and real-time multiplayer, study tools, lessons, and configurable board presentation.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports Claude Code was used to create the game code and assets. Engine, source, specific asset permissions, opponent rating calibration and multiplayer availability were not independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4482480/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4482480/",
+      "kind": "reference",
+      "note": "Official gallery #0 depicts an active 2D chess game state with turn and move history plus undo and new-game controls. Gallery #1 is a promotional side-by-side comparison and excluded. The underlying scene geometry and opponent strength are unverified; classified by the observed 2D board and mechanics. Official Steam release May 1, 2026. Current store disclosure reviewed January 2, 2027; desktop reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4482480/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Pinch Games; publisher is Pinch Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4482480/",
+      "note": "The developer reports Claude Code was used to create the game code and assets. Engine, source, specific asset permissions, opponent rating calibration and multiplayer availability were not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "chess-kingdom-pinch-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "be205ad36f5e4c61cae4d015c118bb9c22f8fd7f1130a770577bdf722569daa7",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4482480/"
+    }
+  },
+
+  {
+    "id": "winion-virus-dawntown-studio",
+    "title": "Winion Virus",
+    "description": "A pixel-art horror point-and-click narrative game set in a simulated computer desktop, where players investigate errors and interact with characters and embedded puzzles.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The current developer disclosure reports Claude Code assistance with programming and some AI-generated sound effects; it states other art, music and dialogue were made without AI. The disclosure does not establish when each tool was used relative to the original release, and no audio, code, assets or runtime were independently reviewed.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/3334660/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/3334660/",
+      "kind": "reference",
+      "note": "Official gallery #0 shows an in-game visual novel dialogue state with character windows and visible auto-skip and previous-conversation controls. The primary game is classified as 2D even though the store also describes 3D minigames. No independent puzzle or narrative completion claim. Official Steam release December 26, 2024; current AI disclosure reviewed January 2, 2027, not evidence that Claude Code was used before first release. Desktop reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/3334660/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Dawntown Studio; publisher is Dawntown Studio. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/3334660/",
+      "note": "The current developer disclosure reports Claude Code assistance with programming and some AI-generated sound effects; it states other art, music and dialogue were made without AI. The disclosure does not establish when each tool was used relative to the original release, and no audio, code, assets or runtime were independently reviewed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "winion-virus-dawntown-studio",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "ba0d3d07f97952af086d2975e7d961af321b2aa7c793983ee5e1a7c71d158862",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/3334660/"
+    }
+  },
+
+  {
+    "id": "charons-corner-studio-aspen",
+    "title": "Charon's Corner",
+    "description": "A stylized narrative 3D bowling-platformer where a rolling skull steers, jumps and drifts through eight memory-themed lanes, with checkpoint timers, rankings and character dialogue.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The student-run Studio Aspen reports AI assistance for code review and specific C# scripts, and states no AI was used for art, audio or creative work. Specific assistant, engine, source and asset permissions are not independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5405790/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5405790/",
+      "kind": "reference",
+      "note": "Official gallery #0 shows a visible third-person rolling avatar, 3D lane geometry, checkpoint effects and running timer. Gallery #1 depicts a dialogue segment; #0 better represents the core movement mechanic. No independent run or timing verification. Official Steam page shows December 19, 2026 release and a finished free student project. Desktop reference only; no installation or independent execution. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5405790/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Studio Aspen; publisher is Studio Aspen. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5405790/",
+      "note": "The student-run Studio Aspen reports AI assistance for code review and specific C# scripts, and states no AI was used for art, audio or creative work. Specific assistant, engine, source and asset permissions are not independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "charons-corner-studio-aspen",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "b6112704e09c41efa6f7c97c01279375ce6a6e569679f88aeae3ee2e9bdb0ed5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5405790/"
+    }
+  },
+
+  {
+    "id": "fire-field-robe-of-fire",
+    "title": "Fire Field",
+    "description": "An isometric dungeon action RPG with procedurally rebuilt levels, loot combinations, use-based mastery and an ally system. The author describes a custom engine and map editor.",
+    "engine": "Custom engine (author disclosure)",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports that Claude Code produced the code, including the custom engine and map editor, and AI assisted much of the content, translations, voice and checks. The developer states AI output was reviewed and edited and there is no runtime generative AI. No source, exact asset rights, or claimed line count independently verified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4527100/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4527100/",
+      "kind": "reference",
+      "note": "Official gallery #0 shows active character state, health and resource values, skills and changing mastery messages. Classified conservatively as 2D/2.5D isometric because actual real-time 3D geometry is not established by the custom WebGL renderer. Gallery #1 depicts another combat state; #0 better shows characters. No independent run. Official Steam Early Access release May 8, 2026. Current creator disclosure reviewed January 2, 2027. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4527100/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Robe of Fire; publisher is Robe of Fire. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4527100/",
+      "note": "The developer reports that Claude Code produced the code, including the custom engine and map editor, and AI assisted much of the content, translations, voice and checks. The developer states AI output was reviewed and edited and there is no runtime generative AI. No source, exact asset rights, or claimed line count independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "fire-field-robe-of-fire",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "9d1b2e5326cccfae5aec50886b6cf1785384c23d29c4b84f0b898a771cb6f361",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4527100/"
+    }
+  },
+
+  {
+    "id": "ai-startup-simulator-small-hours",
+    "title": "AI Startup Simulator",
+    "description": "A first-person 3D management simulation of an AI hardware business, with customer tasks, shop stocking, simulated model training, server assembly, staff and data-center expansion.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses generative AI assistance for selected pre-generated visuals and minigame audio, and Claude assistance with translation; those assets were reviewed and integrated by the team. The developer states no live generative AI is used. This is an AI-assisted asset/localization case, not evidence of AI-written game code or of actual model training. Source, engine and individual rights are not independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5178270/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5178270/",
+      "kind": "reference",
+      "note": "Official gallery #1 depicts an operating 3D retail simulation, with customers, products, monetary balance, day/time and minimap. Gallery #0 shows stocking interaction. Screenshot establishes game presentation, not independent economic simulation or multiplayer correctness. Official Steam release December 4, 2026. Desktop project reference only, no install/payment or independent execution. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5178270/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Small Hours; publisher is Small Hours. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5178270/",
+      "note": "The developer discloses generative AI assistance for selected pre-generated visuals and minigame audio, and Claude assistance with translation; those assets were reviewed and integrated by the team. The developer states no live generative AI is used. This is an AI-assisted asset/localization case, not evidence of AI-written game code or of actual model training. Source, engine and individual rights are not independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "ai-startup-simulator-small-hours",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "95fdf3ae7d52834d843852486c00b74da7bde995f3328c0efa04892eccfec9fd",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5178270/"
+    }
+  },
+
+  {
+    "id": "2d-hates-3d-hanzly-studio",
+    "title": "2D Hates 3D",
+    "description": "A minimalist incremental arena game with timed waves, squad growth, collected scrap and a branching skill tree. The author describes over 200 upgrades.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports AI-assisted concept drafts, UI drafts and storefront artwork, a mixture of generated, handmade and licensed-pack game assets, and some code written with an AI coding assistant and reviewed by the developer. Specific tools, source and individual asset rights are not independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5393140/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5393140/",
+      "kind": "reference",
+      "note": "Official gallery #0 shows a timed active encounter, with geometric entities, timer, level and HUD. The presentation is classified conservatively as 2D despite the title and mixed dimensional theme. No independent run. Official Steam release November 27, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5393140/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Hanzly Studio; publisher is Hanzly Studio. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5393140/",
+      "note": "The developer reports AI-assisted concept drafts, UI drafts and storefront artwork, a mixture of generated, handmade and licensed-pack game assets, and some code written with an AI coding assistant and reviewed by the developer. Specific tools, source and individual asset rights are not independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "2d-hates-3d-hanzly-studio",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "3aae3dbdc0bfdaa015016dc10b673226d69937b897cd72af627c25fce7bc80ab",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5393140/"
+    }
+  },
+
+  {
+    "id": "bulwark-hold-the-heart-revexa-games",
+    "title": "BULWARK: Hold the Heart",
+    "description": "A 3D science-fiction real-time strategy and wave-defense game with base development, resource management, unit selection, campaign and endless modes. The author describes 25 campaign levels and multiplayer races.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports Claude-assisted code, AI-assisted pictures and 3D models using Krea 2, TRELLIS 2 and Pixal3D, with manual selection, cleanup, rigging and assembly, as well as AI-assisted audio production. Source, individual asset rights and gameplay claims are not independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5469980/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5469980/",
+      "kind": "reference",
+      "note": "Official gallery #0 depicts an active 3D strategy encounter: wave 9 of 11, unit selection, resource indicators and minimap are visible. No independent game run or validation of campaign and multiplayer claims. Official Steam release November 9, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5469980/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Revexa Games; publisher is Revexa Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5469980/",
+      "note": "The developer reports Claude-assisted code, AI-assisted pictures and 3D models using Krea 2, TRELLIS 2 and Pixal3D, with manual selection, cleanup, rigging and assembly, as well as AI-assisted audio production. Source, individual asset rights and gameplay claims are not independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "bulwark-hold-the-heart-revexa-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "31ba19bc268f8d7c8aadfb2776a1274cb7397e0f2459d204059173f02cf8577d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5469980/"
+    }
+  },
+
+  {
+    "id": "memory-access-violation-de-la-guardia-games",
+    "title": "Memory Access Violation",
+    "description": "A first-person surreal 3D puzzle platformer based on luminous geometry, prism puzzles, disappearing platforms and vehicle segments. The author describes 37 memory-themed levels.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The solo developer reports AI coding assistance for much of the code, level-building tools, puzzle layouts, enemy behavior and vehicle handling; author-directed playtesting and automated puzzle-solution checks are reported. The visuals are code-built geometry and shaders, not image-generated game art. Specific tools, source and individual asset rights are not independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5347360/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5347360/",
+      "kind": "reference",
+      "note": "Official gallery #0 shows a traversable first-person platform sequence with an in-world movement prompt and light geometry. Gallery #1 shows a vehicle in a luminous tunnel; #0 is selected for the ordinary control prompt. No independent run. Official Steam release October 26, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5347360/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is De La Guardia Games; publisher is De La Guardia Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5347360/",
+      "note": "The solo developer reports AI coding assistance for much of the code, level-building tools, puzzle layouts, enemy behavior and vehicle handling; author-directed playtesting and automated puzzle-solution checks are reported. The visuals are code-built geometry and shaders, not image-generated game art. Specific tools, source and individual asset rights are not independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "memory-access-violation-de-la-guardia-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "f45ab5f7fd0003bbda1e714c2ee0db4085fbe4e5923d9213ffca0bbe43c7af65",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5347360/"
+    }
+  },
+
+  {
+    "id": "twin-flames-rudrac-games",
+    "title": "TWIN FLAMES",
+    "description": "A 3D turn-based cooperative hex-grid puzzle adventure inspired by the tale of Savitri and Satyavan, with asymmetric clues, shared exits, solo and co-op modes. The author describes over 50 levels.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports selected AI-generated 3D character models from team concept art, manually rigged, animated and adjusted; selected dialogue art, coding-assistant-drawn achievement icons and AI-assisted localization. The developer states there is no runtime AI generation. This is selected asset and localization assistance, not evidence of AI-authored core game code. Source and individual asset rights are unverified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/3084560/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/3084560/",
+      "kind": "reference",
+      "note": "Official gallery #0 depicts a playable puzzle-board state with character selection outline, hex-grid movement cues and glowing cells; #1 shows another active board with obstacles. No independent run or verification of multiplayer and level counts. Official Steam release November 23, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/3084560/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Rudrac Games; publisher is Rudrac Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/3084560/",
+      "note": "The developer reports selected AI-generated 3D character models from team concept art, manually rigged, animated and adjusted; selected dialogue art, coding-assistant-drawn achievement icons and AI-assisted localization. The developer states there is no runtime AI generation. This is selected asset and localization assistance, not evidence of AI-authored core game code. Source and individual asset rights are unverified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "twin-flames-rudrac-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "1199b081b64a8d0da57efe11952c877d3d667573a6f1f71092b13b3bb3873c5e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/3084560/"
+    }
+  },
+
+  {
+    "id": "jigsaw-puzzles-complete-pinch-games",
+    "title": "Jigsaw Puzzles Complete",
+    "description": "A 2D customizable jigsaw game with picture collections, variable piece counts, personal-photo import, progression and online co-op options as described by the developer.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports using Claude Code to create the game code and assets. The brief disclosure does not establish its exact workflow, individual asset provenance, source availability or asset licenses.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5354390/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5354390/",
+      "kind": "reference",
+      "note": "Official gallery #0 shows ordinary active puzzle state, placed and unplaced pieces, progress count and reference image. No independent verification of puzzle generation, online co-op or other modes. Official Steam release October 27, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5354390/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Pinch Games; publisher is Pinch Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5354390/",
+      "note": "The developer reports using Claude Code to create the game code and assets. The brief disclosure does not establish its exact workflow, individual asset provenance, source availability or asset licenses."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "jigsaw-puzzles-complete-pinch-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "20c6540b09af7c138fb5d962b8cffb61c5910e0213eace78d6095667b823f866",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5354390/"
+    }
+  },
+
+  {
+    "id": "direlands-extraction-milk-barf-games",
+    "title": "Direlands: Extraction",
+    "description": "An early-access third-person 3D fantasy extraction action RPG featuring exploration of world fragments, quests, magical items, progression and solo or co-operative play as described by the developer.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports Claude Code assistance for programming, ChatGPT assistance for image generation and Meshy assistance for model generation. No exact workflow, source or individual asset rights have been independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4726670/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4726670/",
+      "kind": "reference",
+      "note": "Official gallery #0 depicts an active 3D action RPG encounter with a boss, changing combat log, resource bars, quest objectives and timed rift indicator. No independent runtime or multiplayer verification. Official Steam Early Access release November 6, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4726670/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Milk Barf Games; publisher is Milk Barf Games. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4726670/",
+      "note": "The developer reports Claude Code assistance for programming, ChatGPT assistance for image generation and Meshy assistance for model generation. No exact workflow, source or individual asset rights have been independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "direlands-extraction-milk-barf-games",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "c3aa408a3fd78adf1190192f19996c90bfbc5e20f8a3096425d6a2a8c6fd4e14",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4726670/"
+    }
+  },
+
+  {
+    "id": "symbiosis-criticality-brehmdig",
+    "title": "Symbiosis: Criticality",
+    "description": "A 2D incremental automation game about collecting bits, upgrading abstract machinery and building increasingly autonomous production chains.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The solo developer reports AI-assisted code, visual assets, audio and text, with human specification, balancing decisions, selection and editing. Exact tools, source and individual asset rights are unverified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/4985040/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/4985040/",
+      "kind": "reference",
+      "note": "Official gallery #0 shows ordinary active incremental game state with level 54, chain multiplier, resource counters and multiple upgrade panels. The visual presentation is 2D. No independent run. Official Steam release December 1, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/4985040/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Brehmdig; publisher is Brehmdig. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/4985040/",
+      "note": "The solo developer reports AI-assisted code, visual assets, audio and text, with human specification, balancing decisions, selection and editing. Exact tools, source and individual asset rights are unverified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "symbiosis-criticality-brehmdig",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "71353db68e59a863d5229cda5e41f9d8c0c454e149908c641bd8fe8f2574de62",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/4985040/"
+    }
+  },
+
+  {
+    "id": "christmas-lot-simulator-score-software",
+    "title": "Christmas Lot Simulator",
+    "description": "A first-person 3D Christmas tree shop simulation with hands-on customer orders, seasonal inventory, staff hiring and lot expansion.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The developer discloses Meshy-generated character models, animations and some props finished by hand, assistance from AI coding tools for parts of the code, image-tool-generated store illustrations and AI-assisted audio. The developer states all generated content is pre-made. Source, specific coding assistant and individual asset rights unverified.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5546640/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5546640/",
+      "kind": "reference",
+      "note": "Official gallery #2 depicts an active first-customer order with an in-game interaction prompt and progress indicator, day, inventory and cash. Gallery #0 depicts a later seasonal event; #1 depicts tree-netting equipment without HUD. No independent game run. Official Steam release November 27, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5546640/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Score Software; publisher is Score Software. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5546640/",
+      "note": "The developer discloses Meshy-generated character models, animations and some props finished by hand, assistance from AI coding tools for parts of the code, image-tool-generated store illustrations and AI-assisted audio. The developer states all generated content is pre-made. Source, specific coding assistant and individual asset rights unverified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "christmas-lot-simulator-score-software",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "183f480c690a0dc15f6f848fe9675a70b9ee8128c1e1ae82e08e601ea4aab7e3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5546640/"
+    }
+  },
+
+  {
+    "id": "hopwood-demo-zhigunov-systems",
+    "title": "Hopwood Demo",
+    "description": "A released 2D metroidvania demo about memory, creature encounters, traversal upgrades and exploration of two connected regions as described by the developer.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The developer reports Claude assistance with part of the code, story, dialogue and translation, OpenAI assistance for the game icon and ElevenLabs-assisted audio. Level, creature and interface artwork is credited to licensed asset packs; the developer says no live generation is used. Individual asset rights and source are not independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5458700/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5458700/",
+      "kind": "reference",
+      "note": "Official gallery #0 depicts active side-scrolling platformer state: character, action effect, health, petal counter, and collection goal. No independent runtime or completion claim. Official Steam demo release October 24, 2026, parent app 5457150. Desktop game reference only; no separate full-game admission. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5458700/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is SIA Zhigunov Systems; publisher is SIA Zhigunov Systems. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5458700/",
+      "note": "The developer reports Claude assistance with part of the code, story, dialogue and translation, OpenAI assistance for the game icon and ElevenLabs-assisted audio. Level, creature and interface artwork is credited to licensed asset packs; the developer says no live generation is used. Individual asset rights and source are not independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "hopwood-demo-zhigunov-systems",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "90046dfb172fff6886d116bcd36812a1841f76e4b5526675022784ddbbf824af",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5458700/"
+    }
+  },
+
+  {
+    "id": "candy-factory-undev",
+    "title": "Candy Factory",
+    "description": "A colorful 3D automation management game on a floating cake island, with factories, road-linked production chains, order fulfillment and staged progression.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The current official store disclosure reports AI programming support in various areas and translation assistance. It does not identify a specific assistant or establish a detailed asset-generation workflow. Source and individual asset rights have not been independently established.",
+    "steps": [
+      "Read the official creator project and AI disclosure.",
+      "Review the creator-published ordinary game screenshot and distinguish the observed game state from independent runtime verification."
+    ],
+    "tutorial": {
+      "label": "Read the official creator disclosure",
+      "url": "https://store.steampowered.com/app/5435360/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project reference",
+      "url": "https://store.steampowered.com/app/5435360/",
+      "kind": "reference",
+      "note": "Official gallery #0 depicts active 3D strategy state with an open order, age progression, score and build-selection UI. No independent runtime, progression or recipe-count verification. Official Steam release December 15, 2026. Desktop project reference only. The store URL is a reference only, not a verified download or playable web build. No account, payment, install, audio/video, game package, independent runtime or asset-license verification. Exact capture date unknown; intake date is review date."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://store.steampowered.com/app/5435360/",
+      "scope": "project-reference",
+      "note": "Official Steam developer is Undev; publisher is Unpubl. Source and project licenses not established."
+    },
+    "evidence": {
+      "label": "Official creator AI disclosure",
+      "url": "https://store.steampowered.com/app/5435360/",
+      "note": "The current official store disclosure reports AI programming support in various areas and translation assistance. It does not identify a specific assistant or establish a detailed asset-generation workflow. Source and individual asset rights have not been independently established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-02",
+      "rowId": "candy-factory-undev",
+      "sourceDate": "2027-01-02",
+      "importedAt": "2027-01-02",
+      "sha256": "3ddcbd2655f26d45e2b9e6614fc1e035ea67cfaaf3d47ca9c1d7548291bedc4c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://store.steampowered.com/app/5435360/"
+    }
+  },
+
 ]

@@ -793,6 +793,10 @@
 | Open Game Studio | GrinZero | 维护者 | [一手来源](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Mojulo | zombico | 维护者 | [一手来源](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | ToonLab | Hyperbond Studio PTE. LTD. | 维护者 | [一手来源](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Human Lab | ndr3svt / Andres Villa Torres (concept) | 维护者与概念作者 | [一手来源](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md) | 仅署名名称 | 仅显示署名名称 |
+| Godot MCP (zeegzoog) | Oleg Alexandrov | 维护者 | [一手来源](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP Bridge (AkiraZ1) | godot-mcp-bridge contributors / AkiraZ1 | 维护者 | [一手来源](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot AI MCP (Event Horizon Studio) | event-horizon-studio | 维护者 | [一手来源](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3935,3 +3939,19 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### ToonLab
 
 维护者：Hyperbond Studio PTE. LTD.。固定仓库提交：[0a62e2e7a5c1](https://github.com/call-me-sensei-app/toonlab/tree/0a62e2e7a5c15669b902fb00731a84d7ac617afb)；[项目文档](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md)；[仓库许可](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/LICENSE)，MIT，署名 Hyperbond Studio PTE. LTD.。仅收录公开资源与维护者名称，未使用标志、媒体或资产，未登录、安装或执行。
+
+### Human Lab
+
+维护者：ndr3svt，概念作者 Andres Villa Torres。固定提交：[8da39571b844](https://github.com/ndr3svt/humanLab/tree/8da39571b844560aeea13fbef2a3b02ab4881acd)；[项目文档](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md)；[根许可](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/LICENSE)，Apache-2.0；第三方模型、动作、图片各自许可。仅收录公开资源与署名名称，未使用标志、不获取素材、未登录或运行。
+
+### Godot MCP (zeegzoog)
+
+维护者：Oleg Alexandrov。固定仓库提交：[59676d069e0f](https://github.com/zeegzoog/godot-mcp/tree/59676d069e0fda268f122b87aba42907283520eb)；[项目文档](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/README.md)；[仓库许可](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/LICENSE)，MIT。仅收录公开资源与维护者名称，未获取标志、媒体或资产，未登录、安装或执行。
+
+### Godot MCP Bridge (AkiraZ1)
+
+维护者：godot-mcp-bridge contributors / AkiraZ1。固定仓库提交：[e7d180358993](https://github.com/AkiraZ1/godot-mcp/tree/e7d18035899363941ec744da3c8db10e65f4c231)；[项目文档](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/README.md)；[仓库许可](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/LICENSE)，MIT。仅收录公开资源与维护者名称，未获取标志、媒体或资产，未登录、安装或执行。
+
+### Godot AI MCP (Event Horizon Studio)
+
+维护者：event-horizon-studio。固定仓库提交：[d4775f5a5966](https://github.com/event-horizon-studio/godot-ai-mcp/tree/d4775f5a596605f75cf7d6c283e9184ac2d55c89)；[项目文档](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md)；[仓库许可](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/LICENSE)，MIT。仅收录公开资源与维护者名称，未获取标志、媒体或资产，未登录、安装或执行。

@@ -36674,6 +36674,51 @@
     "verified": "2027-01-02"
   },
   {
+    "id": "human-lab-ndr3svt",
+    "name": "Human Lab",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A browser-based parametric game-character prototype with compact JSON recipes, controllable actions, body shapes and clothing.",
+    "detail": "Pinned Apache-2.0 root code and README describe a Three.js static character system created with Claude Opus 5.6, with MHR body, motion and wardrobe controls. The recipe requires the code and data and does not store dragged poses, position, current action or camera. The README lists separate terms for Meta MHR, CMU motion (no resale), MediaPipe, BodyParts3D images and Three.js; root license does not override those terms. No models, motion, images, camera, package or runtime accessed; performance and compatibility are author claims.",
+    "tags": [
+      "Three.js",
+      "Character creation",
+      "Character animation",
+      "Parametric avatars",
+      "Motion capture"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ndr3svt/humanLab",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ndr3svt/humanLab/tree/8da39571b844560aeea13fbef2a3b02ab4881acd"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/LICENSE"
+      },
+      {
+        "label": "Pinned security policy",
+        "url": "https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/SECURITY.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
     "id": "tripo-generation-api",
     "name": "Tripo Model Generation API",
     "category": "3d",
@@ -47552,6 +47597,141 @@
       {
         "label": "Pinned implementation",
         "url": "https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/packages/monster/LICENSING.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-mcp-zeegzoog",
+    "name": "Godot MCP (zeegzoog)",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Rust-based local MCP bridge for live Godot editor inspection, scene edits, project operations and running-game feedback.",
+    "detail": "Pinned MIT README and security documentation describe a loopback-only token-authenticated bridge, project path checks and undoable editor node edits. These are author-documented controls, not an independent security audit; editor scripts and project builds can execute project code. No install, editor, game, or network runtime tested.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Game development"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/zeegzoog/godot-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/zeegzoog/godot-mcp/tree/59676d069e0fda268f122b87aba42907283520eb"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/LICENSE"
+      },
+      {
+        "label": "Pinned additional source",
+        "url": "https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/docs/security.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-mcp-akiraz1",
+    "name": "Godot MCP Bridge (AkiraZ1)",
+    "category": "production",
+    "type": "tool",
+    "summary": "A local Godot 4 editor MCP bridge combining live scene, node and script editing with command-line project checks.",
+    "detail": "Pinned MIT package manifest identifies godot-mcp-bridge 1.1.1. README documents a local TCP bridge, editor actions that do not enter the undo history, missing LSP-backed diagnostics, and headless screenshot limitations. Boot checking is not full static analysis. No install, project execution or independent security/runtime assessment.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Game development"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/AkiraZ1/godot-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AkiraZ1/godot-mcp/tree/e7d18035899363941ec744da3c8db10e65f4c231"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/LICENSE"
+      },
+      {
+        "label": "Pinned additional source",
+        "url": "https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/server/package.json"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-02"
+  },
+  {
+    "id": "godot-ai-mcp-event-horizon-studio",
+    "name": "Godot AI MCP (Event Horizon Studio)",
+    "category": "production",
+    "type": "tool",
+    "summary": "An editor-side Godot MCP bridge exposing scene, resource, input, reflection and viewport inspection workflows.",
+    "detail": "Pinned MIT NPM manifest identifies version 1.1.0 and Node 18+; README describes direct editor code execution and undo/redo support for node editing. Arbitrary editor-context code has local process permissions; only review in trusted isolated projects. No install or runtime, security, undo, or game validation.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor automation",
+      "Game development"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/event-horizon-studio/godot-ai-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/event-horizon-studio/godot-ai-mcp/tree/d4775f5a596605f75cf7d6c283e9184ac2d55c89"
+      },
+      {
+        "label": "Pinned project documentation",
+        "url": "https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md"
+      },
+      {
+        "label": "Pinned repository license",
+        "url": "https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/LICENSE"
+      },
+      {
+        "label": "Pinned additional source",
+        "url": "https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/mcp-server/package.json"
       }
     ],
     "year": 2026,

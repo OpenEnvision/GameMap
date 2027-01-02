@@ -859,6 +859,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Kimodo MCP & Motion Studio | Jonathan Cho | creator | [Primary source](https://github.com/jon-jc/kimodo-mcp/blob/3afd7934c2ef9f1b0b8490f06e5334dd0e55fbd3/README.md) | No published project mark | Maintainer name only |
 | Mojulo | zombico | creator | [Primary source](https://github.com/zombico/mojulo/blob/33bfcca60649096c29784ab57d3e294a92470556/README.md) | No published project mark | Maintainer name only |
 | ToonLab | Hyperbond Studio PTE. LTD. | creator | [Primary source](https://github.com/call-me-sensei-app/toonlab/blob/0a62e2e7a5c15669b902fb00731a84d7ac617afb/README.md) | No published project mark | Maintainer name only |
+| Human Lab | ndr3svt / Andres Villa Torres (concept) | creator | [Primary source](https://github.com/ndr3svt/humanLab/blob/8da39571b844560aeea13fbef2a3b02ab4881acd/README.md) | No published project mark | Maintainer name only |
 | Tripo Model Generation API | Tripo AI / VAST | brand | [Primary source](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | [Original image](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
 | GameAtlas | AllSpark Team / GameAtlas | brand | [Primary source](https://github.com/AllSpark-Research/GameAtlas) | [Original image](https://allspark-research.github.io/GameAtlas/favicon.svg) | <code>logos/gameatlas-research-962ee7e4aec0.svg</code> |
 | Sprint3D | Alaya Lab | brand | [Primary source](https://github.com/AlayaLab/sprint3d) | [Original image](https://alayalab.ai/assets/brand/alaya-lab-icon-dark.svg) | <code>logos/alaya-lab-5a8322ca3e48.svg</code> |
@@ -1131,6 +1132,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Codex Game Studios | WebWork-rrs / Donchitos | creator | [Primary source](https://github.com/WebWork-rrs/Codex-Game-Studios/blob/8d1a915d1d230bfb687f38cabfa48374e369a51b/CREDITS.md) | No published project mark | Maintainer name only |
 | Three.js Editor MCP | creativedswork | creator | [Primary source](https://github.com/creativedswork/threejs-editor-mcp/blob/f88366cd6d4fde5b475b74a3f4933657f845159f/README.md) | No published project mark | Maintainer name only |
 | Open Game Studio | GrinZero | creator | [Primary source](https://github.com/GrinZero/open-game-studio/blob/4bb43a25fa045bfea835d8c3c972bdf31eb5f5e3/README.md) | No published project mark | Maintainer name only |
+| Godot MCP (zeegzoog) | Oleg Alexandrov | creator | [Primary source](https://github.com/zeegzoog/godot-mcp/blob/59676d069e0fda268f122b87aba42907283520eb/LICENSE) | No published project mark | Maintainer name only |
+| Godot MCP Bridge (AkiraZ1) | godot-mcp-bridge contributors / AkiraZ1 | creator | [Primary source](https://github.com/AkiraZ1/godot-mcp/blob/e7d18035899363941ec744da3c8db10e65f4c231/LICENSE) | No published project mark | Maintainer name only |
+| Godot AI MCP (Event Horizon Studio) | event-horizon-studio | creator | [Primary source](https://github.com/event-horizon-studio/godot-ai-mcp/blob/d4775f5a596605f75cf7d6c283e9184ac2d55c89/README.md) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -4634,6 +4638,10 @@ Name-only maintainer credit; pinned repository license notice retained. No logo,
 
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 
+### Human Lab
+
+Name-only maintainer and concept credit; exact pinned root license and separate third-party rights caveats retained. No logo, media or third-party reuse rights.
+
 ### Tripo Model Generation API
 
 Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
@@ -5719,6 +5727,18 @@ Name-only maintainer credit; pinned repository license notice retained. No logo,
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 
 ### Open Game Studio
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Godot MCP (zeegzoog)
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Godot MCP Bridge (AkiraZ1)
+
+Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
+
+### Godot AI MCP (Event Horizon Studio)
 
 Name-only maintainer credit; pinned repository license notice retained. No logo, media, or third-party reuse rights.
 
